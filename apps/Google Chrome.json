@@ -39,8 +39,7 @@
       "chrome"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
-  "todo": []
+  "todo": [
+    "linux.snapNames"
+  ]
 }

@@ -5,9 +5,6 @@
     "ai"
   ],
   "icon": "",
-  "android": {
-    "packageNames": []
-  },
   "windows": {
     "processNames": [
       "codex.exe"
@@ -33,6 +30,9 @@
     ]
   },
   "todo": [
-    "icon"
+    "icon",
+    "macos.bundleIds",
+    "linux.flatpakIds",
+    "linux.snapNames"
   ]
 }

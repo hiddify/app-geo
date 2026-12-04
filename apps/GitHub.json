@@ -26,11 +26,6 @@
       "GitHub Desktop Helper (Renderer)"
     ]
   },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": [
       "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",

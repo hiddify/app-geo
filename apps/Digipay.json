@@ -10,18 +10,6 @@
       "com.mydigipay.app.android"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
-  "macos": {
-    "bundleIds": [],
-    "processNames": []
-  },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": []
   },

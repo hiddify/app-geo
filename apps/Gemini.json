@@ -9,18 +9,6 @@
       "com.google.android.apps.bard"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
-  "macos": {
-    "bundleIds": [],
-    "processNames": []
-  },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": [
       "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google-gemini.srs"

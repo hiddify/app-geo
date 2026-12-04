@@ -10,18 +10,6 @@
       "org.rajman.neshan.traffic.tehran.navigator"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
-  "macos": {
-    "bundleIds": [],
-    "processNames": []
-  },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": []
   },

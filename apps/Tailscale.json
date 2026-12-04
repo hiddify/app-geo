@@ -38,5 +38,8 @@
       "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tailscale.srs"
     ]
   },
-  "todo": []
+  "todo": [
+    "linux.flatpakIds",
+    "linux.snapNames"
+  ]
 }

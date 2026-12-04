@@ -34,9 +34,6 @@
       "firefox-bin"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
   "todo": [
     "windows.processNames",
     "macos.processNames"

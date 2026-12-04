@@ -29,10 +29,9 @@
       "fdm"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
   "todo": [
-    "macos.processNames"
+    "macos.processNames",
+    "linux.flatpakIds",
+    "linux.snapNames"
   ]
 }

@@ -38,9 +38,6 @@
       "brave"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
   "todo": [
     "linux.processNames"
   ]

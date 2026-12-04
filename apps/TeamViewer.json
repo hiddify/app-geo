@@ -41,7 +41,9 @@
     ]
   },
   "todo": [
-    "linux.processNames",
-    "macos.processNames"
+    "macos.processNames",
+    "linux.flatpakIds",
+    "linux.snapNames",
+    "linux.processNames"
   ]
 }

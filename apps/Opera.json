@@ -36,10 +36,8 @@
       "opera"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
   "todo": [
+    "linux.flatpakIds",
     "linux.processNames"
   ]
 }

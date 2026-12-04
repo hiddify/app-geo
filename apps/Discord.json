@@ -39,6 +39,8 @@
     ]
   },
   "todo": [
+    "linux.flatpakIds",
+    "linux.snapNames",
     "linux.processNames"
   ]
 }

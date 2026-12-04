@@ -9,18 +9,6 @@
       "com.zzkko"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
-  "macos": {
-    "bundleIds": [],
-    "processNames": []
-  },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": []
   },

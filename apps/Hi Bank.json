@@ -10,18 +10,6 @@
       "ir.karafarinbank.digital.mb"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
-  "macos": {
-    "bundleIds": [],
-    "processNames": []
-  },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": []
   },

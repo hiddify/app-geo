@@ -25,11 +25,6 @@
       "Codex (GPU)"
     ]
   },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": [
       "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-openai.srs",

@@ -3,7 +3,7 @@
   "title": "App preset",
   "description": "One app that routing rules can pick. See FORMAT.md.",
   "type": "object",
-  "required": ["name", "tags", "icon", "android", "windows", "macos", "linux", "network", "todo"],
+  "required": ["name", "tags", "icon", "todo"],
   "additionalProperties": false,
   "properties": {
     "name": { "type": "string", "minLength": 1, "description": "The app's name; also its id and file name." },

@@ -37,6 +37,7 @@
     ]
   },
   "todo": [
+    "linux.snapNames",
     "linux.processNames"
   ]
 }

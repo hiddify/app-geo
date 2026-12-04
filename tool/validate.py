@@ -35,8 +35,11 @@ def check(path, app, tags, errors):
     for key in app:
         if key not in TOP:
             bad(f'unknown field {key}')
-    if list(app) != TOP:
-        bad('fields missing or out of order: every file has every field, in the fixed order')
+    if list(app) != [k for k in TOP if k in app]:
+        bad('fields out of order')
+    for key in ['name', 'tags', 'icon', 'todo']:
+        if key not in app:
+            bad(f'{key} missing')
     if app.get('name') != os.path.basename(path)[:-5]:
         bad('name differs from the file name')
     if not names(app.get('tags')):
@@ -75,16 +78,20 @@ def check(path, app, tags, errors):
     if not names(app.get('todo'), empty=True):
         bad('todo must be a list of strings')
         return
-    filled = {f'{b}.{k}' for b in FIELDS for k, v in (app.get(b) or {}).items() if v}
+    filled = {f'{b}.{k}' for b in FIELDS if isinstance(app.get(b), dict) for k, v in app[b].items() if v}
     if not filled and not app['todo']:
         bad('no data at all, and no todo saying what is missing')
     if not app.get('icon') and 'icon' not in app['todo']:
         bad('icon is empty but not in todo')
+    for b in FIELDS:
+        for k, v in (app.get(b) or {}).items() if isinstance(app.get(b), dict) else []:
+            if not v and f'{b}.{k}' not in app['todo']:
+                bad(f'{b}.{k} is empty but not in todo')
     for t in app['todo']:
         if t in filled:
             continue  # filled but unconfirmed, e.g. a shared process name
-        if t != 'icon' and t not in {f'{b}.{k}' for b in FIELDS for k in FIELDS[b]}:
-            bad(f'todo names an unknown field {t}')
+        if t != 'icon' and t not in {f'{b}.{k}' for b in FIELDS if b in app for k in FIELDS[b]}:
+            bad(f'todo names {t}, which is not a field of this file')
 
 
 def main():

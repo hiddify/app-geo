@@ -41,7 +41,7 @@
     "ruleSets": []
   },
   "todo": [
-    "network.ruleSets",
-    "linux.processNames"
+    "linux.processNames",
+    "network.ruleSets"
   ]
 }

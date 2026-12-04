@@ -37,7 +37,8 @@
   },
   "todo": [
     "macos.processNames",
-    "network.ruleSets",
-    "linux.processNames"
+    "linux.snapNames",
+    "linux.processNames",
+    "network.ruleSets"
   ]
 }

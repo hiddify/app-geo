@@ -35,6 +35,7 @@
   "todo": [
     "windows.processNames",
     "macos.processNames",
+    "linux.snapNames",
     "linux.processNames"
   ]
 }

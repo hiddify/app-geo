@@ -23,11 +23,6 @@
       "Microsoft Outlook"
     ]
   },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": []
   },

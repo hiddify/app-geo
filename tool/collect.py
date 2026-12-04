@@ -287,6 +287,7 @@ TEMPLATE = {
     'linux': ['flatpakIds', 'snapNames', 'processNames'],
     'network': ['ruleSets'],
 }
+BLOCK_LETTERS = {'android': 'A', 'windows': 'W', 'macos': 'M', 'linux': 'L'}
 PLATFORM_FIELDS = {'android': ['android.packageNames'], 'windows': ['windows.processNames'],
                    'macos': ['macos.bundleIds', 'macos.processNames'], 'linux': ['linux.processNames'],
                    'network': ['network.ruleSets']}
@@ -346,10 +347,21 @@ def main():
         todo = todos(app, src, gaps, shared, hints[name].get('todo', []), hints[name].get('noNetwork'))
         # a missing platform is named by its fields, since every file has every field
         todo = list(dict.fromkeys(f for t in todo for f in (PLATFORM_FIELDS.get(t) or [t])))
-        # one fixed template: every field is always there, an empty list when there is no data
+        # one block per platform the app is on (and network unless it has no fixed domains); inside a block every
+        # field is always there, an empty list when there is no data
+        letters = next(row[3] for row in seed if row[0] == name)
+        blocks = {b for b, letter in BLOCK_LETTERS.items() if letter in letters or app.get(b)}
+        if not hints[name].get('noNetwork') or app.get('network'):
+            blocks.add('network')
         app = {'name': app['name'], 'tags': app['tags'], 'icon': app.get('icon', ''),
-               **{block: {key: app.get(block, {}).get(key, []) for key in keys} for block, keys in TEMPLATE.items()},
+               **{block: {key: app.get(block, {}).get(key, []) for key in keys}
+                  for block, keys in TEMPLATE.items() if block in blocks},
                'todo': todo}
+        # every empty field of a block the file has is named in todo
+        empty = [f'{b}.{k}' for b in TEMPLATE if b in app for k in TEMPLATE[b] if not app[b][k]]
+        order = ['icon'] + [f'{b}.{k}' for b in TEMPLATE for k in TEMPLATE[b]]
+        todo = [t for t in todo if t == 'icon' or t in empty or t.split('.')[0] in app]
+        app['todo'] = sorted(set(todo + empty), key=lambda t: order.index(t) if t in order else len(order))
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(app, f, ensure_ascii=False, indent=2)
             f.write('\n')

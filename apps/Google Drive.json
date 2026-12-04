@@ -22,11 +22,6 @@
       "Google Drive"
     ]
   },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": []
   },

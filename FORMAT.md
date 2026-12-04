@@ -36,9 +36,10 @@ One JSON file per app: `apps/<name>.json`. The exact rules are in `apps/_schema.
 
 ## Fields
 
-**One fixed template.** Every file has every field below, in this order. A field with no data is an empty list
-(`icon` an empty string), never left out; when the data is missing rather than not applicable, its name is in
-`todo`. Every value except `name` and `icon` is a list: one app can have several ids (a suite, a beta build, a
+**One fixed template.** A file has a block only for the platforms the app is on (`android`, `windows`, `macos`,
+`linux`), plus `network` unless the app has no fixed domains (see Rules). Inside a block every field is always
+there: a field with no data is an empty list, never left out, and its name is in `todo`. `name`, `tags`, `icon` and
+`todo` are always there (`icon` an empty string when none is found yet). Every value except `name` and `icon` is a list: one app can have several ids (a suite, a beta build, a
 direct-download build).
 
 | Field | Meaning |
@@ -58,7 +59,7 @@ direct-download build).
 
 ## Rules
 
-- **Platforms come from the data.** An app shows on a platform when that platform's lists hold something. There is
+- **Platforms come from the blocks.** An app shows on a platform when its file has that platform's block. There is
   no platform tag.
 - **iOS has no block.** iOS can't list or tell apps apart, so routing there works only by domain and IP. On iOS,
   every app with rule sets shows, and picking it adds its domain and IP rules.
@@ -100,4 +101,4 @@ Files whose name starts with `_` are not app presets.
 | `icon` SVG only | SVG, or PNG when no SVG exists | Most Iranian apps have no SVG logo. |
 | `network.geosite`, `network.geoip` | `network.ruleSets`: links to ready `.srs` files | The same field the app's routing rules use; the rule set stays up to date on its own. |
 | — | `todo` | JSON has no comments; incomplete fields are listed here by name. |
-| empty fields left out | every field always there, empty when there's no data | One fixed template for every file. |
+| empty fields left out | inside a block, every field always there, empty when there's no data | One fixed template for every file. |

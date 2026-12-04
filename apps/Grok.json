@@ -9,18 +9,6 @@
       "ai.x.grok"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
-  "macos": {
-    "bundleIds": [],
-    "processNames": []
-  },
-  "linux": {
-    "flatpakIds": [],
-    "snapNames": [],
-    "processNames": []
-  },
   "network": {
     "ruleSets": [
       "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-xai.srs"

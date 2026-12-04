@@ -33,9 +33,6 @@
       "vlc"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
   "todo": [
     "linux.processNames"
   ]

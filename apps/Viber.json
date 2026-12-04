@@ -34,5 +34,8 @@
       "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-viber.srs"
     ]
   },
-  "todo": []
+  "todo": [
+    "linux.flatpakIds",
+    "linux.snapNames"
+  ]
 }

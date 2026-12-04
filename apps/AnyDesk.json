@@ -36,7 +36,8 @@
     "ruleSets": []
   },
   "todo": [
-    "network.ruleSets",
-    "linux.processNames"
+    "linux.snapNames",
+    "linux.processNames",
+    "network.ruleSets"
   ]
 }
