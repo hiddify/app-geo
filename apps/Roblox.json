@@ -1,0 +1,42 @@
+{
+  "name": "Roblox",
+  "tags": [
+    "gaming"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Um9ibG94PC90aXRsZT48cGF0aCBkPSJNMTguOTI2IDIzLjk5OCAwIDE4Ljg5MiA1LjA3NS4wMDIgMjQgNS4xMDhaTTE1LjM0OCAxMC4wOWwtNS4yODItMS40NTMtMS40MTQgNS4yNzMgNS4yODIgMS40NTN6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": [
+      "com.roblox.client"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "RobloxPlayerBeta.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.roblox.RobloxPlayer"
+    ],
+    "processNames": [
+      "RobloxPlayer"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "org.vinegarhq.Sober"
+    ],
+    "snapNames": [],
+    "processNames": [
+      "sober"
+    ]
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-roblox.srs"
+    ]
+  },
+  "todo": [
+    "linux.processNames"
+  ]
+}

@@ -1,0 +1,103 @@
+# App preset format
+
+One JSON file per app: `apps/<name>.json`. The exact rules are in `apps/_schema.json`; `tool/validate.py` checks every file.
+
+## Example
+
+```json
+{
+  "name": "Telegram",
+  "tags": ["messenger"],
+  "icon": "<base64 SVG or PNG>",
+  "android": {
+    "packageNames": ["org.telegram.messenger", "org.telegram.messenger.web"]
+  },
+  "windows": {
+    "processNames": ["Telegram.exe", "TelegramWidgetHelper.exe"]
+  },
+  "macos": {
+    "bundleIds": ["ru.keepcoder.Telegram", "com.tdesktop.Telegram"],
+    "processNames": ["Telegram", "TelegramShare", "CallsMediaHelper"]
+  },
+  "linux": {
+    "flatpakIds": ["org.telegram.desktop"],
+    "snapNames": ["telegram-desktop"],
+    "processNames": ["Telegram", "telegram-desktop"]
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
+      "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs"
+    ]
+  },
+  "todo": []
+}
+```
+
+## Fields
+
+**One fixed template.** Every file has every field below, in this order. A field with no data is an empty list
+(`icon` an empty string), never left out; when the data is missing rather than not applicable, its name is in
+`todo`. Every value except `name` and `icon` is a list: one app can have several ids (a suite, a beta build, a
+direct-download build).
+
+| Field | Meaning |
+|---|---|
+| `name` | The app's name. It is also the id and the file name. |
+| `tags` | Tags from `_tags.json`: at least one category, plus a region tag (e.g. `region:ir`) only when the app is used mostly in that region. No region tag means worldwide. |
+| `icon` | The icon, base64: an SVG (Simple Icons, in the brand color) or, when no SVG exists, the store icon as a PNG up to 128 px. |
+| `android.packageNames` | Package names on Android. |
+| `windows.processNames` | Program file names on Windows, helpers included (e.g. `chrome.exe`). |
+| `macos.bundleIds` | Bundle ids, used to tell whether the app is installed. A suite lists each of its apps. |
+| `macos.processNames` | Program names on macOS, helpers included (e.g. `Google Chrome Helper (Renderer)`). |
+| `linux.flatpakIds` | Flatpak app ids. |
+| `linux.snapNames` | Snap names. |
+| `linux.processNames` | Program names when installed as a regular package. |
+| `network.ruleSets` | Links to ready sing-box rule sets (`.srs`) of the app's domains and IP ranges. Domains come from SagerNet/sing-geosite (else MetaCubeX/meta-rules-dat), IP ranges from MetaCubeX/meta-rules-dat (else Chocolate4U/Iran-sing-box-rules). An app with no ready rule set has `network.ruleSets` in its `todo`. |
+| `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `network.ruleSets`, `linux.processNames`. The app ignores it. |
+
+## Rules
+
+- **Platforms come from the data.** An app shows on a platform when that platform's lists hold something. There is
+  no platform tag.
+- **iOS has no block.** iOS can't list or tell apps apart, so routing there works only by domain and IP. On iOS,
+  every app with rule sets shows, and picking it adds its domain and IP rules.
+- **Picking writes real values.** Picking a preset writes its real values into the rule (package names, process
+  names, domains), never a reference to the preset.
+- **Installed is detected by ids,** never by the app's display name.
+- **Presets show in Process name only** on desktop, not in Process path: paths differ between installs.
+- **Uninstalled presets** appear in a collapsible "Popular apps" section, grouped by tags. Search covers both
+  installed and uninstalled apps.
+- **No network block for general-purpose apps.** Browsers, download managers, torrent clients, Git, Postman,
+  email clients and media players connect wherever their user points them, so they have no fixed domains.
+- **Only an app's own rule set.** A rule set that covers a whole company or country (`microsoft`, `google`,
+  `category-bank-ir`) is not used for one app: it would pull other apps' traffic into the rule. A rule set of a
+  company group whose apps share servers is used (e.g. `facebook` IPs for Meta's apps, `snapp` for Snapp's).
+- **Which helpers count.** A helper program is listed when it can connect to the internet (e.g. Telegram's
+  `TelegramShare` and `CallsMediaHelper` on macOS). Uninstallers, local-only services and generic names that many
+  apps ship (`Updater.exe`, Sparkle's `Updater`) are left out: a rule on them would catch other apps.
+- **An id belongs to one app.** The same package name, bundle id, Flatpak id or Snap name in two files is an
+  error. A process name two apps share is allowed only until it is decided, and is listed in both apps' `todo`.
+- **Field order** is the order of the table above.
+
+## Companion files
+
+| File | Content |
+|---|---|
+| `_schema.json` | The format as a JSON Schema. |
+| `_tags.json` | The allowed tags, each with a description and examples. |
+| `_sources.json` | Where each app's values came from, and when they were checked. |
+
+Files whose name starts with `_` are not app presets.
+
+## Changes from the previous format
+
+| Before | Now | Why |
+|---|---|---|
+| `ios` block | removed | iOS uses `network` only. |
+| `macos.bundleId` | `macos.bundleIds` (list) | Suites such as Microsoft Office have several apps. |
+| `linux.flatpak`, `linux.snap` | `linux.flatpakIds`, `linux.snapNames` (lists) | Same shape as every other field. |
+| `icon` SVG only | SVG, or PNG when no SVG exists | Most Iranian apps have no SVG logo. |
+| `network.geosite`, `network.geoip` | `network.ruleSets`: links to ready `.srs` files | The same field the app's routing rules use; the rule set stays up to date on its own. |
+| — | `todo` | JSON has no comments; incomplete fields are listed here by name. |
+| empty fields left out | every field always there, empty when there's no data | One fixed template for every file. |

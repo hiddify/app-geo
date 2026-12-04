@@ -1,0 +1,37 @@
+{
+  "name": "Claude Code",
+  "tags": [
+    "developer",
+    "ai"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjRDk3NzU3IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Q2xhdWRlIENvZGU8L3RpdGxlPjxwYXRoIGQ9Ik0yMSAxMC41aDN2M2gtM3YzaC0xLjV2M0gxOHYtM2gtMS41djNIMTV2LTNIOXYzSDcuNXYtM0g2djNINC41di0zSDN2LTNIMHYtM2gzdi02aDE4Wm0tMTUgMGgxLjV2LTNINlptMTAuNSAwSDE4di0zaC0xLjV6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": []
+  },
+  "windows": {
+    "processNames": [
+      "claude.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": [
+      "claude"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "claude"
+    ]
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs"
+    ]
+  },
+  "todo": [
+    "windows.processNames"
+  ]
+}

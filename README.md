@@ -1,1 +1,16 @@
 # app-geo
+
+Presets of common apps for Hiddify's per-app routing: for each app, its ids on Android, Windows, macOS and Linux,
+and links to ready sing-box rule sets (`.srs`) of its domains and IP ranges (used on iOS too).
+
+- `apps/<name>.json` — one file per app, all in one fixed template. The format is in [FORMAT.md](FORMAT.md).
+- `apps/_tags.json` — the allowed tags. `apps/_schema.json` — the format as a JSON Schema.
+  `apps/_sources.json` — where each value came from.
+- `tool/` — `collect.py` rebuilds the files from public sources (stores, Homebrew, Flathub, Snap, rule-set repos)
+  using `seed.json`; `icons.py` fills the icons; `validate.py` checks every file.
+
+```bash
+python -I -X utf8 tool/validate.py
+```
+
+Fields still missing or unconfirmed are named in each file's `todo`.

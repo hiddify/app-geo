@@ -1,0 +1,42 @@
+{
+  "name": "AnyDesk",
+  "tags": [
+    "remote-desktop"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjRUY0NDNCIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+QW55RGVzazwvdGl0bGU+PHBhdGggZD0iTTguMzIyIDMuNjc3TDAgMTJsOC4zMjIgOC4zMjNMMTYuNjQ1IDEyem03LjM3MS4wMWwtMS44NDkgMS44NSA2LjQ5IDYuNDU2LTYuNDkgNi40OSAxLjg1IDEuODE3TDI0IDExLjk5M1oiLz48L3N2Zz4=",
+  "android": {
+    "packageNames": [
+      "com.anydesk.anydeskandroid"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "AnyDesk.exe",
+      "AnyDeskMSI.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.philandro.anydesk"
+    ],
+    "processNames": [
+      "AnyDesk"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.anydesk.Anydesk"
+    ],
+    "snapNames": [],
+    "processNames": [
+      "anydesk"
+    ]
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": [
+    "network.ruleSets",
+    "linux.processNames"
+  ]
+}

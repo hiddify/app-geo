@@ -1,0 +1,31 @@
+{
+  "name": "Threads",
+  "tags": [
+    "social"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGhyZWFkczwvdGl0bGU+PHBhdGggZD0iTTE4LjI2MyAxMS4wOTdjLS4wMy0zLjQ4Ni0xLjkyLTUuNTg2LTUuMTExLTUuNTg2LTIuMTMgMC0zLjkyMi45NjMtNC44NjMgMi40OTlsMi4wNjIgMS40MzhjLjUzNS0uODQzIDEuMjcyLTEuNTQzIDIuNjI4LTEuNTQzIDEuNTI4IDAgMi4zMTguODUgMi41NDQgMi40MzFhMTUgMTUgMCAwIDAtMi4yMzYtLjE3M2MtNC4xMjUgMC02LjA2OCAxLjg2Ny02LjA2OCA0LjMzNnMxLjk0MyAzLjk5IDQuODA0IDMuOTljMy4xMzkgMCA1LjAxMy0yLjExNSA1Ljc4MS00LjczNS43OTguMzYxIDEuMzQ4IDEuMjA0IDEuMzQ4IDIuNDcgMCAzLjM4Ny0zLjkwNyA1LjIzMi03LjIyIDUuMjMyLTQuODg1IDAtOC4wNzctMy4yMDctOC4wNzctOC40MjQgMC02LjM5MiA0LjIyMy0xMC40ODcgOS45LTEwLjQ4NyAzLjgwOCAwIDUuNjkgMS42NzEgNi45NyAzLjkxNGwyLjEwOC0xLjQ3NUMyMS40NCAyLjA3OCAxOC4zMzEgMCAxMy42NjMgMCA2LjIyNyAwIDEuMTY4IDUuMjc3IDEuMTY4IDEyLjkzNGMwIDcgNC45NTMgMTEuMDY2IDEwLjg1NiAxMS4wNjYgNC44NzggMCA5LjgwOS0yLjg0NiA5LjgwOS03LjcxNiAwLTIuNTQ1LTEuNDYtNC4yMzEtMy41NjktNS4xODdtLTYuMzMgNC44NTVjLTEuMDc3IDAtMi4wMjYtLjUxMi0yLjAyNi0xLjQ1MyAwLTEuNDgzIDEuODIyLTEuOTM0IDMuNjA2LTEuOTM0LjY3OCAwIDEuMzQuMDQ1IDEuOTI3LjE3My0uNDIyIDEuOTI3LTEuNjcxIDMuMjE1LTMuNTA4IDMuMjE0WiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.instagram.barcelona"
+    ]
+  },
+  "windows": {
+    "processNames": []
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": []
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": []
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-threads.srs",
+      "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/facebook.srs"
+    ]
+  },
+  "todo": []
+}

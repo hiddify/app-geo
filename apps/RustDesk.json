@@ -1,0 +1,41 @@
+{
+  "name": "RustDesk",
+  "tags": [
+    "remote-desktop"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDI0RUZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+UnVzdERlc2s8L3RpdGxlPjxwYXRoIGQ9Im0yMC42MDgxIDUuNjAxNC0xLjk3MDggMS45NTg4Yy0uMzQ3LjMxMTEtLjUxNS44MTE0LS4zMjAzIDEuMjM0MiAxLjMxMjcgMi43NDcxLjgxNDIgNi4wMjIzLTEuMzQwMyA4LjE3NS0yLjE1NTQgMi4xNTE2LTUuNDM0MyAyLjY0OTItOC4xODQyIDEuMzM3NS0uNDA1Mi0uMTgxOS0uODgwNi0uMDI3Ny0xLjE5MjYuMjg4bC0yLjAwMzEgMi4wMDAzYTEuMDY1MiAxLjA2NTIgMCAwIDAgLjE5MiAxLjY3MDggMTIuMDA0OCAxMi4wMDQ4IDAgMCAwIDE0LjY4NjQtMS43NjVBMTEuOTcyNSAxMS45NzI1IDAgMCAwIDIyLjI4MDggNS44MzZhMS4wNjUyIDEuMDY1MiAwIDAgMC0xLjY3MjctLjIzNDV6TTMuNTYxNCAzLjQ3MzdBMTEuOTcxNiAxMS45NzE2IDAgMCAwIDEuNjk2NyAxOC4xMzdhMS4wNjUyIDEuMDY1MiAwIDAgMCAxLjY3MjcuMjM0NUw1LjMzIDE2LjQyMzhjLjM1NTQtLjMxMDIuNTI4LS44MTYuMzMxNC0xLjI0NDQtMS4zMTM2LTIuNzQ3LS44MTYtNi4wMjIyIDEuMzM5NC04LjE3NDlDOS4xNTUzIDQuODUyIDEyLjQzNTEgNC4zNTQzIDE1LjE4NSA1LjY2NmMuNDAwNi4xNzkxLjg2OTUuMDMwNSAxLjE4MjQtLjI3NjlsMi4wMTQyLTIuMDEyM2ExLjA2MzQgMS4wNjM0IDAgMCAwLS4xOTItMS42NzA4QTEyLjAwODUgMTIuMDA4NSAwIDAgMCAzLjUxOSAzLjUyNzJ6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": [
+      "com.carriez.flutter_hbb"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "RustDesk.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.carriez.rustdesk"
+    ],
+    "processNames": [
+      "RustDesk"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.rustdesk.RustDesk"
+    ],
+    "snapNames": [],
+    "processNames": [
+      "rustdesk"
+    ]
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": [
+    "network.ruleSets",
+    "linux.processNames"
+  ]
+}

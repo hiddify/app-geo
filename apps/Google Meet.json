@@ -1,0 +1,30 @@
+{
+  "name": "Google Meet",
+  "tags": [
+    "conferencing"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDA4OTdCIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R29vZ2xlIE1lZXQ8L3RpdGxlPjxwYXRoIGQ9Ik01LjUzIDIuMTMgMCA3Ljc1aDUuNTN6bS4zOTggMHY1LjYyaDcuNjA4djMuNjVsNS40Ny00LjQ1Yy0uMDE0LTEuMjIuMDMxLTIuMjUtLjAyNS0zLjQ2LS4xNDgtMS4wOS0xLjI4Ny0xLjQ3LTIuMjM2LTEuMzZ6TTIzLjEgNC4zMmMtLjgwMi4yOTUtMS4zNTguOTk1LTIuMDQ3IDEuNDktMi41MDYgMi4wNS00Ljk4MiA0LjEyLTcuNDY4IDYuMTkgMy4wMjUgMi41OSA2LjA0IDUuMTggOS4wNjUgNy43NiAxLjIxOC42NzEgMS40MjgtLjgxNCAxLjMyOC0xLjY0di0xM2EuODI4LjgyOCAwIDAgMC0uODc3LS44MjV6TS4wMzggOC4xNXY3LjdoNS41M3YtNy43em0xMy41NzcgOC4xSDYuMDA4djUuNjJjMy44NjQtLjAwNiA3LjczNy4wMTEgMTEuNTgtLjAwOSAxLjAyLS4wNyAxLjYxOC0xLjEyIDEuNDY4LTIuMDd2LTIuNTFsLTUuNDctNC42OHYzLjY1em0tMTMuNTc3IDBjLjAyIDEuNDQtLjA0MSAyLjg4LjAzMyA0LjMxLjE2Mi45NDggMS4xNTggMS40MyAyLjA0NyAxLjMxaDMuNDY0di01LjYyeiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.google.android.apps.tachyon"
+    ]
+  },
+  "windows": {
+    "processNames": []
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": []
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": []
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": [
+    "network.ruleSets"
+  ]
+}

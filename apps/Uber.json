@@ -1,0 +1,30 @@
+{
+  "name": "Uber",
+  "tags": [
+    "maps"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VWJlcjwvdGl0bGU+PHBhdGggZD0iTTAgNy45N3Y0Ljk1OGMwIDEuODY3IDEuMzAyIDMuMTAxIDMgMy4xMDEuODI2IDAgMS41NjItLjMxNiAyLjA5NC0uODd2LjczNkg2LjI3VjcuOTdINS4wODJ2NC44ODhjMCAxLjI1Ny0uODUgMi4xMDYtMS45NDcgMi4xMDYtMS4xMSAwLTEuOTQ2LS44MjctMS45NDYtMi4xMDZWNy45NzFIMHptNy40NCAwdjcuOTI1aDEuMTN2LS43MjVjLjUyMS41MzIgMS4yNTcuODYgMi4wNi44NmEzLjAwNiAzLjAwNiAwIDAgMCAzLjAzNC0zLjAxIDMuMDEgMy4wMSAwIDAgMC0zLjAzMy0zLjAyNCAyLjg2IDIuODYgMCAwIDAtMi4wNDkuODYxVjcuOTcxSDcuNDM5em05Ljg2OSAyLjAzOGMtMS42ODcgMC0yLjk2NSAxLjM3LTIuOTY1IDMgMCAxLjcyIDEuMzM0IDMuMDEgMy4wNjYgMy4wMSAxLjA1MyAwIDEuOTEzLS40NjMgMi40OS0xLjIzM2wtLjgyNi0uNjExYy0uNDMuNTc3LS45OTYuODQ3LTEuNjY0Ljg0Ny0uOTczIDAtMS43NTMtLjctMS45MTItMS42NGg0LjY5N3YtLjM3M2MwLTEuNzItMS4yMjItMy0yLjg4Ni0zem02LjI5NS4wNjhjLS42MzQgMC0xLjA5OC4yOTQtMS4zODEuNzU4di0uNzEzaC0xLjEzMXY1Ljc3NGgxLjE0MlYxMi42MWMwLS44OTQuNTQ0LTEuNDcgMS4yOTEtMS40N0gyNHYtMS4wNjVoLS4zOTZ6bS02LjMxOS45MjhjLjg1IDAgMS41NjQuNTg4IDEuNzU2IDEuNDdIMTUuNTJjLjIwMy0uODgyLjkxNi0xLjQ3IDEuNzY1LTEuNDd6bS02LjczMi4wMTJjMS4wODYgMCAxLjk4Ljg4MyAxLjk4IDIuMDA0YTEuOTkzIDEuOTkzIDAgMCAxLTEuOTggMi4wMDFBMS45ODkgMS45ODkgMCAwIDEgOC41NiAxMy4wMmExLjk5IDEuOTkgMCAwIDEgMS45OTItMi4wMDR6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": [
+      "com.ubercab"
+    ]
+  },
+  "windows": {
+    "processNames": []
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": []
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": []
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-uber.srs"
+    ]
+  },
+  "todo": []
+}

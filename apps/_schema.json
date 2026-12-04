@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "App preset",
+  "description": "One app that routing rules can pick. See FORMAT.md.",
+  "type": "object",
+  "required": ["name", "tags", "icon", "android", "windows", "macos", "linux", "network", "todo"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "type": "string", "minLength": 1, "description": "The app's name; also its id and file name." },
+    "tags": { "$ref": "#/$defs/names", "minItems": 1, "description": "Tags from _tags.json." },
+    "icon": { "type": "string", "contentEncoding": "base64", "description": "An SVG, or a PNG up to 128 px when no SVG exists; empty when none is found yet (then icon is in todo)." },
+    "android": {
+      "type": "object", "additionalProperties": false, "required": ["packageNames"],
+      "properties": {
+        "packageNames": { "$ref": "#/$defs/names", "items": { "pattern": "^[A-Za-z][\\w]*(\\.[A-Za-z_][\\w]*)+$" } }
+      }
+    },
+    "windows": {
+      "type": "object", "additionalProperties": false, "required": ["processNames"],
+      "properties": {
+        "processNames": { "$ref": "#/$defs/names", "items": { "pattern": "(?i)\\.exe$" } }
+      }
+    },
+    "macos": {
+      "type": "object", "additionalProperties": false, "required": ["bundleIds", "processNames"],
+      "properties": {
+        "bundleIds": { "$ref": "#/$defs/names", "items": { "pattern": "^[\\w-]+(\\.[\\w-]+)+$" } },
+        "processNames": { "$ref": "#/$defs/names" }
+      }
+    },
+    "linux": {
+      "type": "object", "additionalProperties": false, "required": ["flatpakIds", "snapNames", "processNames"],
+      "properties": {
+        "flatpakIds": { "$ref": "#/$defs/names" },
+        "snapNames": { "$ref": "#/$defs/names" },
+        "processNames": { "$ref": "#/$defs/names" }
+      }
+    },
+    "network": {
+      "type": "object", "additionalProperties": false, "required": ["ruleSets"],
+      "properties": {
+        "ruleSets": { "$ref": "#/$defs/names", "items": { "pattern": "^https://raw\\.githubusercontent\\.com/.+\\.srs$" } }
+      }
+    },
+    "todo": { "$ref": "#/$defs/names", "description": "Names of the fields still missing or unconfirmed, e.g. icon, network.ruleSets. Ignored by the app." }
+  },
+  "$defs": {
+    "names": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } }
+  }
+}

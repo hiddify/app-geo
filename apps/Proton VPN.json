@@ -1,0 +1,38 @@
+{
+  "name": "Proton VPN",
+  "tags": [
+    "vpn"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjNjZERUIxIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+UHJvdG9uIFZQTjwvdGl0bGU+PHBhdGggZD0ibTEwLjE3NiAyMC4wNTguODU4LTEuMjggNi41MTMtOS44MzhjLjU3LS44Ni4wMjYtMi4wMTQtMS4wMDUtMi4xMzFMLjM3OCA0Ljk1bDguMzczIDE1LjA1NWEuODQuODQgMCAwIDAgMS40MjQuMDUyaC4wMDF6TTIzLjU4NiA3LjE0bC05LjY2MiAxNC42MWMtMS4wMzYgMS41NjctMy4zOCAxLjQ3OC00LjI5My0uMTYybC0uMDkzLS4xNjhjLjMtLjAxLjU5NC0uMDg2Ljg1NS0uMjM1YTEuODUgMS44NSAwIDAgMCAuNjEyLS41N2wuODYtMS4yOCA2LjUxNi05Ljg0NGMuNDYtLjY5NC41MjUtMS41Ni4xNzMtMi4zMTRhMi4zNzUgMi4zNzUgMCAwIDAtMS44OTktMS4zNjRMLjQ5MyAzLjk1NmwtLjQ3Ni0uMDU0Qy0uMTYzIDIuMzkyIDEuMTAxLjk1IDIuNzg0IDEuMTQzbDE4Ljk5MSAyLjE2YzEuODU2LjIxIDIuODM1IDIuMjg5IDEuODEyIDMuODM4eiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "ch.protonvpn.android"
+    ]
+  },
+  "windows": {
+    "processNames": []
+  },
+  "macos": {
+    "bundleIds": [
+      "ch.protonvpn.mac"
+    ],
+    "processNames": [
+      "ProtonVPN"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.protonvpn.www"
+    ],
+    "snapNames": [],
+    "processNames": []
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": [
+    "windows.processNames",
+    "linux.processNames",
+    "network.ruleSets"
+  ]
+}

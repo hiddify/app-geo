@@ -1,0 +1,40 @@
+{
+  "name": "Git",
+  "tags": [
+    "developer"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjRjAzQzJFIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0PC90aXRsZT48cGF0aCBkPSJNMTMuMDkgMjMuNTQ5YTEuNTQgMS41NCAwIDAgMS0yLjE4IDBMLjQ1MSAxMy4wODlhMS41NCAxLjU0IDAgMCAxIDAtMi4xNzlsNy4xOTEtNy4xOSAyLjczMyAyLjczM2ExLjg1IDEuODUgMCAwIDAgLjk2NCAyLjMyNnY2LjY2YTEuODQ5IDEuODQ5IDAgMSAwIDEuNTQgMFY4Ljk1N2wyLjUwOCAyLjUwOGExLjg1IDEuODUgMCAxIDAgMS4wOS0xLjA5bC0yLjYzNC0yLjYzNGExLjg1IDEuODUgMCAwIDAtMi4zNzgtMi4zNzdMOC43MyAyLjYzIDEwLjkxLjQ1MWExLjU0IDEuNTQgMCAwIDEgMi4xNzkgMGwxMC40NTkgMTAuNDZhMS41NCAxLjU0IDAgMCAxIDAgMi4xNzl6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": []
+  },
+  "windows": {
+    "processNames": [
+      "git.exe",
+      "git-remote-https.exe",
+      "git-remote-http.exe",
+      "git-credential-manager.exe",
+      "git-lfs.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": [
+      "git",
+      "git-remote-https",
+      "git-remote-http"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "git",
+      "git-remote-https",
+      "git-remote-http"
+    ]
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": []
+}

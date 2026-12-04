@@ -1,0 +1,47 @@
+{
+  "name": "TeamViewer",
+  "tags": [
+    "remote-desktop"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDUwQTUyIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGVhbVZpZXdlcjwvdGl0bGU+PHBhdGggZD0ibTIwLjE3IDExLjk5OC02LjIyNS0zLjQwMS42ODUgMi4xNDRIOS4zN2wuNjg0LTIuMTQ1TDMuODI5IDEybDYuMjI1IDMuNDA0LS42ODMtMi4xNDdoNS4yNmwtLjY4NiAyLjE0N3pNMjAuNDQ4IDBIMy41NTNBMy41NTMgMy41NTMgMCAwIDAgLjAwMSAzLjU1MnYxNi44OTVBMy41NTMgMy41NTMgMCAwIDAgMy41NTMgMjRoMTYuODk1QTMuNTUzIDMuNTUzIDAgMCAwIDI0IDIwLjQ0N1YzLjU1MkEzLjU1MyAzLjU1MyAwIDAgMCAyMC40NDggMHpNMTIgMjEuNjQ2Yy01LjMyOCAwLTkuNjQ4LTQuMzItOS42NDgtOS42NDggMC01LjMyOSA0LjMyLTkuNjQ2IDkuNjQ4LTkuNjQ2UzIxLjY1IDYuNjcyIDIxLjY1IDEycy00LjMyIDkuNjQ4LTkuNjQ5IDkuNjQ4eiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.teamviewer.teamviewer.market.mobile"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "TeamViewer.exe",
+      "TeamViewer_Desktop.exe",
+      "tv_w32.exe",
+      "tv_x64.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.teamviewer.TeamViewer"
+    ],
+    "processNames": [
+      "TeamViewer",
+      "TeamViewer_Desktop",
+      "TeamViewer_Service"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "TeamViewer",
+      "teamviewerd"
+    ]
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-teamviewer.srs"
+    ]
+  },
+  "todo": [
+    "linux.processNames",
+    "macos.processNames"
+  ]
+}

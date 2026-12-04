@@ -1,0 +1,30 @@
+{
+  "name": "Internet Download Manager",
+  "tags": [
+    "download"
+  ],
+  "icon": "",
+  "android": {
+    "packageNames": []
+  },
+  "windows": {
+    "processNames": [
+      "IDMan.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": []
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": []
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": [
+    "icon"
+  ]
+}

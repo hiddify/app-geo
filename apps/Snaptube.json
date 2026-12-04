@@ -1,0 +1,32 @@
+{
+  "name": "Snaptube",
+  "tags": [
+    "video",
+    "download"
+  ],
+  "icon": "",
+  "android": {
+    "packageNames": [
+      "com.snaptube.premium"
+    ]
+  },
+  "windows": {
+    "processNames": []
+  },
+  "macos": {
+    "bundleIds": [],
+    "processNames": []
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": []
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": [
+    "icon",
+    "network.ruleSets"
+  ]
+}

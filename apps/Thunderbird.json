@@ -1,0 +1,39 @@
+{
+  "name": "Thunderbird",
+  "tags": [
+    "email"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMEE4NEZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGh1bmRlcmJpcmQ8L3RpdGxlPjxwYXRoIGQ9Ik05Ljk0OCA0LjQ0NGgtLjAwNWMtMS45Mi43ODgtMi4xMjYgMi41NS0xLjgxNyAzLjQ5OXYuMDJDOS4yMzYgNy4xOCAxMC42NTggNi43NiAxMiA2Ljc2YzMuMjYgMCA1LjkwMiAyLjE1NiA1LjkwMiA0LjgxNSAwIDIuNjYtMi42NDMgNC44MTYtNS45MDIgNC44MTZsLS4wODMtLjAwMmMtLjE1NS0uMDA2LS4zNTQtLjAxMy0uNDM1LjExOC0uMDk2LjE1Ni4xMTYuMzk3LjIzOC41MzYgMS4yNzQgMS40NDEgMy4xMjMgMS42MjIgMy42MDggMS42N2wuMDc2LjAwOGMtNC4yODEuNDE0LTkuMzA0LTIuMzItOS4zMDYtNy4wNzYgMC0xLjEyLjQxNC0yLjA3MyAxLjA3NS0yLjgzbC0uMDA1LS4wMDJoLS4wMDNDNy4zMSA2LjM4IDYuMzc2IDMuNDcgNC42MjkgMi44OThjLS4xMjQtLjA0LS4yNDYuMDU0LS4yNjIuMTgzLS4yMyAxLjkyNC0uNzI3IDIuNTktMS4yNjQgMy4zMS0uODA1IDEuMDgtMS4zOSAyLjMyOC0xLjM2NSAzLjY5OGExMC45OSAxMC45OSAwIDAgMS0uNzA1LTEuOTFjLS4wMjQtLjA5LS4xNy0uMzY1LS4zMzMtLjI3Mi0uMTMuMDcyLS4yMjcuMjc0LS4yOTYuNDg1QTEyLjEzNyAxMi4xMzcgMCAwIDAgMCAxMS40ODljMCA2LjUzNiA1LjQ3NSAxMiAxMiAxMiA2LjYyNyAwIDEyLTUuMzcyIDEyLTEyIDAtMi41MjYtLjc4MS00Ljg3LTIuMTE1LTYuODA1bC4xNjctLjAwMmMuNTE4IDAgMS4wMjQuMDQ1IDEuNTEuMTI5LS43MzQtLjgxNi0xLjcyNC0xLjQ3NS0yLjg3Ny0xLjkwNGE4LjU0IDguNTQgMCAwIDEgMi40OTQtLjQ5NWMtMS40MjYtMS4xNjYtMy41MDgtMS45LTUuODI3LTEuOS0zLjM1NSAwLTYuNjQ4IDEuMjktNy40MDQgMy45M3ptLjY4MiA5LjE2NmMtLjg3LS45MDUtMy40NzMtMy45MS0zLjQ3My0zLjkxbC4yMDIuMDEgNC4wNzUgMy4wNDJjLjMwNS4yMjMuNzQuMjIgMS4wNDMtLjAwNGwzLjk5Ni0zLjAzNC4yMTItLjAxOHMtMi41MTggMi45MzUtMy40ODMgMy45Yy0uOTY0Ljk2OC0xLjcwMy45MTktMi41NzIuMDE0em0yLjc3NC0xMC4wODNzLjA1NS42MjUtLjU3Ni44MjRjLS43MjIuMjI3LTEuMDQyLS4zOC0xLjA0Mi0uMzhzLjA5LS40MTcuNjc2LS42MWMuNjI2LS4yMDYuOTQyLjE2Ni45NDIuMTY2eiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "net.thunderbird.android"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "thunderbird.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "org.mozilla.thunderbird"
+    ],
+    "processNames": [
+      "thunderbird"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [
+      "thunderbird"
+    ],
+    "processNames": [
+      "thunderbird",
+      "thunderbird-bin"
+    ]
+  },
+  "network": {
+    "ruleSets": []
+  },
+  "todo": []
+}
