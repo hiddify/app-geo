@@ -1,0 +1,43 @@
+{
+  "name": "Tor Browser",
+  "tags": [
+    "browser",
+    "vpn"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjN0Q0Njk4IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VG9yIEJyb3dzZXI8L3RpdGxlPjxwYXRoIGQ9Ik0xMiAyMS44MnYtMS40NkE4LjM2IDguMzYgMCAwMDIwLjM2IDEyIDguMzYgOC4zNiAwIDAwMTIgMy42NFYyLjE4QTkuODMgOS44MyAwIDAxMjEuODIgMTIgOS44MyA5LjgzIDAgMDExMiAyMS44MnptMC01LjA5QTQuNzQgNC43NCAwIDAwMTYuNzMgMTIgNC43NCA0Ljc0IDAgMDAxMiA3LjI3VjUuODJBNi4xNyA2LjE3IDAgMDExOC4xOCAxMiA2LjE3IDYuMTcgMCAwMTEyIDE4LjE4em0wLTcuMjdBMi41NCAyLjU0IDAgMDExNC41NSAxMiAyLjU0IDIuNTQgMCAwMTEyIDE0LjU0ek0wIDEyYTEyIDEyIDAgMDAxMiAxMiAxMiAxMiAwIDAwMTItMTJBMTIgMTIgMCAwMDEyIDAgMTIgMTIgMCAwMDAgMTJ6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": [
+      "org.torproject.torbrowser"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "firefox.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "org.torproject.torbrowser"
+    ],
+    "processNames": [
+      "firefox"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "org.torproject.torbrowser-launcher"
+    ],
+    "snapNames": [],
+    "processNames": []
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tor.srs",
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/tor.srs"
+  ],
+  "todo": [
+    "windows.processNames",
+    "macos.processNames",
+    "linux.snapNames",
+    "linux.processNames"
+  ]
+}

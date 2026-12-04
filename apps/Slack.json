@@ -1,0 +1,47 @@
+{
+  "name": "Slack",
+  "tags": [
+    "productivity",
+    "messenger"
+  ],
+  "icon": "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",
+  "android": {
+    "packageNames": [
+      "com.Slack"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "Slack.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.tinyspeck.slackmacgap"
+    ],
+    "processNames": [
+      "Slack",
+      "Slack Helper",
+      "Slack Helper (GPU)",
+      "Slack Helper (Plugin)",
+      "Slack Helper (Renderer)"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.slack.Slack"
+    ],
+    "snapNames": [
+      "slack"
+    ],
+    "processNames": [
+      "slack"
+    ]
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-slack.srs"
+  ],
+  "todo": [
+    "linux.processNames"
+  ]
+}

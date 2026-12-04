@@ -1,0 +1,15 @@
+{
+  "name": "Internet Download Manager",
+  "tags": [
+    "download"
+  ],
+  "icon": "",
+  "windows": {
+    "processNames": [
+      "IDMan.exe"
+    ]
+  },
+  "todo": [
+    "icon"
+  ]
+}

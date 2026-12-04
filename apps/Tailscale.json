@@ -1,0 +1,43 @@
+{
+  "name": "Tailscale",
+  "tags": [
+    "vpn"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMjQyNDI0IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGFpbHNjYWxlPC90aXRsZT48cGF0aCBkPSJNMjQgMTJhMyAzIDAgMSAxLTYgMCAzIDMgMCAwIDEgNiAwem0tOSA5YTMgMyAwIDEgMS02IDAgMyAzIDAgMCAxIDYgMHptMC05YTMgMyAwIDEgMS02IDAgMyAzIDAgMCAxIDYgMHptNi02YTMgMyAwIDEgMSAwLTYgMyAzIDAgMCAxIDAgNnptMC0uNWEyLjUgMi41IDAgMSAwIDAtNSAyLjUgMi41IDAgMCAwIDAgNXpNMyAyNGEzIDMgMCAxIDEgMC02IDMgMyAwIDAgMSAwIDZ6bTAtLjVhMi41IDIuNSAwIDEgMCAwLTUgMi41IDIuNSAwIDAgMCAwIDV6bTE4IC41YTMgMyAwIDEgMSAwLTYgMyAzIDAgMCAxIDAgNnptMC0uNWEyLjUgMi41IDAgMSAwIDAtNSAyLjUgMi41IDAgMCAwIDAgNXpNNiAxMmEzIDMgMCAxIDEtNiAwIDMgMyAwIDAgMSA2IDB6bTktOWEzIDMgMCAxIDEtNiAwIDMgMyAwIDAgMSA2IDB6bS0zIDIuNWEyLjUgMi41IDAgMSAwIDAtNSAyLjUgMi41IDAgMCAwIDAgNXpNNiAzYTMgMyAwIDEgMS02IDAgMyAzIDAgMCAxIDYgMHpNMyA1LjVhMi41IDIuNSAwIDEgMCAwLTUgMi41IDIuNSAwIDAgMCAwIDV6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": [
+      "com.tailscale.ipn"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "tailscale-ipn.exe",
+      "tailscaled.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "io.tailscale.ipn.macsys",
+      "io.tailscale.ipn.macos"
+    ],
+    "processNames": [
+      "Tailscale",
+      "io.tailscale.ipn.macsys.network-extension"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "tailscaled",
+      "tailscale"
+    ]
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tailscale.srs"
+  ],
+  "todo": [
+    "linux.flatpakIds",
+    "linux.snapNames"
+  ]
+}

@@ -1,0 +1,140 @@
+"""Checks every app preset against the format (format.md, _schema.json) and across files.
+
+  python -I -X utf8 tool/validate.py
+
+Prints one line per problem and exits 1 when there is any. Stdlib only.
+"""
+
+import glob
+import json
+import os
+import re
+import sys
+
+DIR = os.path.join(os.path.dirname(__file__), '..', 'apps')
+FIELDS = {
+    'android': {'packageNames': r'[A-Za-z]\w*(\.[A-Za-z_]\w*)+'},
+    'windows': {'processNames': r'(?i).+\.exe'},
+    'macos': {'bundleIds': r'[\w-]+(\.[\w-]+)+', 'processNames': r'.+'},
+    'linux': {'flatpakIds': r'[\w-]+(\.[\w-]+){2,}', 'snapNames': r'[a-z0-9-]+', 'processNames': r'.+'},
+}
+RULE_SET = r'https://raw\.githubusercontent\.com/[^\s]+\.srs'
+TOP = ['name', 'tags', 'icon', *FIELDS, 'ruleSets', 'todo']
+
+
+def names(value, empty=False):
+    return isinstance(value, list) and (empty or value) and all(isinstance(v, str) and v for v in value)
+
+
+def check(path, app, tags, errors):
+    def bad(msg):
+        errors.append(f'{os.path.basename(path)}: {msg}')
+
+    if not isinstance(app, dict):
+        return bad('not an object')
+    for key in app:
+        if key not in TOP:
+            bad(f'unknown field {key}')
+    if list(app) != [k for k in TOP if k in app]:
+        bad('fields out of order')
+    for key in ['name', 'tags', 'icon', 'todo']:
+        if key not in app:
+            bad(f'{key} missing')
+    if app.get('name') != os.path.basename(path)[:-5]:
+        bad('name differs from the file name')
+    if not names(app.get('tags')):
+        bad('tags missing')
+    else:
+        for t in app['tags']:
+            if t not in tags:
+                bad(f'tag {t} is not in _tags.json')
+        if not any(not t.startswith('region:') for t in app['tags']):
+            bad('no category tag')
+    if app.get('icon'):
+        import base64
+        try:
+            data = base64.b64decode(app['icon'], validate=True)
+            if b'<svg' not in data[:2000] and not data.startswith(bytes.fromhex('89504e47')):
+                bad('icon is neither SVG nor PNG')
+        except ValueError:
+            bad('icon is not base64')
+    for block, keys in FIELDS.items():
+        if block not in app:
+            continue
+        if not isinstance(app[block], dict) or list(app[block]) != list(keys):
+            bad(f'{block} must hold exactly {", ".join(keys)}')
+            continue
+        for key, value in app[block].items():
+            if key not in keys:
+                bad(f'unknown field {block}.{key}')
+            elif not names(value, empty=True):
+                bad(f'{block}.{key} must be a list of strings')
+            else:
+                if len(set(value)) != len(value):
+                    bad(f'{block}.{key} has duplicates')
+                for v in value:
+                    if not re.fullmatch(keys[key], v):
+                        bad(f'{block}.{key}: bad value {v}')
+    if not names(app.get('todo'), empty=True):
+        bad('todo must be a list of strings')
+        return
+    if 'ruleSets' in app:
+        if not names(app['ruleSets'], empty=True):
+            bad('ruleSets must be a list of strings')
+        else:
+            if len(set(app['ruleSets'])) != len(app['ruleSets']):
+                bad('ruleSets has duplicates')
+            for v in app['ruleSets']:
+                if not re.fullmatch(RULE_SET, v):
+                    bad(f'ruleSets: bad value {v}')
+            if not app['ruleSets'] and 'ruleSets' not in app['todo']:
+                bad('ruleSets is empty but not in todo')
+    filled = {f'{b}.{k}' for b in FIELDS if isinstance(app.get(b), dict) for k, v in app[b].items() if v}
+    if app.get('ruleSets'):
+        filled.add('ruleSets')
+    if not filled and not app['todo']:
+        bad('no data at all, and no todo saying what is missing')
+    if not app.get('icon') and 'icon' not in app['todo']:
+        bad('icon is empty but not in todo')
+    for b in FIELDS:
+        for k, v in (app.get(b) or {}).items() if isinstance(app.get(b), dict) else []:
+            if not v and f'{b}.{k}' not in app['todo']:
+                bad(f'{b}.{k} is empty but not in todo')
+    for t in app['todo']:
+        if t in filled:
+            continue  # filled but unconfirmed, e.g. a shared process name
+        if t not in {'icon', *(['ruleSets'] if 'ruleSets' in app else []),
+                     *{f'{b}.{k}' for b in FIELDS if b in app for k in FIELDS[b]}}:
+            bad(f'todo names {t}, which is not a field of this file')
+
+
+def main():
+    with open(os.path.join(DIR, '_tags.json'), encoding='utf-8') as f:
+        meta = json.load(f)
+    tags = {t['tag'] for t in meta['categories'] + meta['regions']}
+    errors, owners = [], {}
+    paths = sorted(p for p in glob.glob(os.path.join(DIR, '*.json')) if not os.path.basename(p).startswith('_'))
+    for path in paths:
+        try:
+            with open(path, encoding='utf-8') as f:
+                app = json.load(f)
+        except ValueError as e:
+            errors.append(f'{os.path.basename(path)}: not valid JSON ({e})')
+            continue
+        check(path, app, tags, errors)
+        # an id names one app; process names may be shared, and those are listed in the apps' todo
+        for block, key in [('android', 'packageNames'), ('macos', 'bundleIds'), ('linux', 'flatpakIds'),
+                           ('linux', 'snapNames')]:
+            for v in (app.get(block) or {}).get(key, []) if isinstance(app.get(block), dict) else []:
+                owners.setdefault((block, key, v.lower()), []).append(app.get('name'))
+    for (block, key, v), apps in sorted(owners.items()):
+        if len(apps) > 1:
+            errors.append(f'{block}.{key} {v} is in several apps: {", ".join(apps)}')
+    for e in errors:
+        print(e)
+    todo = sum(1 for p in paths if json.load(open(p, encoding='utf-8')).get('todo'))
+    print(f'{len(paths)} apps, {len(errors)} problems, {todo} with todo items')
+    sys.exit(1 if errors else 0)
+
+
+main()

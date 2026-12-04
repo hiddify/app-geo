@@ -1,0 +1,33 @@
+{
+  "name": "Binance",
+  "tags": [
+    "crypto"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjRjBCOTBCIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+QmluYW5jZTwvdGl0bGU+PHBhdGggZD0iTTE2LjYyNCAxMy45MjAybDIuNzE3NSAyLjcxNTQtNy4zNTMgNy4zNTMtNy4zNTMtNy4zNTIgMi43MTc1LTIuNzE2NCA0LjYzNTUgNC42NTk1IDQuNjM1Ni00LjY1OTV6bTQuNjM2Ni00LjYzNjZMMjQgMTJsLTIuNzE1NCAyLjcxNjRMMTguNTY4MiAxMmwyLjY5MjQtMi43MTY0em0tOS4yNzIuMDAxbDIuNzE2MyAyLjY5MTQtMi43MTY0IDIuNzE3NHYtLjAwMUw5LjI3MjEgMTJsMi43MTY0LTIuNzE1NHptLTkuMjcyMi0uMDAxTDUuNDA4OCAxMmwtMi42OTE0IDIuNjkyNEwwIDEybDIuNzE2NC0yLjcxNjR6TTExLjk4ODUuMDExNWw3LjM1MyA3LjMyOS0yLjcxNzQgMi43MTU0LTQuNjM1Ni00LjYzNTYtNC42MzU1IDQuNjU5NS0yLjcxNzQtMi43MTU0IDcuMzUzLTcuMzUzeiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.binance.dev"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "Binance.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.binance.BinanceDesktop"
+    ],
+    "processNames": [
+      "Binance",
+      "Binance Helper",
+      "Binance Helper (GPU)",
+      "Binance Helper (Plugin)",
+      "Binance Helper (Renderer)"
+    ]
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-binance.srs"
+  ],
+  "todo": []
+}

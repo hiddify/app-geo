@@ -1,0 +1,45 @@
+{
+  "name": "Google Chrome",
+  "tags": [
+    "browser"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjNDI4NUY0IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R29vZ2xlIENocm9tZTwvdGl0bGU+PHBhdGggZD0iTTEyIDBDOC4yMSAwIDQuODMxIDEuNzU3IDIuNjMyIDQuNTAxbDMuOTUzIDYuODQ4QTUuNDU0IDUuNDU0IDAgMCAxIDEyIDYuNTQ1aDEwLjY5MUExMiAxMiAwIDAgMCAxMiAwek0xLjkzMSA1LjQ3QTExLjk0MyAxMS45NDMgMCAwIDAgMCAxMmMwIDYuMDEyIDQuNDIgMTAuOTkxIDEwLjE4OSAxMS44NjRsMy45NTMtNi44NDdhNS40NSA1LjQ1IDAgMCAxLTYuODY1LTIuMjl6bTEzLjM0MiAyLjE2NmE1LjQ0NiA1LjQ0NiAwIDAgMSAxLjQ1IDcuMDlsLjAwMi4wMDFoLS4wMDJsLTUuMzQ0IDkuMjU3Yy4yMDYuMDEuNDEzLjAxNi42MjEuMDE2IDYuNjI3IDAgMTItNS4zNzMgMTItMTIgMC0xLjU0LS4yOS0zLjAxMS0uODE4LTQuMzY0ek0xMiAxNi4zNjRhNC4zNjQgNC4zNjQgMCAxIDEgMC04LjcyOCA0LjM2NCA0LjM2NCAwIDAgMSAwIDguNzI4WiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.android.chrome"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "chrome.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.google.Chrome"
+    ],
+    "processNames": [
+      "Google Chrome",
+      "Google Chrome Helper",
+      "Google Chrome Helper (GPU)",
+      "Google Chrome Helper (Renderer)",
+      "Google Chrome Helper (Alerts)",
+      "Google Chrome Helper (Aperitif)",
+      "Google Chrome Helper (Aperitif GPU)",
+      "Google Chrome Helper (Aperitif Renderer)",
+      "Google Chrome Helper (Aperitif Alerts)"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.google.Chrome"
+    ],
+    "snapNames": [],
+    "processNames": [
+      "chrome"
+    ]
+  },
+  "todo": [
+    "linux.snapNames"
+  ]
+}

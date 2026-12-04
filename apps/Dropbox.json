@@ -1,0 +1,41 @@
+{
+  "name": "Dropbox",
+  "tags": [
+    "cloud-storage"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDA2MUZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+RHJvcGJveDwvdGl0bGU+PHBhdGggZD0iTTYgMS44MDdMMCA1LjYyOWw2IDMuODIyIDYuMDAxLTMuODIyTDYgMS44MDd6TTE4IDEuODA3bC02IDMuODIyIDYgMy44MjIgNi0zLjgyMi02LTMuODIyek0wIDEzLjI3NGw2IDMuODIyIDYuMDAxLTMuODIyTDYgOS40NTJsLTYgMy44MjJ6TTE4IDkuNDUybC02IDMuODIyIDYgMy44MjIgNi0zLjgyMi02LTMuODIyek02IDE4LjM3MWw2LjAwMSAzLjgyMiA2LTMuODIyLTYtMy44MjJMNiAxOC4zNzF6Ii8+PC9zdmc+",
+  "android": {
+    "packageNames": [
+      "com.dropbox.android"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "Dropbox.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.getdropbox.dropbox"
+    ],
+    "processNames": [
+      "Dropbox"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.dropbox.Client"
+    ],
+    "snapNames": [],
+    "processNames": [
+      "dropbox"
+    ]
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-dropbox.srs"
+  ],
+  "todo": [
+    "linux.snapNames",
+    "linux.processNames"
+  ]
+}

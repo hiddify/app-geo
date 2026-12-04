@@ -1,0 +1,43 @@
+{
+  "name": "Docker Desktop",
+  "tags": [
+    "developer"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjNjE3MkZGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+RG9ja2VyPC90aXRsZT48cGF0aCBkPSJNMjAuNSA1QTIuNSAyLjUgMCAwIDAgMTggNy41IDIuNSAyLjUgMCAwIDAgMTUuNSA1SDEydjJhMyAzIDAgMCAwIDMgM2gxLjV2MS41SDE1QTQuNSA0LjUgMCAwIDEgMTAuNSA3VjVINGE0IDQgMCAwIDAtNCA0djZhNCA0IDAgMCAwIDQgNGgxMWE0IDQgMCAwIDAgNC00di01aDJhMyAzIDAgMCAwIDMtM1Y1WiIvPjwvc3ZnPg==",
+  "windows": {
+    "processNames": [
+      "Docker Desktop.exe",
+      "com.docker.backend.exe",
+      "com.docker.build.exe",
+      "docker.exe",
+      "dockerd.exe",
+      "docker-scout.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.docker.docker"
+    ],
+    "processNames": [
+      "Docker Desktop",
+      "com.docker.backend"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "Docker Desktop",
+      "com.docker.backend"
+    ]
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-docker.srs"
+  ],
+  "todo": [
+    "macos.processNames",
+    "linux.flatpakIds",
+    "linux.snapNames",
+    "linux.processNames"
+  ]
+}

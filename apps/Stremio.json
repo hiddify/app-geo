@@ -1,0 +1,42 @@
+{
+  "name": "Stremio",
+  "tags": [
+    "video"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjNjg1Q0VFIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+U3RyZW1pbzwvdGl0bGU+PHBhdGggZD0iTTEyIDBhMS4yIDEuMiAwIDAgMC0uODUuMzU0TC4zNTMgMTEuMTVjLS40Ny40Ny0uNDcgMS4yMjcgMCAxLjY5N0wxMS4xNSAyMy42NDdhMS4yIDEuMiAwIDAgMCAxLjcgMGwxMC43OTctMTAuOGMuNDctLjQ3LjQ3LTEuMjI2IDAtMS42OTZMMTIuODUuMzU0QTEuMiAxLjIgMCAwIDAgMTIgMHptLTEuNjc0IDcuNTg2YS4yLjIgMCAwIDEgLjAwMiAwIC4yLjIgMCAwIDEgLjEyOS4wNGw1LjcyOSA0LjIxNGEuMi4yIDAgMCAxIDAgLjMyM2wtNS43MyA0LjIxM2EuMi4yIDAgMCAxLS4zMTctLjE2di04LjQzYS4yLjIgMCAwIDEgLjE4Ny0uMnoiLz48L3N2Zz4=",
+  "android": {
+    "packageNames": [
+      "com.stremio.one"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "stremio.exe",
+      "stremio-runtime.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.smartcodeltd.stremio"
+    ],
+    "processNames": [
+      "Stremio"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.stremio.Stremio"
+    ],
+    "snapNames": [],
+    "processNames": [
+      "stremio"
+    ]
+  },
+  "ruleSets": [],
+  "todo": [
+    "macos.processNames",
+    "linux.snapNames",
+    "linux.processNames",
+    "ruleSets"
+  ]
+}

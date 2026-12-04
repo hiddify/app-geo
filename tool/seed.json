@@ -1,0 +1,2675 @@
+[
+[
+"Telegram",
+"messenger",
+"",
+"AWML",
+[
+"org.telegram.messenger",
+"org.telegram.messenger.web"
+],
+{
+"cask": "telegram",
+"geosite": "telegram",
+"geoip": "telegram",
+"manual": {
+"android.packageNames": [
+"org.telegram.messenger",
+"org.telegram.messenger.web"
+],
+"windows.processNames": [
+"Telegram.exe",
+"TelegramWidgetHelper.exe"
+],
+"macos.bundleIds": [
+"ru.keepcoder.Telegram",
+"com.tdesktop.Telegram",
+"org.telegram.desktop"
+],
+"macos.processNames": [
+"Telegram",
+"TelegramShare",
+"CallsMediaHelper",
+"Telegram Lite"
+],
+"linux.processNames": [
+"Telegram",
+"telegram-desktop"
+]
+},
+"flathub": "org.telegram.desktop",
+"snap": "telegram-desktop"
+}
+],
+[
+"WhatsApp",
+"messenger",
+"",
+"AWM",
+[
+"com.whatsapp"
+],
+{
+"geosite": "whatsapp",
+"manual": {
+"macos.processNames": [
+"WhatsApp"
+]
+},
+"geoip": "facebook"
+}
+],
+[
+"Signal",
+"messenger",
+"",
+"AWML",
+[
+"org.thoughtcrime.securesms"
+],
+{
+"cask": "signal",
+"geosite": "signal",
+"manual": {
+"windows.processNames": [
+"Signal.exe"
+],
+"linux.processNames": [
+"signal-desktop"
+],
+"macos.bundleIds": [
+"org.whispersystems.signal-desktop"
+],
+"macos.processNames": [
+"Signal",
+"Signal Helper",
+"Signal Helper (GPU)",
+"Signal Helper (Plugin)",
+"Signal Helper (Renderer)"
+]
+}
+}
+],
+[
+"Discord",
+"messenger",
+"",
+"AWML",
+[
+"com.discord"
+],
+{
+"geosite": "discord",
+"manual": {
+"windows.processNames": [
+"Discord.exe"
+],
+"linux.processNames": [
+"Discord"
+],
+"macos.processNames": [
+"Discord",
+"Discord Helper",
+"Discord Helper (GPU)",
+"Discord Helper (Plugin)",
+"Discord Helper (Renderer)"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Viber",
+"messenger",
+"",
+"AWML",
+[
+"com.viber.voip"
+],
+{
+"geosite": "viber",
+"manual": {
+"windows.processNames": [
+"Viber.exe"
+],
+"linux.processNames": [
+"Viber"
+],
+"macos.processNames": [
+"Viber"
+]
+}
+}
+],
+[
+"Messenger",
+"messenger",
+"",
+"A",
+[
+"com.facebook.orca"
+],
+{
+"geosite": "messenger",
+"geoip": "facebook"
+}
+],
+[
+"imo",
+"messenger",
+"",
+"A",
+[
+"com.imo.android.imoim"
+],
+{}
+],
+[
+"Instagram",
+"social",
+"",
+"A",
+[
+"com.instagram.android",
+"com.instagram.lite"
+],
+{
+"geosite": "instagram",
+"geoip": "facebook"
+}
+],
+[
+"Threads",
+"social",
+"",
+"A",
+[
+"com.instagram.barcelona"
+],
+{
+"geosite": "threads",
+"geoip": "facebook"
+}
+],
+[
+"Facebook",
+"social",
+"",
+"A",
+[
+"com.facebook.katana",
+"com.facebook.lite"
+],
+{
+"geosite": "facebook",
+"geoip": "facebook"
+}
+],
+[
+"X",
+"social",
+"",
+"A",
+[
+"com.twitter.android"
+],
+{
+"geosite": "x",
+"geoip": "twitter"
+}
+],
+[
+"TikTok",
+"social video",
+"",
+"A",
+[
+"com.zhiliaoapp.musically",
+"com.ss.android.ugc.trill"
+],
+{
+"geosite": "tiktok"
+}
+],
+[
+"Snapchat",
+"social messenger",
+"",
+"A",
+[
+"com.snapchat.android"
+],
+{
+"geosite": "snap"
+}
+],
+[
+"Reddit",
+"social",
+"",
+"A",
+[
+"com.reddit.frontpage"
+],
+{
+"geosite": "reddit"
+}
+],
+[
+"Pinterest",
+"social",
+"",
+"A",
+[
+"com.pinterest"
+],
+{
+"geosite": "pinterest"
+}
+],
+[
+"LinkedIn",
+"social",
+"",
+"A",
+[
+"com.linkedin.android"
+],
+{
+"geosite": "linkedin"
+}
+],
+[
+"Google Chrome",
+"browser",
+"",
+"AWML",
+[
+"com.android.chrome"
+],
+{
+"cask": "google-chrome",
+"flathub": "com.google.Chrome",
+"manual": {
+"linux.processNames": [
+"chrome"
+],
+"macos.processNames": [
+"Google Chrome",
+"Google Chrome Helper",
+"Google Chrome Helper (GPU)",
+"Google Chrome Helper (Renderer)",
+"Google Chrome Helper (Alerts)",
+"Google Chrome Helper (Aperitif)",
+"Google Chrome Helper (Aperitif GPU)",
+"Google Chrome Helper (Aperitif Renderer)",
+"Google Chrome Helper (Aperitif Alerts)"
+],
+"windows.processNames": [
+"chrome.exe"
+],
+"macos.bundleIds": [
+"com.google.Chrome"
+]
+},
+"noNetwork": true
+}
+],
+[
+"Firefox",
+"browser",
+"",
+"AWML",
+[
+"org.mozilla.firefox"
+],
+{
+"cask": "firefox",
+"flathub": "org.mozilla.firefox",
+"snap": "firefox",
+"arch": "firefox",
+"manual": {
+"linux.processNames": [
+"firefox",
+"firefox-bin"
+],
+"macos.processNames": [
+"firefox"
+]
+},
+"noNetwork": true
+}
+],
+[
+"Microsoft Edge",
+"browser",
+"",
+"AWML",
+[
+"com.microsoft.emmx"
+],
+{
+"cask": "microsoft-edge",
+"flathub": "com.microsoft.Edge",
+"manual": {
+"windows.processNames": [
+"msedge.exe"
+],
+"linux.processNames": [
+"msedge"
+],
+"macos.processNames": [
+"Microsoft Edge",
+"Microsoft Edge Helper",
+"Microsoft Edge Helper (GPU)",
+"Microsoft Edge Helper (Plugin)",
+"Microsoft Edge Helper (Renderer)",
+"Microsoft Edge Helper (Alerts)"
+]
+},
+"todo": [
+"linux.processNames"
+],
+"noNetwork": true
+}
+],
+[
+"Brave",
+"browser",
+"",
+"AWML",
+[
+"com.brave.browser"
+],
+{
+"cask": "brave-browser",
+"flathub": "com.brave.Browser",
+"snap": "brave",
+"manual": {
+"linux.processNames": [
+"brave"
+],
+"windows.processNames": [
+"brave.exe"
+],
+"macos.processNames": [
+"Brave Browser",
+"Brave Browser Helper",
+"Brave Browser Helper (GPU)",
+"Brave Browser Helper (Plugin)",
+"Brave Browser Helper (Renderer)",
+"Brave Browser Helper (Alerts)"
+]
+},
+"todo": [
+"linux.processNames"
+],
+"noNetwork": true
+}
+],
+[
+"Opera",
+"browser",
+"",
+"AWML",
+[
+"com.opera.browser"
+],
+{
+"cask": "opera",
+"snap": "opera",
+"manual": {
+"linux.processNames": [
+"opera"
+],
+"windows.processNames": [
+"opera.exe"
+],
+"macos.processNames": [
+"Opera",
+"Opera Helper",
+"Opera Helper (GPU)",
+"Opera Helper (Plugin)",
+"Opera Helper (Renderer)",
+"Opera Helper (Alerts)"
+]
+},
+"todo": [
+"linux.processNames"
+],
+"noNetwork": true
+}
+],
+[
+"Vivaldi",
+"browser",
+"",
+"AWML",
+[
+"com.vivaldi.browser"
+],
+{
+"cask": "vivaldi",
+"flathub": "com.vivaldi.Vivaldi",
+"snap": "vivaldi",
+"manual": {
+"linux.processNames": [
+"vivaldi-bin"
+],
+"windows.processNames": [
+"vivaldi.exe"
+],
+"macos.processNames": [
+"Vivaldi",
+"Vivaldi Helper",
+"Vivaldi Helper (GPU)",
+"Vivaldi Helper (Plugin)",
+"Vivaldi Helper (Renderer)",
+"Vivaldi Helper (Alerts)"
+]
+},
+"noNetwork": true
+}
+],
+[
+"Tor Browser",
+"browser vpn",
+"",
+"AWML",
+[
+"org.torproject.torbrowser"
+],
+{
+"cask": "tor-browser",
+"flathub": "org.torproject.torbrowser-launcher",
+"geosite": "tor",
+"manual": {
+"macos.processNames": [
+"firefox"
+]
+},
+"geoip": "tor"
+}
+],
+[
+"Chromium",
+"browser",
+"",
+"ML",
+[],
+{
+"cask": "chromium",
+"flathub": "org.chromium.Chromium",
+"snap": "chromium",
+"arch": "chromium",
+"manual": {
+"linux.processNames": [
+"chromium"
+],
+"macos.bundleIds": [
+"org.chromium.Chromium"
+],
+"macos.processNames": [
+"Chromium",
+"Chromium Helper",
+"Chromium Helper (GPU)",
+"Chromium Helper (Plugin)",
+"Chromium Helper (Renderer)",
+"Chromium Helper (Alerts)"
+]
+},
+"noNetwork": true
+}
+],
+[
+"YouTube",
+"video",
+"",
+"A",
+[
+"com.google.android.youtube"
+],
+{
+"geosite": "youtube"
+}
+],
+[
+"Netflix",
+"video",
+"",
+"AW",
+[
+"com.netflix.mediaclient"
+],
+{
+"geosite": "netflix",
+"geoip": "netflix"
+}
+],
+[
+"Disney+",
+"video",
+"",
+"A",
+[
+"com.disney.disneyplus"
+],
+{
+"geosite": "disney"
+}
+],
+[
+"VLC",
+"video",
+"",
+"AWML",
+[
+"org.videolan.vlc"
+],
+{
+"cask": "vlc",
+"flathub": "org.videolan.VLC",
+"snap": "vlc",
+"arch": "vlc",
+"manual": {
+"linux.processNames": [
+"vlc"
+],
+"windows.processNames": [
+"vlc.exe"
+],
+"macos.processNames": [
+"VLC"
+]
+},
+"todo": [
+"linux.processNames"
+],
+"noNetwork": true
+}
+],
+[
+"Stremio",
+"video",
+"",
+"AWML",
+[
+"com.stremio.one"
+],
+{
+"cask": "stremio",
+"flathub": "com.stremio.Stremio",
+"manual": {
+"linux.processNames": [
+"stremio"
+],
+"windows.processNames": [
+"stremio.exe",
+"stremio-runtime.exe"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Snaptube",
+"video download",
+"",
+"A",
+[
+"com.snaptube.premium"
+],
+{
+"manual": {
+"android.packageNames": [
+"com.snaptube.premium"
+]
+}
+}
+],
+[
+"Spotify",
+"music",
+"",
+"AWML",
+[
+"com.spotify.music"
+],
+{
+"cask": "spotify",
+"flathub": "com.spotify.Client",
+"snap": "spotify",
+"geosite": "spotify",
+"manual": {
+"linux.processNames": [
+"spotify"
+],
+"windows.processNames": [
+"Spotify.exe"
+],
+"macos.processNames": [
+"Spotify",
+"Spotify Helper",
+"Spotify Helper (GPU)",
+"Spotify Helper (Plugin)",
+"Spotify Helper (Renderer)"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"SoundCloud",
+"music",
+"",
+"A",
+[
+"com.soundcloud.android"
+],
+{
+"geosite": "soundcloud"
+}
+],
+[
+"Steam",
+"gaming",
+"",
+"AWML",
+[
+"com.valvesoftware.android.steam.community"
+],
+{
+"cask": "steam",
+"flathub": "com.valvesoftware.Steam",
+"arch": "steam",
+"geosite": "steam",
+"manual": {
+"linux.processNames": [
+"steam",
+"steamwebhelper"
+],
+"windows.processNames": [
+"steam.exe",
+"steamwebhelper.exe"
+],
+"macos.processNames": [
+"steam_osx",
+"steamwebhelper"
+]
+},
+"todo": [
+"linux.processNames"
+],
+"snap": "steam"
+}
+],
+[
+"Epic Games Launcher",
+"gaming",
+"",
+"WM",
+[],
+{
+"cask": "epic-games",
+"geosite": "epicgames",
+"simpleicons": "epicgames",
+"manual": {
+"windows.processNames": [
+"EpicGamesLauncher.exe",
+"EpicWebHelper.exe"
+],
+"macos.processNames": [
+"EpicGamesLauncher",
+"EpicWebHelper"
+]
+}
+}
+],
+[
+"Roblox",
+"gaming",
+"",
+"AWML",
+[
+"com.roblox.client"
+],
+{
+"cask": "roblox",
+"flathub": "org.vinegarhq.Sober",
+"geosite": "roblox",
+"manual": {
+"linux.processNames": [
+"sober"
+],
+"windows.processNames": [
+"RobloxPlayerBeta.exe"
+],
+"macos.bundleIds": [
+"com.roblox.RobloxPlayer"
+],
+"macos.processNames": [
+"RobloxPlayer"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Minecraft",
+"gaming",
+"",
+"AWML",
+[
+"com.mojang.minecraftpe"
+],
+{
+"flathub": "com.mojang.Minecraft",
+"geosite": "mojang"
+}
+],
+[
+"Heroic",
+"gaming",
+"",
+"L",
+[],
+{
+"flathub": "com.heroicgameslauncher.hgl",
+"manual": {
+"macos.processNames": [
+"Heroic",
+"Heroic Helper",
+"Heroic Helper (GPU)",
+"Heroic Helper (Plugin)",
+"Heroic Helper (Renderer)"
+]
+}
+}
+],
+[
+"ChatGPT",
+"ai",
+"",
+"AWM",
+[
+"com.openai.chatgpt"
+],
+{
+"cask": "chatgpt",
+"geosite": "openai",
+"manual": {
+"windows.processNames": [
+"ChatGPT.exe"
+],
+"macos.bundleIds": [
+"com.openai.codex"
+],
+"macos.processNames": [
+"ChatGPT",
+"Codex (Service)",
+"Codex (Renderer)",
+"Codex (GPU)"
+]
+},
+"geoip": "openai"
+}
+],
+[
+"Claude",
+"ai",
+"",
+"AWM",
+[
+"com.anthropic.claude"
+],
+{
+"cask": "claude",
+"geosite": "anthropic",
+"manual": {
+"windows.processNames": [
+"claude.exe",
+"cowork-svc.exe"
+],
+"macos.bundleIds": [
+"com.anthropic.claudefordesktop"
+],
+"macos.processNames": [
+"Claude",
+"Claude Helper",
+"Claude Helper (GPU)",
+"Claude Helper (Plugin)",
+"Claude Helper (Renderer)"
+]
+}
+}
+],
+[
+"Gemini",
+"ai",
+"",
+"A",
+[
+"com.google.android.apps.bard"
+],
+{
+"geosite": "google-gemini"
+}
+],
+[
+"DeepSeek",
+"ai",
+"",
+"A",
+[
+"com.deepseek.chat"
+],
+{
+"geosite": "deepseek"
+}
+],
+[
+"Grok",
+"ai",
+"",
+"A",
+[
+"ai.x.grok"
+],
+{
+"geosite": "xai"
+}
+],
+[
+"Ollama",
+"ai developer",
+"",
+"WML",
+[],
+{
+"cask": "ollama-app",
+"arch": "ollama",
+"manual": {
+"windows.processNames": [
+"ollama.exe"
+],
+"macos.bundleIds": [
+"com.electron.ollama"
+],
+"macos.processNames": [
+"Ollama",
+"ollama"
+]
+}
+}
+],
+[
+"LM Studio",
+"ai developer",
+"",
+"WML",
+[],
+{
+"cask": "lm-studio",
+"manual": {
+"windows.processNames": [
+"LM Studio.exe"
+],
+"linux.processNames": [
+"lm-studio"
+],
+"macos.processNames": [
+"LM Studio",
+"LM Studio Helper",
+"LM Studio Helper (GPU)",
+"LM Studio Helper (Plugin)",
+"LM Studio Helper (Renderer)"
+]
+}
+}
+],
+[
+"Visual Studio Code",
+"developer",
+"",
+"WML",
+[],
+{
+"cask": "visual-studio-code",
+"flathub": "com.visualstudio.code",
+"snap": "code",
+"scoop": "vscode",
+"manual": {
+"windows.processNames": [
+"Code.exe",
+"code-tunnel.exe"
+],
+"linux.processNames": [
+"code"
+],
+"macos.bundleIds": [
+"com.microsoft.VSCode"
+],
+"macos.processNames": [
+"Code",
+"Code Helper",
+"Code Helper (GPU)",
+"Code Helper (Plugin)",
+"Code Helper (Renderer)"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Cursor",
+"developer ai",
+"",
+"WML",
+[],
+{
+"cask": "cursor",
+"geosite": "cursor",
+"manual": {
+"windows.processNames": [
+"Cursor.exe"
+],
+"linux.processNames": [
+"cursor"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Docker Desktop",
+"developer",
+"",
+"WML",
+[],
+{
+"cask": "docker-desktop",
+"geosite": "docker",
+"simpleicons": "docker",
+"manual": {
+"windows.processNames": [
+"Docker Desktop.exe",
+"com.docker.backend.exe",
+"com.docker.build.exe",
+"docker.exe",
+"dockerd.exe",
+"docker-scout.exe"
+],
+"linux.processNames": [
+"Docker Desktop",
+"com.docker.backend"
+],
+"macos.processNames": [
+"Docker Desktop",
+"com.docker.backend"
+]
+},
+"todo": [
+"linux.processNames",
+"macos.processNames"
+]
+}
+],
+[
+"Git",
+"developer",
+"",
+"WML",
+[],
+{
+"arch": "git",
+"manual": {
+"windows.processNames": [
+"git.exe",
+"git-remote-https.exe",
+"git-remote-http.exe",
+"git-credential-manager.exe",
+"git-lfs.exe"
+],
+"linux.processNames": [
+"git",
+"git-remote-https",
+"git-remote-http"
+],
+"macos.processNames": [
+"git",
+"git-remote-https",
+"git-remote-http"
+]
+},
+"noNetwork": true
+}
+],
+[
+"GitHub",
+"developer",
+"",
+"AWM",
+[
+"com.github.android"
+],
+{
+"cask": "github",
+"geosite": "github",
+"manual": {
+"windows.processNames": [
+"GitHubDesktop.exe"
+],
+"macos.processNames": [
+"GitHub Desktop",
+"GitHub Desktop Helper",
+"GitHub Desktop Helper (GPU)",
+"GitHub Desktop Helper (Plugin)",
+"GitHub Desktop Helper (Renderer)"
+]
+},
+"geoip": "github"
+}
+],
+[
+"Postman",
+"developer",
+"",
+"WML",
+[],
+{
+"cask": "postman",
+"flathub": "com.getpostman.Postman",
+"snap": "postman",
+"manual": {
+"linux.processNames": [
+"Postman"
+],
+"windows.processNames": [
+"Postman.exe"
+],
+"macos.processNames": [
+"Postman",
+"Postman Helper",
+"Postman Helper (GPU)",
+"Postman Helper (Plugin)",
+"Postman Helper (Renderer)"
+]
+},
+"todo": [
+"linux.processNames"
+],
+"noNetwork": true
+}
+],
+[
+"Android Studio",
+"developer",
+"",
+"WML",
+[],
+{
+"cask": "android-studio",
+"flathub": "com.google.AndroidStudio",
+"snap": "android-studio",
+"manual": {
+"windows.processNames": [
+"studio64.exe"
+],
+"macos.processNames": [
+"studio"
+]
+},
+"noNetwork": true
+}
+],
+[
+"Claude Code",
+"developer ai",
+"",
+"WML",
+[],
+{
+"cask": "claude-code",
+"geosite": "anthropic",
+"manual": {
+"windows.processNames": [
+"claude.exe"
+],
+"linux.processNames": [
+"claude"
+],
+"macos.processNames": [
+"claude"
+]
+}
+}
+],
+[
+"Codex",
+"developer ai",
+"",
+"WML",
+[],
+{
+"cask": "codex",
+"geosite": "openai",
+"manual": {
+"windows.processNames": [
+"codex.exe"
+],
+"linux.processNames": [
+"codex"
+],
+"macos.processNames": [
+"codex"
+]
+},
+"geoip": "openai"
+}
+],
+[
+"Microsoft Office",
+"productivity",
+"",
+"AWM",
+[
+"com.microsoft.office.officehubrow",
+"com.microsoft.office.word",
+"com.microsoft.office.excel",
+"com.microsoft.office.powerpoint"
+],
+{
+"cask": "microsoft-office",
+"manual": {
+"windows.processNames": [
+"WINWORD.EXE",
+"EXCEL.EXE",
+"POWERPNT.EXE",
+"ONENOTE.EXE",
+"OfficeClickToRun.exe"
+],
+"macos.bundleIds": [
+"com.microsoft.Word",
+"com.microsoft.Excel",
+"com.microsoft.Powerpoint",
+"com.microsoft.onenote.mac"
+],
+"macos.processNames": [
+"Microsoft Word",
+"Microsoft Excel",
+"Microsoft PowerPoint",
+"Microsoft OneNote"
+]
+}
+}
+],
+[
+"Notion",
+"productivity",
+"",
+"AWM",
+[
+"notion.id"
+],
+{
+"cask": "notion",
+"geosite": "notion",
+"manual": {
+"windows.processNames": [
+"Notion.exe"
+],
+"macos.processNames": [
+"Notion",
+"Notion Helper",
+"Notion Helper (GPU)",
+"Notion Helper (Plugin)",
+"Notion Helper (Renderer)"
+]
+}
+}
+],
+[
+"Obsidian",
+"productivity",
+"",
+"AWML",
+[
+"md.obsidian"
+],
+{
+"cask": "obsidian",
+"flathub": "md.obsidian.Obsidian",
+"snap": "obsidian",
+"manual": {
+"linux.processNames": [
+"obsidian"
+],
+"windows.processNames": [
+"Obsidian.exe"
+],
+"macos.processNames": [
+"Obsidian",
+"Obsidian Helper",
+"Obsidian Helper (GPU)",
+"Obsidian Helper (Plugin)",
+"Obsidian Helper (Renderer)"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Slack",
+"productivity messenger",
+"",
+"AWML",
+[
+"com.Slack"
+],
+{
+"cask": "slack",
+"flathub": "com.slack.Slack",
+"snap": "slack",
+"geosite": "slack",
+"manual": {
+"windows.processNames": [
+"Slack.exe"
+],
+"linux.processNames": [
+"slack"
+],
+"macos.processNames": [
+"Slack",
+"Slack Helper",
+"Slack Helper (GPU)",
+"Slack Helper (Plugin)",
+"Slack Helper (Renderer)"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Outlook",
+"email",
+"",
+"AWM",
+[
+"com.microsoft.office.outlook"
+],
+{
+"cask": "microsoft-outlook",
+"manual": {
+"windows.processNames": [
+"olk.exe",
+"OUTLOOK.EXE"
+],
+"macos.bundleIds": [
+"com.microsoft.Outlook"
+],
+"macos.processNames": [
+"Microsoft Outlook"
+]
+}
+}
+],
+[
+"Gmail",
+"email",
+"",
+"A",
+[
+"com.google.android.gm"
+],
+{}
+],
+[
+"Thunderbird",
+"email",
+"",
+"AWML",
+[
+"net.thunderbird.android"
+],
+{
+"cask": "thunderbird",
+"flathub": "org.mozilla.Thunderbird",
+"snap": "thunderbird",
+"arch": "thunderbird",
+"manual": {
+"linux.processNames": [
+"thunderbird",
+"thunderbird-bin"
+],
+"windows.processNames": [
+"thunderbird.exe"
+],
+"macos.processNames": [
+"thunderbird"
+]
+},
+"noNetwork": true
+}
+],
+[
+"Google Drive",
+"cloud-storage",
+"",
+"AWM",
+[
+"com.google.android.apps.docs"
+],
+{
+"cask": "google-drive",
+"manual": {
+"windows.processNames": [
+"GoogleDriveFS.exe"
+],
+"macos.processNames": [
+"Google Drive"
+]
+}
+}
+],
+[
+"Dropbox",
+"cloud-storage",
+"",
+"AWML",
+[
+"com.dropbox.android"
+],
+{
+"cask": "dropbox",
+"flathub": "com.dropbox.Client",
+"geosite": "dropbox",
+"manual": {
+"linux.processNames": [
+"dropbox"
+],
+"windows.processNames": [
+"Dropbox.exe"
+],
+"macos.bundleIds": [
+"com.getdropbox.dropbox"
+],
+"macos.processNames": [
+"Dropbox"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"OneDrive",
+"cloud-storage",
+"",
+"AWM",
+[
+"com.microsoft.skydrive"
+],
+{
+"cask": "onedrive",
+"geosite": "onedrive",
+"manual": {
+"windows.processNames": [
+"OneDrive.exe"
+],
+"macos.bundleIds": [
+"com.microsoft.OneDrive",
+"com.microsoft.OneDrive-mac"
+],
+"macos.processNames": [
+"OneDrive",
+"OneDrive Sync Service",
+"OneDrive File Provider"
+]
+}
+}
+],
+[
+"Zoom",
+"conferencing",
+"",
+"AWML",
+[
+"us.zoom.videomeetings"
+],
+{
+"cask": "zoom",
+"flathub": "us.zoom.Zoom",
+"geosite": "zoom",
+"manual": {
+"linux.processNames": [
+"zoom"
+],
+"windows.processNames": [
+"Zoom.exe"
+],
+"macos.processNames": [
+"zoom.us"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Microsoft Teams",
+"conferencing productivity",
+"",
+"AWML",
+[
+"com.microsoft.teams"
+],
+{
+"cask": "microsoft-teams",
+"flathub": "com.github.IsmaelMartinez.teams_for_linux",
+"manual": {
+"linux.processNames": [
+"teams-for-linux"
+],
+"windows.processNames": [
+"ms-teams.exe"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Google Meet",
+"conferencing",
+"",
+"A",
+[
+"com.google.android.apps.tachyon"
+],
+{}
+],
+[
+"AnyDesk",
+"remote-desktop",
+"",
+"AWML",
+[
+"com.anydesk.anydeskandroid"
+],
+{
+"cask": "anydesk",
+"flathub": "com.anydesk.Anydesk",
+"manual": {
+"windows.processNames": [
+"AnyDesk.exe",
+"AnyDeskMSI.exe"
+],
+"linux.processNames": [
+"anydesk"
+],
+"macos.processNames": [
+"AnyDesk"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"TeamViewer",
+"remote-desktop",
+"",
+"AWML",
+[
+"com.teamviewer.teamviewer.market.mobile"
+],
+{
+"cask": "teamviewer",
+"geosite": "teamviewer",
+"manual": {
+"windows.processNames": [
+"TeamViewer.exe",
+"TeamViewer_Desktop.exe",
+"tv_w32.exe",
+"tv_x64.exe"
+],
+"linux.processNames": [
+"TeamViewer",
+"teamviewerd"
+],
+"macos.processNames": [
+"TeamViewer",
+"TeamViewer_Desktop",
+"TeamViewer_Service"
+]
+},
+"todo": [
+"linux.processNames",
+"macos.processNames"
+]
+}
+],
+[
+"RustDesk",
+"remote-desktop",
+"",
+"AWML",
+[
+"com.carriez.flutter_hbb"
+],
+{
+"cask": "rustdesk",
+"flathub": "com.rustdesk.RustDesk",
+"manual": {
+"linux.processNames": [
+"rustdesk"
+],
+"windows.processNames": [
+"RustDesk.exe"
+],
+"macos.processNames": [
+"RustDesk"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Internet Download Manager",
+"download",
+"",
+"W",
+[],
+{
+"noNetwork": true,
+"manual": {
+"windows.processNames": [
+"IDMan.exe"
+]
+}
+}
+],
+[
+"Free Download Manager",
+"download",
+"",
+"AWML",
+[
+"org.freedownloadmanager.fdm"
+],
+{
+"cask": "free-download-manager",
+"manual": {
+"windows.processNames": [
+"fdm.exe"
+],
+"linux.processNames": [
+"fdm"
+]
+},
+"noNetwork": true
+}
+],
+[
+"qBittorrent",
+"download",
+"",
+"WML",
+[],
+{
+"cask": "qbittorrent",
+"flathub": "org.qbittorrent.qBittorrent",
+"arch": "qbittorrent",
+"manual": {
+"linux.processNames": [
+"qbittorrent"
+],
+"windows.processNames": [
+"qbittorrent.exe"
+],
+"macos.processNames": [
+"qbittorrent"
+]
+},
+"noNetwork": true
+}
+],
+[
+"JDownloader",
+"download",
+"",
+"WML",
+[],
+{
+"cask": "jdownloader",
+"flathub": "org.jdownloader.JDownloader",
+"noNetwork": true,
+"manual": {
+"windows.processNames": [
+"JDownloader2.exe"
+]
+},
+"todo": [
+"windows.processNames"
+]
+}
+],
+[
+"Google Maps",
+"maps",
+"",
+"A",
+[
+"com.google.android.apps.maps"
+],
+{}
+],
+[
+"Uber",
+"maps",
+"",
+"A",
+[
+"com.ubercab"
+],
+{
+"geosite": "uber"
+}
+],
+[
+"Amazon",
+"shopping",
+"",
+"A",
+[
+"com.amazon.mShop.android.shopping"
+],
+{
+"geosite": "amazon"
+}
+],
+[
+"Temu",
+"shopping",
+"",
+"A",
+[
+"com.einnovation.temu"
+],
+{}
+],
+[
+"AliExpress",
+"shopping",
+"",
+"A",
+[
+"com.alibaba.aliexpresshd"
+],
+{}
+],
+[
+"SHEIN",
+"shopping",
+"",
+"A",
+[
+"com.zzkko"
+],
+{}
+],
+[
+"eBay",
+"shopping",
+"",
+"A",
+[
+"com.ebay.mobile"
+],
+{
+"geosite": "ebay"
+}
+],
+[
+"PayPal",
+"banking",
+"",
+"A",
+[
+"com.paypal.android.p2pmobile"
+],
+{
+"geosite": "paypal"
+}
+],
+[
+"Binance",
+"crypto",
+"",
+"AWM",
+[
+"com.binance.dev"
+],
+{
+"cask": "binance",
+"geosite": "binance",
+"manual": {
+"windows.processNames": [
+"Binance.exe"
+],
+"macos.processNames": [
+"Binance",
+"Binance Helper",
+"Binance Helper (GPU)",
+"Binance Helper (Plugin)",
+"Binance Helper (Renderer)"
+]
+}
+}
+],
+[
+"Trust Wallet",
+"crypto",
+"",
+"A",
+[
+"com.wallet.crypto.trustapp"
+],
+{
+"geosite": "trustwallet"
+}
+],
+[
+"Proton VPN",
+"vpn",
+"",
+"AWML",
+[
+"ch.protonvpn.android"
+],
+{
+"cask": "protonvpn",
+"flathub": "com.protonvpn.www",
+"manual": {
+"macos.processNames": [
+"ProtonVPN"
+]
+}
+}
+],
+[
+"Windscribe",
+"vpn",
+"",
+"AWML",
+[
+"com.windscribe.vpn"
+],
+{
+"cask": "windscribe",
+"manual": {
+"windows.processNames": [
+"Windscribe.exe",
+"WindscribeService.exe"
+],
+"macos.bundleIds": [
+"com.windscribe.Windscribe2",
+"com.aaa.windscribe.windscribe"
+],
+"macos.processNames": [
+"Windscribe"
+]
+}
+}
+],
+[
+"Tailscale",
+"vpn",
+"",
+"AWML",
+[
+"com.tailscale.ipn"
+],
+{
+"cask": "tailscale-app",
+"geosite": "tailscale",
+"manual": {
+"windows.processNames": [
+"tailscale-ipn.exe",
+"tailscaled.exe"
+],
+"linux.processNames": [
+"tailscaled",
+"tailscale"
+],
+"macos.bundleIds": [
+"io.tailscale.ipn.macsys",
+"io.tailscale.ipn.macos"
+],
+"macos.processNames": [
+"Tailscale",
+"io.tailscale.ipn.macsys.network-extension"
+]
+}
+}
+],
+[
+"Lantern",
+"vpn",
+"",
+"AWML",
+[
+"org.getlantern.lantern"
+],
+{
+"cask": "lantern",
+"scoop": "lantern-client",
+"geosite": "lantern",
+"manual": {
+"windows.processNames": [
+"lantern.exe"
+],
+"linux.processNames": [
+"lantern"
+],
+"macos.processNames": [
+"Lantern"
+]
+},
+"todo": [
+"linux.processNames"
+]
+}
+],
+[
+"Google Play",
+"app-store",
+"",
+"A",
+[
+"com.android.vending"
+],
+{
+"geosite": "google-play",
+"manual": {
+"android.packageNames": [
+"com.android.vending"
+]
+}
+}
+],
+[
+"Blu",
+"banking",
+"ir",
+"A",
+[
+"com.samanpr.blu"
+],
+{}
+],
+[
+"Wepod",
+"banking",
+"ir",
+"A",
+[
+"com.dotin.wepod"
+],
+{}
+],
+[
+"Bam",
+"banking",
+"ir",
+"A",
+[
+"ir.bmi.bam.nativeweb"
+],
+{}
+],
+[
+"Sepino",
+"banking",
+"ir",
+"A",
+[
+"app.sepino"
+],
+{}
+],
+[
+"Saderat Mobile Bank",
+"banking",
+"ir",
+"A",
+[
+"com.isc.bsinew"
+],
+{}
+],
+[
+"Mobillet",
+"banking",
+"ir",
+"A",
+[
+"ir.mobillet.app"
+],
+{}
+],
+[
+"Tejarat Mobile Bank",
+"banking",
+"ir",
+"A",
+[
+"ir.tejaratbank.tata.mobile.android.tejarat"
+],
+{}
+],
+[
+"Bajet",
+"banking",
+"ir",
+"A",
+[
+"ir.stts.bjt"
+],
+{}
+],
+[
+"Hi Bank",
+"banking",
+"ir",
+"A",
+[
+"ir.karafarinbank.digital.mb"
+],
+{}
+],
+[
+"Hamrah Kart",
+"banking",
+"ir",
+"A",
+[
+"com.adpdigital.mbs.ayande"
+],
+{}
+],
+[
+"Bankino",
+"banking",
+"ir",
+"A",
+[
+"digital.neobank"
+],
+{}
+],
+[
+"Tobank",
+"banking",
+"ir",
+"A",
+[
+"com.gardeshpay.app"
+],
+{}
+],
+[
+"Dey Jet",
+"banking",
+"ir",
+"A",
+[
+"com.tosan.dara.day"
+],
+{}
+],
+[
+"Resalat Mobile Bank",
+"banking",
+"ir",
+"A",
+[
+"mob.banking.android.resalat"
+],
+{}
+],
+[
+"Mehr Iran Mobile Bank",
+"banking",
+"ir",
+"A",
+[
+"com.ada.mbank.mehr"
+],
+{}
+],
+[
+"Asan Pardakht",
+"banking",
+"ir",
+"A",
+[
+"com.sibche.aspardproject.app"
+],
+{}
+],
+[
+"Digipay",
+"banking",
+"ir",
+"A",
+[
+"com.mydigipay.app.android"
+],
+{}
+],
+[
+"724",
+"banking",
+"ir",
+"A",
+[
+"ir.sep.sesoot"
+],
+{}
+],
+[
+"Ewano",
+"banking",
+"ir",
+"A",
+[
+"com.ebcom.ewano"
+],
+{}
+],
+[
+"Hafhashtad",
+"banking",
+"ir",
+"A",
+[
+"ir.hafhashtad.android780"
+],
+{}
+],
+[
+"Sekeh",
+"banking",
+"ir",
+"A",
+[
+"com.bpm.sekeh"
+],
+{}
+],
+[
+"Eva",
+"banking",
+"ir",
+"A",
+[
+"com.sadadpsp.eva"
+],
+{}
+],
+[
+"Fam",
+"banking",
+"ir",
+"A",
+[
+"com.fam.fam"
+],
+{}
+],
+[
+"iCup",
+"banking",
+"ir",
+"A",
+[
+"ir.partsoftware.cup"
+],
+{}
+],
+[
+"Top",
+"banking",
+"ir",
+"A",
+[
+"ir.tgbs.peccharge"
+],
+{}
+],
+[
+"Nobitex",
+"crypto",
+"ir",
+"A",
+[
+"market.nobitex"
+],
+{}
+],
+[
+"Wallex",
+"crypto",
+"ir",
+"A",
+[
+"ir.wallex.app"
+],
+{}
+],
+[
+"Ramzinex",
+"crypto",
+"ir",
+"A",
+[
+"com.ramzinex.ramzinex"
+],
+{}
+],
+[
+"Aban Tether",
+"crypto",
+"ir",
+"A",
+[
+"ir.aban.th"
+],
+{}
+],
+[
+"Tabdeal",
+"crypto",
+"ir",
+"A",
+[
+"com.tabdeal"
+],
+{}
+],
+[
+"My MCI",
+"telecom",
+"ir",
+"A",
+[
+"ir.mci.ecareapp"
+],
+{}
+],
+[
+"My Irancell",
+"telecom",
+"ir",
+"A",
+[
+"com.myirancell"
+],
+{}
+],
+[
+"My Rightel",
+"telecom",
+"ir",
+"A",
+[
+"ir.rightel.myrightel"
+],
+{}
+],
+[
+"MyShatel",
+"telecom",
+"ir",
+"A",
+[
+"com.Shatel.myshatel"
+],
+{}
+],
+[
+"MyShatel Mobile",
+"telecom",
+"ir",
+"A",
+[
+"com.shmapp"
+],
+{}
+],
+[
+"Mobinnet",
+"telecom",
+"ir",
+"A",
+[
+"ir.mobinnet.my"
+],
+{}
+],
+[
+"Bale",
+"messenger",
+"ir",
+"AW",
+[
+"ir.nasim"
+],
+{}
+],
+[
+"Eitaa",
+"messenger",
+"ir",
+"AW",
+[
+"ir.eitaa.messenger"
+],
+{}
+],
+[
+"Rubika",
+"messenger social",
+"ir",
+"AW",
+[
+"app.rbmain.a"
+],
+{}
+],
+[
+"Soroush Plus",
+"messenger",
+"ir",
+"A",
+[
+"mobi.mmdt.ottplus"
+],
+{}
+],
+[
+"iGap",
+"messenger",
+"ir",
+"A",
+[
+"net.iGap"
+],
+{}
+],
+[
+"Gap",
+"messenger",
+"ir",
+"A",
+[
+"com.gapafzar.messenger"
+],
+{}
+],
+[
+"Aparat",
+"video",
+"ir",
+"A",
+[
+"com.aparat"
+],
+{
+"geosite": "aparat"
+}
+],
+[
+"Filimo",
+"video",
+"ir",
+"A",
+[
+"com.aparat.filimo"
+],
+{
+"geosite": "filimo"
+}
+],
+[
+"Namava",
+"video",
+"ir",
+"A",
+[
+"com.shatelland.namava.mobile"
+],
+{}
+],
+[
+"Telewebion",
+"video",
+"ir",
+"A",
+[
+"net.telewebion"
+],
+{}
+],
+[
+"FilmNet",
+"video",
+"ir",
+"A",
+[
+"ir.filmnet.android"
+],
+{}
+],
+[
+"Tamashakhoneh",
+"video",
+"ir",
+"A",
+[
+"ir.asiatech.tmk"
+],
+{}
+],
+[
+"Anten",
+"video",
+"ir",
+"A",
+[
+"com.farakav.anten"
+],
+{}
+],
+[
+"Sepehr",
+"video",
+"ir",
+"A",
+[
+"ir.IRIB.jk.MediaIRIB"
+],
+{}
+],
+[
+"Taaghche",
+"news",
+"ir",
+"A",
+[
+"ir.mservices.mybook"
+],
+{}
+],
+[
+"Navaar",
+"news",
+"ir",
+"A",
+[
+"ir.navaar.android"
+],
+{}
+],
+[
+"Neshan",
+"maps",
+"ir",
+"A",
+[
+"org.rajman.neshan.traffic.tehran.navigator"
+],
+{}
+],
+[
+"Balad",
+"maps",
+"ir",
+"A",
+[
+"ir.balad"
+],
+{}
+],
+[
+"Snapp",
+"maps",
+"ir",
+"A",
+[
+"cab.snapp.passenger"
+],
+{
+"geosite": "snapp"
+}
+],
+[
+"Tapsi",
+"maps",
+"ir",
+"A",
+[
+"taxi.tap30.passenger"
+],
+{}
+],
+[
+"Digikala",
+"shopping",
+"ir",
+"A",
+[
+"com.digikala"
+],
+{}
+],
+[
+"Divar",
+"shopping",
+"ir",
+"A",
+[
+"ir.divar"
+],
+{
+"geosite": "divar"
+}
+],
+[
+"Torob",
+"shopping",
+"ir",
+"A",
+[
+"ir.torob"
+],
+{}
+],
+[
+"Sheypoor",
+"shopping",
+"ir",
+"A",
+[
+"com.sheypoor.mobile"
+],
+{}
+],
+[
+"Basalam",
+"shopping",
+"ir",
+"A",
+[
+"ir.basalam.app"
+],
+{}
+],
+[
+"Okala",
+"shopping",
+"ir",
+"A",
+[
+"com.okala"
+],
+{}
+],
+[
+"Snapp Market",
+"shopping",
+"ir",
+"A",
+[
+"com.snappmarket"
+],
+{}
+],
+[
+"Snappfood",
+"shopping",
+"ir",
+"A",
+[
+"com.zoodfood.android"
+],
+{
+"geosite": "snapp"
+}
+],
+[
+"Alibaba.ir",
+"travel",
+"ir",
+"A",
+[
+"ir.alibaba"
+],
+{}
+],
+[
+"Snapptrip",
+"travel",
+"ir",
+"A",
+[
+"com.pintapin.pintapin"
+],
+{
+"geosite": "snapp"
+}
+],
+[
+"Flytoday",
+"travel",
+"ir",
+"A",
+[
+"ir.flytoday"
+],
+{}
+],
+[
+"Jabama",
+"travel",
+"ir",
+"A",
+[
+"com.jabamaguest"
+],
+{}
+],
+[
+"MrBilit",
+"travel",
+"ir",
+"A",
+[
+"com.mrbilit.app"
+],
+{}
+],
+[
+"My Gov",
+"government",
+"ir",
+"A",
+[
+"ir.gov.mygov"
+],
+{}
+],
+[
+"Shad",
+"government education",
+"ir",
+"A",
+[
+"ir.medu.shad"
+],
+{}
+],
+[
+"Pishkhan24",
+"government",
+"ir",
+"A",
+[
+"ir.ayantech.pishkhan24"
+],
+{}
+],
+[
+"Cafe Bazaar",
+"app-store",
+"ir",
+"A",
+[
+"com.farsitel.bazaar"
+],
+{}
+],
+[
+"Myket",
+"app-store",
+"ir",
+"A",
+[
+"ir.mservices.market"
+],
+{}
+]
+]

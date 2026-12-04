@@ -1,0 +1,37 @@
+{
+  "about": "Tags an app preset may use. A preset's `tags` takes only tags listed here. An app gets one or more category tags; a region tag only when it is used mostly in that region (no region tag means worldwide). Which platforms an app is on is not a tag: it is the platform sections its file fills.",
+  "categories": [
+    { "tag": "messenger", "description": "Chat and calls", "examples": ["Telegram", "WhatsApp", "Signal", "Bale", "Eitaa"] },
+    { "tag": "social", "description": "Social networks and feeds", "examples": ["Instagram", "X", "TikTok", "Facebook", "Rubika"] },
+    { "tag": "browser", "description": "Web browsers", "examples": ["Google Chrome", "Firefox", "Microsoft Edge", "Brave"] },
+    { "tag": "video", "description": "Video streaming and players", "examples": ["YouTube", "Netflix", "VLC", "Aparat", "Filimo"] },
+    { "tag": "music", "description": "Music and podcasts", "examples": ["Spotify", "SoundCloud"] },
+    { "tag": "gaming", "description": "Games and game launchers", "examples": ["Steam", "Epic Games Launcher", "Roblox"] },
+    { "tag": "ai", "description": "AI assistants and chatbots", "examples": ["ChatGPT", "Claude", "Gemini"] },
+    { "tag": "developer", "description": "Programming tools", "examples": ["Visual Studio Code", "Git", "Docker Desktop", "Android Studio"] },
+    { "tag": "productivity", "description": "Office, notes and documents", "examples": ["Microsoft Office", "Notion", "Obsidian"] },
+    { "tag": "email", "description": "Email clients", "examples": ["Outlook", "Thunderbird", "Gmail"] },
+    { "tag": "cloud-storage", "description": "File sync and cloud drives", "examples": ["Google Drive", "Dropbox", "OneDrive"] },
+    { "tag": "conferencing", "description": "Video meetings", "examples": ["Zoom", "Microsoft Teams", "Skype", "Skyroom"] },
+    { "tag": "remote-desktop", "description": "Remote control of another computer", "examples": ["AnyDesk", "TeamViewer", "RustDesk"] },
+    { "tag": "download", "description": "Download managers and torrent clients", "examples": ["Internet Download Manager", "qBittorrent"] },
+    { "tag": "maps", "description": "Maps, navigation and ride hailing", "examples": ["Google Maps", "Neshan", "Balad", "Snapp"] },
+    { "tag": "shopping", "description": "Online stores and classifieds", "examples": ["Amazon", "Digikala", "Divar", "Torob"] },
+    { "tag": "banking", "description": "Banks, payments and wallets", "examples": ["PayPal", "Mellat Bank", "Asan Pardakht"] },
+    { "tag": "crypto", "description": "Crypto exchanges and wallets", "examples": ["Binance", "Nobitex", "Trust Wallet"] },
+    { "tag": "news", "description": "News and reading", "examples": ["Google News", "Feedly"] },
+    { "tag": "education", "description": "Learning and courses", "examples": ["Duolingo", "Coursera"] },
+    { "tag": "vpn", "description": "VPN and proxy clients", "examples": ["NekoBox", "v2rayN", "OpenVPN"] },
+    { "tag": "app-store", "description": "App stores", "examples": ["Google Play", "Cafe Bazaar", "Myket"] },
+    { "tag": "telecom", "description": "Mobile carriers and internet providers", "examples": ["My Irancell", "My MCI", "MyShatel"] },
+    { "tag": "travel", "description": "Tickets, hotels and trip booking", "examples": ["Alibaba.ir", "Snapptrip", "Flytoday"] },
+    { "tag": "government", "description": "Government and public services", "examples": ["My Gov", "Shad"] }
+  ],
+  "regions": [
+    { "tag": "region:ir", "description": "Iran" },
+    { "tag": "region:ru", "description": "Russia" },
+    { "tag": "region:cn", "description": "China" },
+    { "tag": "region:tr", "description": "Turkey" },
+    { "tag": "region:af", "description": "Afghanistan" }
+  ]
+}

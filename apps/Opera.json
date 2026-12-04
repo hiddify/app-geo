@@ -1,0 +1,43 @@
+{
+  "name": "Opera",
+  "tags": [
+    "browser"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjRkYxQjJEIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+T3BlcmE8L3RpdGxlPjxwYXRoIGQ9Ik04LjA1MSA1LjIzOGMtMS4zMjggMS41NjYtMi4xODYgMy44ODMtMi4yNDYgNi40OHYuNTY0Yy4wNjEgMi41OTguOTE4IDQuOTEyIDIuMjQ2IDYuNDc5IDEuNzIxIDIuMjM2IDQuMjc5IDMuNjU0IDcuMTM5IDMuNjU0IDEuNzU2IDAgMy40LS41MzcgNC44MDctMS40NzFDMTcuODc5IDIyLjg0NiAxNS4wNzQgMjQgMTIgMjRjLS4xOTIgMC0uMzgzLS4wMDQtLjU3LS4wMTRDNS4wNjQgMjMuNjg5IDAgMTguNDM2IDAgMTIgMCA1LjM3MSA1LjM3MyAwIDEyIDBoLjA0NWMzLjA1NS4wMTIgNS44NCAxLjE2NiA3Ljk1MyAzLjA1NS0xLjQwOC0uOTMtMy4wNTEtMS40NzEtNC44MS0xLjQ3MS0yLjg1OCAwLTUuNDE3IDEuNDItNy4xNCAzLjY1NGguMDAzek0yNCAxMmMwIDMuNTU2LTEuNTQ1IDYuNzQ4LTQuMDAyIDguOTQ1LTMuMDc4IDEuNS01Ljk0Ni40NTEtNi44OTYtLjIwNSAzLjAyMy0uNjY0IDUuMzA3LTQuMzIgNS4zMDctOC43NCAwLTQuNDIyLTIuMjgzLTguMDc1LTUuMzA3LTguNzQuOTQ5LS42NTQgMy44MTgtMS43MDMgNi44OTYtLjIwNUMyMi40NTUgNS4yNSAyNCA4LjQ0NSAyNCAxMnoiLz48L3N2Zz4=",
+  "android": {
+    "packageNames": [
+      "com.opera.browser"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "opera.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.operasoftware.Opera"
+    ],
+    "processNames": [
+      "Opera",
+      "Opera Helper",
+      "Opera Helper (GPU)",
+      "Opera Helper (Plugin)",
+      "Opera Helper (Renderer)",
+      "Opera Helper (Alerts)"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [
+      "opera"
+    ],
+    "processNames": [
+      "opera"
+    ]
+  },
+  "todo": [
+    "linux.flatpakIds",
+    "linux.processNames"
+  ]
+}

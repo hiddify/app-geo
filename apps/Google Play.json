@@ -1,0 +1,16 @@
+{
+  "name": "Google Play",
+  "tags": [
+    "app-store"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjNDE0MTQxIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R29vZ2xlIFBsYXk8L3RpdGxlPjxwYXRoIGQ9Ik0yMi4wMTggMTMuMjk4bC0zLjkxOSAyLjIxOC0zLjUxNS0zLjQ5MyAzLjU0My0zLjUyMSAzLjg5MSAyLjIwMmExLjQ5IDEuNDkgMCAwIDEgMCAyLjU5NHpNMS4zMzcuOTI0YTEuNDg2IDEuNDg2IDAgMCAwLS4xMTIuNTY4djIxLjAxN2MwIC4yMTcuMDQ1LjQxOS4xMjQuNmwxMS4xNTUtMTEuMDg3TDEuMzM3LjkyNHptMTIuMjA3IDEwLjA2NWwzLjI1OC0zLjIzOEwzLjQ1LjE5NWExLjQ2NiAxLjQ2NiAwIDAgMC0uOTQ2LS4xNzlsMTEuMDQgMTAuOTczem0wIDIuMDY3bC0xMSAxMC45MzNjLjI5OC4wMzYuNjEyLS4wMTYuOTA2LS4xODNsMTMuMzI0LTcuNTQtMy4yMy0zLjIxeiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.android.vending"
+    ]
+  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google-play.srs"
+  ],
+  "todo": []
+}

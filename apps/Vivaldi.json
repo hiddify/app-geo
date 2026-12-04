@@ -1,0 +1,42 @@
+{
+  "name": "Vivaldi",
+  "tags": [
+    "browser"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjRUYzOTM5IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Vml2YWxkaTwvdGl0bGU+PHBhdGggZD0iTTEyIDBDNi43NSAwIDMuODE3IDAgMS45MTIgMS45MDQuMDA3IDMuODEgMCA2Ljc1IDAgMTJzMCA4LjE3NSAxLjkxMiAxMC4wOEMzLjgyNSAyMy45ODUgNi43NSAyNCAxMiAyNGM1LjI1IDAgOC4xODMgMCAxMC4wODgtMS45MDRDMjMuOTkzIDIwLjE5IDI0IDE3LjI1IDI0IDEyczAtOC4xNzUtMS45MTItMTAuMDhDMjAuMTc1LjAxNSAxNy4yNSAwIDEyIDB6bS0uMTY4IDNhOSA5IDAgMDE2LjQ5IDIuNjQ4IDkgOSAwIDAxMCAxMi43MDRBOSA5IDAgMTExMS44MzIgM3pNNy41NjggNy40OTZhMS40MzMgMS40MzMgMCAwMC0uMTQyLjAwNEExLjUgMS41IDAgMDA2LjIxIDkuNzVsMS43MDEgM2MuOTMgMS41ODIgMS44MzkgMy4yMDIgMi43OTEgNC44MjJhMS40MTcgMS40MTcgMCAwMDEuNDEuNzUgMS41IDEuNSAwIDAwMS4yMjMtLjgxbDQuNDQ3LTcuNzYyQTEuNTYgMS41NiAwIDAwMTggOC43NjhhMS41IDEuNSAwIDEwLTIuODI4LjkxNCAyLjUxMyAyLjUxMyAwIDAxLjI1NiAxLjExOXYuMjQ2YTIuMzkzIDIuMzkzIDAgMDEtMi41MiAyLjEzIDIuMzQ4IDIuMzQ4IDAgMDEtMS45NjUtMS4yMTRjLS4zMDctLjUxLS42LTEuMDM1LS45LTEuNTUzLS40Mi0uNzItLjgyNi0xLjQxLTEuMjQ2LTIuMTZhMS40MzMgMS40MzMgMCAwMC0xLjIyOS0uNzU0WiIvPjwvc3ZnPg==",
+  "android": {
+    "packageNames": [
+      "com.vivaldi.browser"
+    ]
+  },
+  "windows": {
+    "processNames": [
+      "vivaldi.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.vivaldi.Vivaldi"
+    ],
+    "processNames": [
+      "Vivaldi",
+      "Vivaldi Helper",
+      "Vivaldi Helper (GPU)",
+      "Vivaldi Helper (Plugin)",
+      "Vivaldi Helper (Renderer)",
+      "Vivaldi Helper (Alerts)"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [
+      "com.vivaldi.Vivaldi"
+    ],
+    "snapNames": [
+      "vivaldi"
+    ],
+    "processNames": [
+      "vivaldi-bin"
+    ]
+  },
+  "todo": []
+}

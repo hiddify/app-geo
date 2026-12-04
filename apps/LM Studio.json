@@ -1,0 +1,38 @@
+{
+  "name": "LM Studio",
+  "tags": [
+    "ai",
+    "developer"
+  ],
+  "icon": "PHN2ZyBmaWxsPSIjMDAwMDAwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TE0gU3R1ZGlvPC90aXRsZT48cGF0aCBkPSJNMTQuMDI1IDBjMy40OTIgMCA1LjIzNyAwIDYuNTcxLjY4YTYuMjQgNi4yNCAwIDAgMSAyLjcyNSAyLjcyNEMyNCA0LjczOCAyNCA2LjQ4NCAyNCA5Ljk3NXY0LjA1YzAgMy40OTIgMCA1LjIzNy0uNjggNi41NzFhNi4yNCA2LjI0IDAgMCAxLTIuNzI0IDIuNzI1Yy0xLjMzNC42NzktMy4wOC42NzktNi41NzEuNjc5aC00LjA1Yy0zLjQ5MiAwLTUuMjM3IDAtNi41NzEtLjY4QTYuMjQgNi4yNCAwIDAgMSAuNjggMjAuNTk3QzAgMTkuMjYyIDAgMTcuNTE2IDAgMTQuMDI1di00LjA1YzAtMy40OTIgMC01LjIzNy42OC02LjU3MUE2LjIzIDYuMjMgMCAwIDEgMy40MDQuNjhDNC43MzggMCA2LjQ4NCAwIDkuOTc1IDB6TTcuNjg4IDE2LjMxM2ExLjMxMyAxLjMxMyAwIDAgMCAwIDIuNjI1aDExLjYyNWExLjMxMyAxLjMxMyAwIDAgMCAwLTIuNjI1em0tMy0zLjc1YTEuMzEzIDEuMzEzIDAgMCAwIDAgMi42MjRoMTEuNjI1YTEuMzEzIDEuMzEzIDAgMCAwIDAtMi42MjR6bTMtMy43NWExLjMxMyAxLjMxMyAwIDAgMCAwIDIuNjI0aDExLjYyNWExLjMxMyAxLjMxMyAwIDAgMCAwLTIuNjI0em0tMy0zLjc1YTEuMzEzIDEuMzEzIDAgMCAwIDAgMi42MjVoMTEuNjI1YTEuMzEzIDEuMzEzIDAgMCAwIDAtMi42MjV6Ii8+PC9zdmc+",
+  "windows": {
+    "processNames": [
+      "LM Studio.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "ai.elementlabs.lmstudio"
+    ],
+    "processNames": [
+      "LM Studio",
+      "LM Studio Helper",
+      "LM Studio Helper (GPU)",
+      "LM Studio Helper (Plugin)",
+      "LM Studio Helper (Renderer)"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "lm-studio"
+    ]
+  },
+  "ruleSets": [],
+  "todo": [
+    "linux.flatpakIds",
+    "linux.snapNames",
+    "ruleSets"
+  ]
+}
