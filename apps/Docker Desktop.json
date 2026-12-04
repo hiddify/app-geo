@@ -31,11 +31,9 @@
       "com.docker.backend"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-docker.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-docker.srs"
+  ],
   "todo": [
     "macos.processNames",
     "linux.flatpakIds",

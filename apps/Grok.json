@@ -9,10 +9,8 @@
       "ai.x.grok"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-xai.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-xai.srs"
+  ],
   "todo": []
 }

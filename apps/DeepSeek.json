@@ -9,10 +9,8 @@
       "com.deepseek.chat"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-deepseek.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-deepseek.srs"
+  ],
   "todo": []
 }

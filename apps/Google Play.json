@@ -9,10 +9,8 @@
       "com.android.vending"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google-play.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google-play.srs"
+  ],
   "todo": []
 }

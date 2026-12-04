@@ -29,12 +29,10 @@
       "lm-studio"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "linux.flatpakIds",
     "linux.snapNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

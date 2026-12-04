@@ -9,10 +9,8 @@
       "com.wallet.crypto.trustapp"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-trustwallet.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-trustwallet.srs"
+  ],
   "todo": []
 }

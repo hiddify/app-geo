@@ -33,11 +33,9 @@
       "signal-desktop"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-signal.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-signal.srs"
+  ],
   "todo": [
     "linux.flatpakIds",
     "linux.snapNames"

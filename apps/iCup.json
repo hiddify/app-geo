@@ -10,10 +10,8 @@
       "ir.partsoftware.cup"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

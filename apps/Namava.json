@@ -10,10 +10,8 @@
       "com.shatelland.namava.mobile"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

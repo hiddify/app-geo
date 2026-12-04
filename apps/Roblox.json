@@ -31,11 +31,9 @@
       "sober"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-roblox.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-roblox.srs"
+  ],
   "todo": [
     "linux.snapNames",
     "linux.processNames"

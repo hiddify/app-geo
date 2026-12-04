@@ -32,13 +32,11 @@
       "stremio"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "macos.processNames",
     "linux.snapNames",
     "linux.processNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

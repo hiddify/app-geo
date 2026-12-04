@@ -10,10 +10,8 @@
       "com.digikala"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

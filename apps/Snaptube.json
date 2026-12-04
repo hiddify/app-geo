@@ -10,11 +10,9 @@
       "com.snaptube.premium"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "icon",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

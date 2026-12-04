@@ -30,12 +30,10 @@
     "snapNames": [],
     "processNames": []
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tor.srs",
-      "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/tor.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tor.srs",
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/tor.srs"
+  ],
   "todo": [
     "windows.processNames",
     "macos.processNames",

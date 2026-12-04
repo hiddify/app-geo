@@ -10,10 +10,8 @@
       "mobi.mmdt.ottplus"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

@@ -26,11 +26,9 @@
       "GitHub Desktop Helper (Renderer)"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
-      "https://raw.githubusercontent.com/Chocolate4U/Iran-sing-box-rules/rule-set/geoip-github.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
+    "https://raw.githubusercontent.com/Chocolate4U/Iran-sing-box-rules/rule-set/geoip-github.srs"
+  ],
   "todo": []
 }

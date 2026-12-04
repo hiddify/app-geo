@@ -31,11 +31,9 @@
       "zoom"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-zoom.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-zoom.srs"
+  ],
   "todo": [
     "linux.snapNames",
     "linux.processNames"

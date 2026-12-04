@@ -10,10 +10,8 @@
       "market.nobitex"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

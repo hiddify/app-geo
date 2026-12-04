@@ -7,7 +7,7 @@ key when a plain name search would be unsure: cask, flathub, snap, arch, scoop, 
 "manual" holds
 values checked by hand, "todo" notes written by hand, "noNetwork" marks an app whose
 traffic goes wherever its user points it (a browser, a download manager), so it has no fixed domains.
-Platform letters: A Android, W Windows, M macOS, L Linux. iOS has no letter: it uses the network block.
+Platform letters: A Android, W Windows, M macOS, L Linux. iOS has no letter: it uses ruleSets.
 
 Per app it rebuilds apps/<name>.json (keeping only its icon) and records in _sources.json where each
 value came from. Values found here are "auto"; what is still missing or unconfirmed goes in the file's "todo" list.
@@ -362,6 +362,11 @@ def main():
         order = ['icon'] + [f'{b}.{k}' for b in TEMPLATE for k in TEMPLATE[b]]
         todo = [t for t in todo if t == 'icon' or t in empty or t.split('.')[0] in app]
         app['todo'] = sorted(set(todo + empty), key=lambda t: order.index(t) if t in order else len(order))
+        # rule sets are the only network data, so they sit at the top level rather than in a block of their own
+        if 'network' in app:
+            app = {**{k: v for k, v in app.items() if k not in ('network', 'todo')},
+                   'ruleSets': app['network']['ruleSets'], 'todo': app['todo']}
+        app['todo'] = ['ruleSets' if t == 'network.ruleSets' else t for t in app['todo']]
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(app, f, ensure_ascii=False, indent=2)
             f.write('\n')

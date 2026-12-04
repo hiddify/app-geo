@@ -10,10 +10,8 @@
       "ir.bmi.bam.nativeweb"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

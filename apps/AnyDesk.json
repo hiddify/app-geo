@@ -32,12 +32,10 @@
       "anydesk"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "linux.snapNames",
     "linux.processNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

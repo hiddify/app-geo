@@ -10,10 +10,8 @@
       "ir.karafarinbank.digital.mb"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

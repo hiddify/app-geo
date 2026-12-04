@@ -36,13 +36,8 @@
         "processNames": { "$ref": "#/$defs/names" }
       }
     },
-    "network": {
-      "type": "object", "additionalProperties": false, "required": ["ruleSets"],
-      "properties": {
-        "ruleSets": { "$ref": "#/$defs/names", "items": { "pattern": "^https://raw\\.githubusercontent\\.com/.+\\.srs$" } }
-      }
-    },
-    "todo": { "$ref": "#/$defs/names", "description": "Names of the fields still missing or unconfirmed, e.g. icon, network.ruleSets. Ignored by the app." }
+    "ruleSets": { "$ref": "#/$defs/names", "items": { "pattern": "^https://raw\\.githubusercontent\\.com/.+\\.srs$" }, "description": "Links to ready sing-box rule sets (.srs) of the app's domains and IP ranges." },
+    "todo": { "$ref": "#/$defs/names", "description": "Names of the fields still missing or unconfirmed, e.g. icon, ruleSets. Ignored by the app." }
   },
   "$defs": {
     "names": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } }

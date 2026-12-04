@@ -10,10 +10,8 @@
       "ir.tejaratbank.tata.mobile.android.tejarat"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

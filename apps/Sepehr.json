@@ -10,10 +10,8 @@
       "ir.IRIB.jk.MediaIRIB"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

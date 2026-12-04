@@ -10,10 +10,8 @@
       "com.adpdigital.mbs.ayande"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

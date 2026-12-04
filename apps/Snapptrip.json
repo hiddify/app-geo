@@ -10,10 +10,8 @@
       "com.pintapin.pintapin"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-snapp.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-snapp.srs"
+  ],
   "todo": []
 }

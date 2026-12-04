@@ -37,11 +37,9 @@
       "obsidian"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "linux.processNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

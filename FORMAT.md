@@ -24,12 +24,10 @@ One JSON file per app: `apps/<name>.json`. The exact rules are in `apps/_schema.
     "snapNames": ["telegram-desktop"],
     "processNames": ["Telegram", "telegram-desktop"]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
-      "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs"
+  ],
   "todo": []
 }
 ```
@@ -37,10 +35,10 @@ One JSON file per app: `apps/<name>.json`. The exact rules are in `apps/_schema.
 ## Fields
 
 **One fixed template.** A file has a block only for the platforms the app is on (`android`, `windows`, `macos`,
-`linux`), plus `network` unless the app has no fixed domains (see Rules). Inside a block every field is always
-there: a field with no data is an empty list, never left out, and its name is in `todo`. `name`, `tags`, `icon` and
-`todo` are always there (`icon` an empty string when none is found yet). Every value except `name` and `icon` is a list: one app can have several ids (a suite, a beta build, a
-direct-download build).
+`linux`), and `ruleSets` unless the app has no fixed domains (see Rules). Inside a block every field is always
+there. A field with no data is an empty list, never left out, and its name is in `todo`. `name`, `tags`, `icon` and
+`todo` are always there (`icon` an empty string when none is found yet). Every value except `name` and `icon` is a
+list: one app can have several ids (a suite, a beta build, a direct-download build).
 
 | Field | Meaning |
 |---|---|
@@ -54,8 +52,8 @@ direct-download build).
 | `linux.flatpakIds` | Flatpak app ids. |
 | `linux.snapNames` | Snap names. |
 | `linux.processNames` | Program names when installed as a regular package. |
-| `network.ruleSets` | Links to ready sing-box rule sets (`.srs`) of the app's domains and IP ranges. Domains come from SagerNet/sing-geosite (else MetaCubeX/meta-rules-dat), IP ranges from MetaCubeX/meta-rules-dat (else Chocolate4U/Iran-sing-box-rules). An app with no ready rule set has `network.ruleSets` in its `todo`. |
-| `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `network.ruleSets`, `linux.processNames`. The app ignores it. |
+| `ruleSets` | Links to ready sing-box rule sets (`.srs`) of the app's domains and IP ranges. Domains come from SagerNet/sing-geosite (else MetaCubeX/meta-rules-dat), IP ranges from MetaCubeX/meta-rules-dat (else Chocolate4U/Iran-sing-box-rules). A file holds domain rules, IP rules or both, and the core tells them apart, so one list holds them all. An app with no ready rule set has `ruleSets` in its `todo`. |
+| `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `ruleSets`, `linux.processNames`. The app ignores it. |
 
 ## Rules
 
@@ -69,7 +67,7 @@ direct-download build).
 - **Presets show in Process name only** on desktop, not in Process path: paths differ between installs.
 - **Uninstalled presets** appear in a collapsible "Popular apps" section, grouped by tags. Search covers both
   installed and uninstalled apps.
-- **No network block for general-purpose apps.** Browsers, download managers, torrent clients, Git, Postman,
+- **No `ruleSets` for general-purpose apps.** Browsers, download managers, torrent clients, Git, Postman,
   email clients and media players connect wherever their user points them, so they have no fixed domains.
 - **Only an app's own rule set.** A rule set that covers a whole company or country (`microsoft`, `google`,
   `category-bank-ir`) is not used for one app: it would pull other apps' traffic into the rule. A rule set of a
@@ -95,10 +93,10 @@ Files whose name starts with `_` are not app presets.
 
 | Before | Now | Why |
 |---|---|---|
-| `ios` block | removed | iOS uses `network` only. |
+| `ios` block | removed | iOS uses `ruleSets` only. |
 | `macos.bundleId` | `macos.bundleIds` (list) | Suites such as Microsoft Office have several apps. |
 | `linux.flatpak`, `linux.snap` | `linux.flatpakIds`, `linux.snapNames` (lists) | Same shape as every other field. |
 | `icon` SVG only | SVG, or PNG when no SVG exists | Most Iranian apps have no SVG logo. |
-| `network.geosite`, `network.geoip` | `network.ruleSets`: links to ready `.srs` files | The same field the app's routing rules use; the rule set stays up to date on its own. |
+| `network.geosite`, `network.geoip` | `ruleSets` at the top level: links to ready `.srs` files | The same field the app's routing rules use; the rule set stays up to date on its own; a `network` block holding only it was one level too many. |
 | — | `todo` | JSON has no comments; incomplete fields are listed here by name. |
 | empty fields left out | inside a block, every field always there, empty when there's no data | One fixed template for every file. |

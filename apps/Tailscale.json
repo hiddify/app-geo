@@ -33,11 +33,9 @@
       "tailscale"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tailscale.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tailscale.srs"
+  ],
   "todo": [
     "linux.flatpakIds",
     "linux.snapNames"

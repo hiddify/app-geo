@@ -14,11 +14,9 @@
   "windows": {
     "processNames": []
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "windows.processNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

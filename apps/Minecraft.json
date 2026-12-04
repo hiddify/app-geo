@@ -27,11 +27,9 @@
     "snapNames": [],
     "processNames": []
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-mojang.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-mojang.srs"
+  ],
   "todo": [
     "windows.processNames",
     "macos.processNames",

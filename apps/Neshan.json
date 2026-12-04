@@ -10,10 +10,8 @@
       "org.rajman.neshan.traffic.tehran.navigator"
     ]
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

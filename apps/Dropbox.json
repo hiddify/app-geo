@@ -31,11 +31,9 @@
       "dropbox"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-dropbox.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-dropbox.srs"
+  ],
   "todo": [
     "linux.snapNames",
     "linux.processNames"

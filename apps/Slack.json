@@ -38,11 +38,9 @@
       "slack"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-slack.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-slack.srs"
+  ],
   "todo": [
     "linux.processNames"
   ]

@@ -27,13 +27,11 @@
     "snapNames": [],
     "processNames": []
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "windows.processNames",
     "linux.snapNames",
     "linux.processNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

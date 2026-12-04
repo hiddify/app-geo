@@ -17,9 +17,9 @@ FIELDS = {
     'windows': {'processNames': r'(?i).+\.exe'},
     'macos': {'bundleIds': r'[\w-]+(\.[\w-]+)+', 'processNames': r'.+'},
     'linux': {'flatpakIds': r'[\w-]+(\.[\w-]+){2,}', 'snapNames': r'[a-z0-9-]+', 'processNames': r'.+'},
-    'network': {'ruleSets': r'https://raw\.githubusercontent\.com/[^\s]+\.srs'},
 }
-TOP = ['name', 'tags', 'icon', *FIELDS, 'todo']
+RULE_SET = r'https://raw\.githubusercontent\.com/[^\s]+\.srs'
+TOP = ['name', 'tags', 'icon', *FIELDS, 'ruleSets', 'todo']
 
 
 def names(value, empty=False):
@@ -78,7 +78,20 @@ def check(path, app, tags, errors):
     if not names(app.get('todo'), empty=True):
         bad('todo must be a list of strings')
         return
+    if 'ruleSets' in app:
+        if not names(app['ruleSets'], empty=True):
+            bad('ruleSets must be a list of strings')
+        else:
+            if len(set(app['ruleSets'])) != len(app['ruleSets']):
+                bad('ruleSets has duplicates')
+            for v in app['ruleSets']:
+                if not re.fullmatch(RULE_SET, v):
+                    bad(f'ruleSets: bad value {v}')
+            if not app['ruleSets'] and 'ruleSets' not in app['todo']:
+                bad('ruleSets is empty but not in todo')
     filled = {f'{b}.{k}' for b in FIELDS if isinstance(app.get(b), dict) for k, v in app[b].items() if v}
+    if app.get('ruleSets'):
+        filled.add('ruleSets')
     if not filled and not app['todo']:
         bad('no data at all, and no todo saying what is missing')
     if not app.get('icon') and 'icon' not in app['todo']:
@@ -90,7 +103,8 @@ def check(path, app, tags, errors):
     for t in app['todo']:
         if t in filled:
             continue  # filled but unconfirmed, e.g. a shared process name
-        if t != 'icon' and t not in {f'{b}.{k}' for b in FIELDS if b in app for k in FIELDS[b]}:
+        if t not in {'icon', *(['ruleSets'] if 'ruleSets' in app else []),
+                     *{f'{b}.{k}' for b in FIELDS if b in app for k in FIELDS[b]}}:
             bad(f'todo names {t}, which is not a field of this file')
 
 

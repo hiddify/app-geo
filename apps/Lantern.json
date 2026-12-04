@@ -29,11 +29,9 @@
       "lantern"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-lantern.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-lantern.srs"
+  ],
   "todo": [
     "linux.flatpakIds",
     "linux.snapNames",

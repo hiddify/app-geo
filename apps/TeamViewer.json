@@ -35,11 +35,9 @@
       "teamviewerd"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-teamviewer.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-teamviewer.srs"
+  ],
   "todo": [
     "macos.processNames",
     "linux.flatpakIds",

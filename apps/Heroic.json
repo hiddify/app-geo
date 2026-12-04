@@ -21,13 +21,11 @@
     "snapNames": [],
     "processNames": []
   },
-  "network": {
-    "ruleSets": []
-  },
+  "ruleSets": [],
   "todo": [
     "macos.bundleIds",
     "linux.snapNames",
     "linux.processNames",
-    "network.ruleSets"
+    "ruleSets"
   ]
 }

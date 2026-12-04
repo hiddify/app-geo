@@ -21,11 +21,9 @@
       "cursor"
     ]
   },
-  "network": {
-    "ruleSets": [
-      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cursor.srs"
-    ]
-  },
+  "ruleSets": [
+    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cursor.srs"
+  ],
   "todo": [
     "macos.bundleIds",
     "macos.processNames",
