@@ -44,7 +44,7 @@ list: one app can have several ids (a suite, a beta build, a direct-download bui
 |---|---|
 | `name` | The app's name. It is also the id and the file name. |
 | `tags` | Tags from `_tags.json`: at least one category, plus a region tag (e.g. `region:ir`) only when the app is used mostly in that region. No region tag means worldwide. |
-| `icon` | The icon, base64: an SVG (Simple Icons, in the brand color) or, when no SVG exists, the store icon as a PNG up to 128 px. |
+| `icon` | The app's real icon, base64, as a PNG up to 128 px: from its store (Google Play, Cafe Bazaar, Myket), Flathub, the Microsoft Store, Apple's App Store or its own site. A Simple Icons SVG (the brand's one-color mark) only when none of those has the app. |
 | `android.packageNames` | Package names on Android. |
 | `windows.processNames` | Program file names on Windows, helpers included (e.g. `chrome.exe`). |
 | `macos.bundleIds` | Bundle ids, used to tell whether the app is installed. A suite lists each of its apps. |
@@ -96,7 +96,7 @@ Files whose name starts with `_` are not app presets.
 | `ios` block | removed | iOS uses `ruleSets` only. |
 | `macos.bundleId` | `macos.bundleIds` (list) | Suites such as Microsoft Office have several apps. |
 | `linux.flatpak`, `linux.snap` | `linux.flatpakIds`, `linux.snapNames` (lists) | Same shape as every other field. |
-| `icon` SVG only | SVG, or PNG when no SVG exists | Most Iranian apps have no SVG logo. |
+| `icon` SVG only | The app's real icon as a PNG; an SVG mark only as a last resort | A brand mark is a logo, not the app's icon, and a one-color mark can vanish on a dark background. |
 | `network.geosite`, `network.geoip` | `ruleSets` at the top level: links to ready `.srs` files | The same field the app's routing rules use; the rule set stays up to date on its own; a `network` block holding only it was one level too many. |
 | — | `todo` | JSON has no comments; incomplete fields are listed here by name. |
 | empty fields left out | inside a block, every field always there, empty when there's no data | One fixed template for every file. |

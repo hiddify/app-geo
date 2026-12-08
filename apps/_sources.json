@@ -24,7 +24,7 @@
       ]
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons aliexpress"
+    "icon": "play com.alibaba.aliexpresshd"
   },
   "Alibaba.ir": {
     "android": {
@@ -63,7 +63,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons androidstudio"
+    "icon": "flathub com.google.AndroidStudio"
   },
   "Anten": {
     "android": {
@@ -95,7 +95,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons anydesk"
+    "icon": "play com.anydesk.anydeskandroid"
   },
   "Aparat": {
     "android": {
@@ -107,7 +107,7 @@
       "geosite": "SagerNet/sing-geosite aparat"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons aparat"
+    "icon": "bazaar com.aparat"
   },
   "Asan Pardakht": {
     "android": {
@@ -192,7 +192,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons binance"
+    "icon": "play com.binance.dev"
   },
   "Blu": {
     "android": {
@@ -225,7 +225,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons brave"
+    "icon": "play com.brave.browser"
   },
   "Cafe Bazaar": {
     "android": {
@@ -298,7 +298,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons claude"
+    "icon": "play com.anthropic.claude"
   },
   "Claude Code": {
     "windows": {
@@ -313,7 +313,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons claudecode"
+    "icon": "site https://claude.ai/apple-touch-icon.png"
   },
   "Codex": {
     "windows": {
@@ -328,7 +328,8 @@
       "macos.processNames",
       "windows.processNames"
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "icon": "site https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
   },
   "Cursor": {
     "windows": {
@@ -342,7 +343,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons cursor"
+    "icon": "site https://cursor.com/apple-touch-icon.png"
   },
   "DeepSeek": {
     "android": {
@@ -354,7 +355,7 @@
       "geosite": "SagerNet/sing-geosite deepseek"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons deepseek"
+    "icon": "play com.deepseek.chat"
   },
   "Dey Jet": {
     "android": {
@@ -404,7 +405,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons discord"
+    "icon": "play com.discord"
   },
   "Disney+": {
     "android": {
@@ -443,7 +444,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons docker"
+    "icon": "msstore XP8CBJ40XLBWKX"
   },
   "Dropbox": {
     "android": {
@@ -467,7 +468,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons dropbox"
+    "icon": "play com.dropbox.android"
   },
   "Eitaa": {
     "android": {
@@ -490,7 +491,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons epicgames"
+    "icon": "msstore XP99VR1BPSBQJ2"
   },
   "Eva": {
     "android": {
@@ -522,7 +523,7 @@
       "geoip": "MetaCubeX/meta-rules-dat facebook"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons facebook"
+    "icon": "play com.facebook.katana"
   },
   "Fam": {
     "android": {
@@ -576,7 +577,7 @@
       "macos.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons firefox"
+    "icon": "play org.mozilla.firefox"
   },
   "Flytoday": {
     "android": {
@@ -640,7 +641,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons git"
+    "icon": "site https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png"
   },
   "GitHub": {
     "android": {
@@ -663,7 +664,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons github"
+    "icon": "play com.github.android"
   },
   "Gmail": {
     "android": {
@@ -672,7 +673,7 @@
       ]
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons gmail"
+    "icon": "play com.google.android.gm"
   },
   "Google Chrome": {
     "android": {
@@ -696,7 +697,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons googlechrome"
+    "icon": "play com.android.chrome"
   },
   "Google Drive": {
     "android": {
@@ -712,7 +713,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons googledrive"
+    "icon": "play com.google.android.apps.docs"
   },
   "Google Maps": {
     "android": {
@@ -721,7 +722,7 @@
       ]
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons googlemaps"
+    "icon": "play com.google.android.apps.maps"
   },
   "Google Meet": {
     "android": {
@@ -730,7 +731,7 @@
       ]
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons googlemeet"
+    "icon": "play com.google.android.apps.tachyon"
   },
   "Google Play": {
     "android": {
@@ -745,7 +746,7 @@
       "android.packageNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons googleplay"
+    "icon": "site https://www.gstatic.com/android/market_images/web/favicon_v3.ico"
   },
   "Grok": {
     "android": {
@@ -808,13 +809,14 @@
       "geoip": "MetaCubeX/meta-rules-dat facebook"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons instagram"
+    "icon": "play com.instagram.android"
   },
   "Internet Download Manager": {
     "manual": [
       "windows.processNames"
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "icon": "site https://www.internetdownloadmanager.com/favicon.ico"
   },
   "JDownloader": {
     "macos": {
@@ -851,7 +853,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons lmstudio"
+    "icon": "appstore 6816946080"
   },
   "Lantern": {
     "android": {
@@ -908,7 +910,7 @@
       "geoip": "MetaCubeX/meta-rules-dat facebook"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons messenger"
+    "icon": "play com.facebook.orca"
   },
   "Microsoft Edge": {
     "android": {
@@ -1115,7 +1117,7 @@
       "geoip": "MetaCubeX/meta-rules-dat netflix"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons netflix"
+    "icon": "play com.netflix.mediaclient"
   },
   "Nobitex": {
     "android": {
@@ -1146,7 +1148,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons notion"
+    "icon": "play notion.id"
   },
   "Obsidian": {
     "android": {
@@ -1170,7 +1172,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons obsidian"
+    "icon": "play md.obsidian"
   },
   "Okala": {
     "android": {
@@ -1197,7 +1199,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons ollama"
+    "icon": "site https://ollama.com/public/apple-touch-icon.png"
   },
   "OneDrive": {
     "android": {
@@ -1240,7 +1242,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons opera"
+    "icon": "play com.opera.browser"
   },
   "Outlook": {
     "android": {
@@ -1269,7 +1271,7 @@
       "geosite": "SagerNet/sing-geosite paypal"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons paypal"
+    "icon": "play com.paypal.android.p2pmobile"
   },
   "Pinterest": {
     "android": {
@@ -1281,7 +1283,7 @@
       "geosite": "SagerNet/sing-geosite pinterest"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons pinterest"
+    "icon": "play com.pinterest"
   },
   "Pishkhan24": {
     "android": {
@@ -1309,7 +1311,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons postman"
+    "icon": "flathub com.getpostman.Postman"
   },
   "Proton VPN": {
     "android": {
@@ -1327,7 +1329,7 @@
       "macos.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons protonvpn"
+    "icon": "play ch.protonvpn.android"
   },
   "Ramzinex": {
     "android": {
@@ -1348,7 +1350,7 @@
       "geosite": "SagerNet/sing-geosite reddit"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons reddit"
+    "icon": "play com.reddit.frontpage"
   },
   "Resalat Mobile Bank": {
     "android": {
@@ -1381,7 +1383,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons roblox"
+    "icon": "play com.roblox.client"
   },
   "Rubika": {
     "android": {
@@ -1413,7 +1415,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons rustdesk"
+    "icon": "bazaar com.carriez.flutter_hbb"
   },
   "SHEIN": {
     "android": {
@@ -1500,7 +1502,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons signal"
+    "icon": "play org.thoughtcrime.securesms"
   },
   "Slack": {
     "android": {
@@ -1539,7 +1541,7 @@
       "geosite": "SagerNet/sing-geosite snap"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons snapchat"
+    "icon": "play com.snapchat.android"
   },
   "Snapp": {
     "android": {
@@ -1595,7 +1597,8 @@
     "manual": [
       "android.packageNames"
     ],
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "icon": "appstore 6822655678"
   },
   "Soroush Plus": {
     "android": {
@@ -1616,7 +1619,7 @@
       "geosite": "SagerNet/sing-geosite soundcloud"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons soundcloud"
+    "icon": "play com.soundcloud.android"
   },
   "Spotify": {
     "android": {
@@ -1643,7 +1646,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons spotify"
+    "icon": "play com.spotify.music"
   },
   "Steam": {
     "android": {
@@ -1667,7 +1670,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons steam"
+    "icon": "play com.valvesoftware.android.steam.community"
   },
   "Stremio": {
     "android": {
@@ -1689,7 +1692,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons stremio"
+    "icon": "play com.stremio.one"
   },
   "Taaghche": {
     "android": {
@@ -1731,7 +1734,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons tailscale"
+    "icon": "play com.tailscale.ipn"
   },
   "Tamashakhoneh": {
     "android": {
@@ -1772,7 +1775,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons teamviewer"
+    "icon": "play com.teamviewer.teamviewer.market.mobile"
   },
   "Tejarat Mobile Bank": {
     "android": {
@@ -1814,7 +1817,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons telegram"
+    "icon": "play org.telegram.messenger"
   },
   "Telewebion": {
     "android": {
@@ -1845,7 +1848,7 @@
       "geoip": "MetaCubeX/meta-rules-dat facebook"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons threads"
+    "icon": "play com.instagram.barcelona"
   },
   "Thunderbird": {
     "android": {
@@ -1869,7 +1872,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons thunderbird"
+    "icon": "play net.thunderbird.android"
   },
   "TikTok": {
     "android": {
@@ -1884,7 +1887,7 @@
       "geosite": "SagerNet/sing-geosite tiktok"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons tiktok"
+    "icon": "play com.zhiliaoapp.musically"
   },
   "Tobank": {
     "android": {
@@ -1927,7 +1930,7 @@
       "macos.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons torbrowser"
+    "icon": "play org.torproject.torbrowser"
   },
   "Torob": {
     "android": {
@@ -1960,7 +1963,7 @@
       "geosite": "SagerNet/sing-geosite uber"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons uber"
+    "icon": "play com.ubercab"
   },
   "VLC": {
     "android": {
@@ -2004,7 +2007,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons viber"
+    "icon": "play com.viber.voip"
   },
   "Visual Studio Code": {
     "windows": {
@@ -2048,7 +2051,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons vivaldi"
+    "icon": "play com.vivaldi.browser"
   },
   "Wallex": {
     "android": {
@@ -2085,7 +2088,7 @@
       "macos.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons whatsapp"
+    "icon": "play com.whatsapp"
   },
   "Windscribe": {
     "android": {
@@ -2115,7 +2118,7 @@
       "geoip": "MetaCubeX/meta-rules-dat twitter"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons x"
+    "icon": "play com.twitter.android"
   },
   "YouTube": {
     "android": {
@@ -2127,7 +2130,7 @@
       "geosite": "SagerNet/sing-geosite youtube"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons youtube"
+    "icon": "play com.google.android.youtube"
   },
   "Zoom": {
     "android": {
@@ -2153,7 +2156,7 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons zoom"
+    "icon": "play us.zoom.videomeetings"
   },
   "eBay": {
     "android": {
@@ -2165,7 +2168,7 @@
       "geosite": "SagerNet/sing-geosite ebay"
     },
     "checked": "2026-12-04",
-    "icon": "simple-icons ebay"
+    "icon": "play com.ebay.mobile"
   },
   "iCup": {
     "android": {
@@ -2211,6 +2214,6 @@
       "windows.processNames"
     ],
     "checked": "2026-12-04",
-    "icon": "simple-icons qbittorrent"
+    "icon": "flathub org.qbittorrent.qBittorrent"
   }
 }

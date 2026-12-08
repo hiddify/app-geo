@@ -728,7 +728,8 @@
 "EpicGamesLauncher",
 "EpicWebHelper"
 ]
-}
+},
+"msstore": "XP99VR1BPSBQJ2"
 }
 ],
 [
@@ -989,7 +990,8 @@
 },
 "todo": [
 "linux.processNames"
-]
+],
+"iconUrl": "https://cursor.com/apple-touch-icon.png"
 }
 ],
 [
@@ -1023,7 +1025,8 @@
 "todo": [
 "linux.processNames",
 "macos.processNames"
-]
+],
+"msstore": "XP8CBJ40XLBWKX"
 }
 ],
 [
@@ -1053,7 +1056,8 @@
 "git-remote-http"
 ]
 },
-"noNetwork": true
+"noNetwork": true,
+"iconUrl": "https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png"
 }
 ],
 [
@@ -1153,7 +1157,8 @@
 "macos.processNames": [
 "claude"
 ]
-}
+},
+"iconUrl": "https://claude.ai/apple-touch-icon.png"
 }
 ],
 [
@@ -1176,7 +1181,8 @@
 "codex"
 ]
 },
-"geoip": "openai"
+"geoip": "openai",
+"iconUrl": "https://openai.com/codex/"
 }
 ],
 [
@@ -1608,7 +1614,8 @@
 "windows.processNames": [
 "IDMan.exe"
 ]
-}
+},
+"iconUrl": "https://www.internetdownloadmanager.com/"
 }
 ],
 [
@@ -1917,7 +1924,8 @@
 "android.packageNames": [
 "com.android.vending"
 ]
-}
+},
+"iconUrl": "https://play.google.com/store"
 }
 ],
 [
