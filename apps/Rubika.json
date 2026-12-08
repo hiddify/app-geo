@@ -11,12 +11,8 @@
       "app.rbmain.a"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
   "ruleSets": [],
   "todo": [
-    "windows.processNames",
     "ruleSets"
   ]
 }

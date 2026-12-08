@@ -10,12 +10,8 @@
       "ir.eitaa.messenger"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
   "ruleSets": [],
   "todo": [
-    "windows.processNames",
     "ruleSets"
   ]
 }

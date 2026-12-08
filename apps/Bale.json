@@ -10,12 +10,8 @@
       "ir.nasim"
     ]
   },
-  "windows": {
-    "processNames": []
-  },
   "ruleSets": [],
   "todo": [
-    "windows.processNames",
     "ruleSets"
   ]
 }
