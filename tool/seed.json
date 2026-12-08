@@ -1139,29 +1139,6 @@
 }
 ],
 [
-"Claude Code",
-"developer ai",
-"",
-"WML",
-[],
-{
-"cask": "claude-code",
-"geosite": "anthropic",
-"manual": {
-"windows.processNames": [
-"claude.exe"
-],
-"linux.processNames": [
-"claude"
-],
-"macos.processNames": [
-"claude"
-]
-},
-"iconUrl": "https://claude.ai/apple-touch-icon.png"
-}
-],
-[
 "Codex",
 "developer ai",
 "",

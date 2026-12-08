@@ -300,21 +300,6 @@
     "checked": "2026-12-04",
     "icon": "play com.anthropic.claude"
   },
-  "Claude Code": {
-    "windows": {
-      "scoop": "main/claude-code"
-    },
-    "network": {
-      "geosite": "SagerNet/sing-geosite anthropic"
-    },
-    "manual": [
-      "linux.processNames",
-      "macos.processNames",
-      "windows.processNames"
-    ],
-    "checked": "2026-12-04",
-    "icon": "site https://claude.ai/apple-touch-icon.png"
-  },
   "Codex": {
     "windows": {
       "scoop": "main/codex"
