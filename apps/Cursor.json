@@ -24,6 +24,10 @@
   "ruleSets": [
     "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cursor.srs"
   ],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "macos.bundleIds",
     "macos.processNames",

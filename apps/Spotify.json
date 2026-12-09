@@ -40,6 +40,10 @@
   "ruleSets": [
     "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-spotify.srs"
   ],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "linux.processNames"
   ]

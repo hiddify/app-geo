@@ -30,6 +30,10 @@
     "processNames": []
   },
   "ruleSets": [],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "linux.flatpakIds",
     "linux.snapNames",

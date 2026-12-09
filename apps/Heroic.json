@@ -22,6 +22,10 @@
     "processNames": []
   },
   "ruleSets": [],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "macos.bundleIds",
     "linux.snapNames",

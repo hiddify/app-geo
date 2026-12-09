@@ -12,5 +12,9 @@
   "ruleSets": [
     "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google-gemini.srs"
   ],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": []
 }

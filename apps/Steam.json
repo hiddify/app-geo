@@ -39,6 +39,10 @@
   "ruleSets": [
     "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs"
   ],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "linux.processNames"
   ]

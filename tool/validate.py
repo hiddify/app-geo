@@ -19,7 +19,10 @@ FIELDS = {
     'linux': {'flatpakIds': r'[\w-]+(\.[\w-]+){2,}', 'snapNames': r'[a-z0-9-]+', 'processNames': r'.+'},
 }
 RULE_SET = r'https://raw\.githubusercontent\.com/[^\s]+\.srs'
-TOP = ['name', 'tags', 'icon', *FIELDS, 'ruleSets', 'todo']
+# what the rule sets give, changed: domains and IP ranges added, and ones taken out of the rule sets' own
+NET_EDITS = {'domains': r'[a-z0-9-]+(\.[a-z0-9-]+)+', 'ipCidrs': r'[0-9a-fA-F:.]+/\d{1,3}',
+             'removedDomains': r'[a-z0-9-]+(\.[a-z0-9-]+)+', 'removedIpCidrs': r'[0-9a-fA-F:.]+/\d{1,3}'}
+TOP = ['name', 'tags', 'icon', *FIELDS, 'ruleSets', *NET_EDITS, 'todo']
 
 
 def names(value, empty=False):
@@ -89,6 +92,19 @@ def check(path, app, tags, errors):
                     bad(f'ruleSets: bad value {v}')
             if not app['ruleSets'] and 'ruleSets' not in app['todo']:
                 bad('ruleSets is empty but not in todo')
+    if 'ruleSets' in app:
+        for key, pattern in NET_EDITS.items():
+            values = app.get(key)
+            if not names(values, empty=True):
+                bad(f'{key} must be a list (empty when there is nothing)')
+                continue
+            if len(set(values)) != len(values):
+                bad(f'{key} has duplicates')
+            for v in values:
+                if not re.fullmatch(pattern, v):
+                    bad(f'{key}: bad value {v}')
+    elif any(k in app for k in NET_EDITS):
+        bad('domains and IP edits go only with ruleSets')
     filled = {f'{b}.{k}' for b in FIELDS if isinstance(app.get(b), dict) for k, v in app[b].items() if v}
     if app.get('ruleSets'):
         filled.add('ruleSets')

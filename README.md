@@ -22,7 +22,8 @@ Fields still missing or unconfirmed are named in each file's `todo`.
 
 ### Rule sets
 
-`tool/rulesets` compiles every app's `ruleSets` (`.srs`) into one plain JSON of its sites and IP addresses,
+`tool/rulesets` compiles every app's `ruleSets` (`.srs`), plus its own `domains` and `ipCidrs` and minus its
+`removedDomains` and `removedIpCidrs`, into one plain JSON of its sites and IP addresses,
 `dist/rule-sets.json`, so an app can show and use them without reading the `.srs` format. The `dist`
 workflow runs both on every change and daily, and publishes `dist/` to the `dist` branch:
 

@@ -53,6 +53,8 @@ list: one app can have several ids (a suite, a beta build, a direct-download bui
 | `linux.snapNames` | Snap names. |
 | `linux.processNames` | Program names when installed as a regular package. |
 | `ruleSets` | Links to ready sing-box rule sets (`.srs`) of the app's domains and IP ranges. Domains come from SagerNet/sing-geosite (else MetaCubeX/meta-rules-dat), IP ranges from MetaCubeX/meta-rules-dat (else Chocolate4U/Iran-sing-box-rules). A file holds domain rules, IP rules or both, and the core tells them apart, so one list holds them all. An app with no ready rule set has `ruleSets` in its `todo`. |
+| `domains`, `ipCidrs` | Domains (each with its subdomains) and IP ranges the app uses that its rule sets lack: an edit a user sent and that was accepted. Empty when there is none, and never in `todo`. |
+| `removedDomains`, `removedIpCidrs` | Entries of the rule sets that don't belong to the app, taken out when the rule sets are compiled, so the `.srs` files stay untouched. Exactly as the rule set lists them. Empty when none. |
 | `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `ruleSets`, `linux.processNames`. The app ignores it. |
 
 ## Rules

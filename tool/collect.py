@@ -367,6 +367,12 @@ def main():
             app = {**{k: v for k, v in app.items() if k not in ('network', 'todo')},
                    'ruleSets': app['network']['ruleSets'], 'todo': app['todo']}
         app['todo'] = ['ruleSets' if t == 'network.ruleSets' else t for t in app['todo']]
+        # the domain and IP edits are kept by hand: carry them over, right after ruleSets
+        if 'ruleSets' in app:
+            old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+            edits = ['domains', 'ipCidrs', 'removedDomains', 'removedIpCidrs']
+            app = {**{k: v for k, v in app.items() if k != 'todo'}, **{e: old.get(e, []) for e in edits},
+                   'todo': app['todo']}
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(app, f, ensure_ascii=False, indent=2)
             f.write('\n')

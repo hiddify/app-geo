@@ -28,6 +28,10 @@
     "processNames": []
   },
   "ruleSets": [],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "windows.processNames",
     "linux.snapNames",

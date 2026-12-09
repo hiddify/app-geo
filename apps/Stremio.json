@@ -33,6 +33,10 @@
     ]
   },
   "ruleSets": [],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "macos.processNames",
     "linux.snapNames",

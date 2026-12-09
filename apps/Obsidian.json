@@ -38,6 +38,10 @@
     ]
   },
   "ruleSets": [],
+  "domains": [],
+  "ipCidrs": [],
+  "removedDomains": [],
+  "removedIpCidrs": [],
   "todo": [
     "linux.processNames",
     "ruleSets"

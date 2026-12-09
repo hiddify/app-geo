@@ -33,6 +33,44 @@ type appRules struct {
 	Sources        []string `json:"sources"`
 }
 
+// appSource is what an app file says: its rule sets, and the domains and IP ranges added to or removed from them.
+type appSource struct {
+	RuleSets       []string `json:"ruleSets"`
+	Domains        []string `json:"domains"`
+	IPCidrs        []string `json:"ipCidrs"`
+	RemovedDomains []string `json:"removedDomains"`
+	RemovedIPCidrs []string `json:"removedIpCidrs"`
+}
+
+// without drops every entry of remove from a and b, and names each one neither holds: an edit that no longer
+// matches its rule set.
+func without(a, b, remove []string) ([]string, []string, []string) {
+	drop := map[string]bool{}
+	for _, r := range remove {
+		drop[r] = true
+	}
+	found := map[string]bool{}
+	keep := func(list []string) []string {
+		out := []string{}
+		for _, v := range list {
+			if drop[v] {
+				found[v] = true
+				continue
+			}
+			out = append(out, v)
+		}
+		return out
+	}
+	a, b = keep(a), keep(b)
+	var missing []string
+	for _, r := range remove {
+		if !found[r] {
+			missing = append(missing, "removed but not in the rule sets: "+r)
+		}
+	}
+	return a, b, missing
+}
+
 var client = &http.Client{Timeout: 60 * time.Second}
 
 func fetch(url string) ([]byte, error) {
@@ -113,8 +151,8 @@ func main() {
 	outDir := flag.String("out", "dist", "output folder")
 	flag.Parse()
 
-	// every app file's ruleSets, by app id (the file name)
-	sources := map[string][]string{}
+	// every app file's ruleSets and its domain and IP edits, by app id (the file name)
+	sources := map[string]appSource{}
 	files, err := filepath.Glob(filepath.Join(*appsDir, "*.json"))
 	if err != nil {
 		panic(err)
@@ -128,14 +166,12 @@ func main() {
 		if err != nil {
 			panic(err)
 		}
-		var app struct {
-			RuleSets []string `json:"ruleSets"`
-		}
+		var app appSource
 		if err := json.Unmarshal(raw, &app); err != nil {
 			panic(fmt.Errorf("%s: %w", name, err))
 		}
-		if len(app.RuleSets) > 0 {
-			sources[strings.TrimSuffix(name, ".json")] = app.RuleSets
+		if len(app.RuleSets)+len(app.Domains)+len(app.IPCidrs) > 0 {
+			sources[strings.TrimSuffix(name, ".json")] = app
 		}
 	}
 	if err := os.MkdirAll(*outDir, 0o755); err != nil {
@@ -152,13 +188,22 @@ func main() {
 	failed := 0
 	all := []*appRules{}
 	for _, id := range ids {
-		app := &appRules{ID: id, Sources: sources[id]}
+		src := sources[id]
+		app := &appRules{ID: id, Sources: src.RuleSets}
 		var problems []string
-		for _, url := range sources[id] {
+		for _, url := range src.RuleSets {
 			if err := add(app, url); err != nil {
 				problems = append(problems, fmt.Sprintf("%s: %v", url, err))
 			}
 		}
+		// the app file's edits: its own domains (each with its subdomains) and IP ranges in, wrong entries out
+		app.DomainSuffixes = append(app.DomainSuffixes, src.Domains...)
+		app.IPCidrs = append(app.IPCidrs, src.IPCidrs...)
+		var missing []string
+		app.Domains, app.DomainSuffixes, missing = without(app.Domains, app.DomainSuffixes, src.RemovedDomains)
+		problems = append(problems, missing...)
+		app.IPCidrs, _, missing = without(app.IPCidrs, nil, src.RemovedIPCidrs)
+		problems = append(problems, missing...)
 		app.Domains, app.DomainSuffixes = unique(app.Domains), unique(app.DomainSuffixes)
 		app.DomainKeywords, app.DomainRegexes, app.IPCidrs = unique(app.DomainKeywords), unique(app.DomainRegexes), unique(app.IPCidrs)
 		all = append(all, app)
