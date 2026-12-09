@@ -9,12 +9,14 @@
       "com.google.android.youtube"
     ]
   },
-  "ruleSets": [
-    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs"
-  ],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs"
+    ],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": []
 }

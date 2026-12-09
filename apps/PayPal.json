@@ -9,12 +9,14 @@
       "com.paypal.android.p2pmobile"
     ]
   },
-  "ruleSets": [
-    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs"
-  ],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs"
+    ],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": []
 }

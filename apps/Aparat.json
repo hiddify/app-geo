@@ -10,12 +10,14 @@
       "com.aparat"
     ]
   },
-  "ruleSets": [
-    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-aparat.srs"
-  ],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-aparat.srs"
+    ],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": []
 }

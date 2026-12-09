@@ -32,15 +32,17 @@
       "stremio"
     ]
   },
-  "ruleSets": [],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
     "macos.processNames",
     "linux.snapNames",
     "linux.processNames",
-    "ruleSets"
+    "network.ruleSets"
   ]
 }

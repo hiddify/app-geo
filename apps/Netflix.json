@@ -12,14 +12,16 @@
   "windows": {
     "processNames": []
   },
-  "ruleSets": [
-    "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
-    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.srs"
-  ],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
+      "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.srs"
+    ],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
     "windows.processNames"
   ]

@@ -11,12 +11,14 @@
       "ir.medu.shad"
     ]
   },
-  "ruleSets": [],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
-    "ruleSets"
+    "network.ruleSets"
   ]
 }

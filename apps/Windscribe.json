@@ -29,15 +29,17 @@
     "snapNames": [],
     "processNames": []
   },
-  "ruleSets": [],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
     "linux.flatpakIds",
     "linux.snapNames",
     "linux.processNames",
-    "ruleSets"
+    "network.ruleSets"
   ]
 }

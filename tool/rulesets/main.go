@@ -33,7 +33,7 @@ type appRules struct {
 	Sources        []string `json:"sources"`
 }
 
-// appSource is what an app file says: its rule sets, and the domains and IP ranges added to or removed from them.
+// appSource is an app file's network block: its rule sets, and the domains and IP ranges added to or removed from them.
 type appSource struct {
 	RuleSets       []string `json:"ruleSets"`
 	Domains        []string `json:"domains"`
@@ -151,7 +151,7 @@ func main() {
 	outDir := flag.String("out", "dist", "output folder")
 	flag.Parse()
 
-	// every app file's ruleSets and its domain and IP edits, by app id (the file name)
+	// every app file's network block, by app id (the file name)
 	sources := map[string]appSource{}
 	files, err := filepath.Glob(filepath.Join(*appsDir, "*.json"))
 	if err != nil {
@@ -166,10 +166,13 @@ func main() {
 		if err != nil {
 			panic(err)
 		}
-		var app appSource
-		if err := json.Unmarshal(raw, &app); err != nil {
+		var file struct {
+			Network appSource `json:"network"`
+		}
+		if err := json.Unmarshal(raw, &file); err != nil {
 			panic(fmt.Errorf("%s: %w", name, err))
 		}
+		app := file.Network
 		if len(app.RuleSets)+len(app.Domains)+len(app.IPCidrs) > 0 {
 			sources[strings.TrimSuffix(name, ".json")] = app
 		}

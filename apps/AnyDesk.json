@@ -32,14 +32,16 @@
       "anydesk"
     ]
   },
-  "ruleSets": [],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
     "linux.snapNames",
     "linux.processNames",
-    "ruleSets"
+    "network.ruleSets"
   ]
 }

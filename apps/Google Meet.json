@@ -9,12 +9,14 @@
       "com.google.android.apps.tachyon"
     ]
   },
-  "ruleSets": [],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
-    "ruleSets"
+    "network.ruleSets"
   ]
 }

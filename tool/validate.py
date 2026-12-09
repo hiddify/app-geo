@@ -22,7 +22,8 @@ RULE_SET = r'https://raw\.githubusercontent\.com/[^\s]+\.srs'
 # what the rule sets give, changed: domains and IP ranges added, and ones taken out of the rule sets' own
 NET_EDITS = {'domains': r'[a-z0-9-]+(\.[a-z0-9-]+)+', 'ipCidrs': r'[0-9a-fA-F:.]+/\d{1,3}',
              'removedDomains': r'[a-z0-9-]+(\.[a-z0-9-]+)+', 'removedIpCidrs': r'[0-9a-fA-F:.]+/\d{1,3}'}
-TOP = ['name', 'tags', 'icon', *FIELDS, 'ruleSets', *NET_EDITS, 'todo']
+TOP = ['name', 'tags', 'icon', *FIELDS, 'network', 'todo']
+NETWORK = ['ruleSets', *NET_EDITS]
 
 
 def names(value, empty=False):
@@ -81,33 +82,36 @@ def check(path, app, tags, errors):
     if not names(app.get('todo'), empty=True):
         bad('todo must be a list of strings')
         return
-    if 'ruleSets' in app:
-        if not names(app['ruleSets'], empty=True):
-            bad('ruleSets must be a list of strings')
+    net = app.get('network')
+    if net is not None:
+        if not isinstance(net, dict) or list(net) != NETWORK:
+            bad(f'network must hold exactly {NETWORK}, in that order')
+            net = None
+    if net is not None:
+        if not names(net['ruleSets'], empty=True):
+            bad('network.ruleSets must be a list of strings')
         else:
-            if len(set(app['ruleSets'])) != len(app['ruleSets']):
-                bad('ruleSets has duplicates')
-            for v in app['ruleSets']:
+            if len(set(net['ruleSets'])) != len(net['ruleSets']):
+                bad('network.ruleSets has duplicates')
+            for v in net['ruleSets']:
                 if not re.fullmatch(RULE_SET, v):
-                    bad(f'ruleSets: bad value {v}')
-            if not app['ruleSets'] and 'ruleSets' not in app['todo']:
-                bad('ruleSets is empty but not in todo')
-    if 'ruleSets' in app:
+                    bad(f'network.ruleSets: bad value {v}')
+            if not net['ruleSets'] and 'network.ruleSets' not in app['todo']:
+                bad('network.ruleSets is empty but not in todo')
+        # the edits are empty when there are none, never in todo
         for key, pattern in NET_EDITS.items():
-            values = app.get(key)
+            values = net[key]
             if not names(values, empty=True):
-                bad(f'{key} must be a list (empty when there is nothing)')
+                bad(f'network.{key} must be a list (empty when there is nothing)')
                 continue
             if len(set(values)) != len(values):
-                bad(f'{key} has duplicates')
+                bad(f'network.{key} has duplicates')
             for v in values:
                 if not re.fullmatch(pattern, v):
-                    bad(f'{key}: bad value {v}')
-    elif any(k in app for k in NET_EDITS):
-        bad('domains and IP edits go only with ruleSets')
+                    bad(f'network.{key}: bad value {v}')
     filled = {f'{b}.{k}' for b in FIELDS if isinstance(app.get(b), dict) for k, v in app[b].items() if v}
-    if app.get('ruleSets'):
-        filled.add('ruleSets')
+    if isinstance(net, dict) and net.get('ruleSets'):
+        filled.add('network.ruleSets')
     if not filled and not app['todo']:
         bad('no data at all, and no todo saying what is missing')
     if not app.get('icon') and 'icon' not in app['todo']:
@@ -119,7 +123,7 @@ def check(path, app, tags, errors):
     for t in app['todo']:
         if t in filled:
             continue  # filled but unconfirmed, e.g. a shared process name
-        if t not in {'icon', *(['ruleSets'] if 'ruleSets' in app else []),
+        if t not in {'icon', *(['network.ruleSets'] if 'network' in app else []),
                      *{f'{b}.{k}' for b in FIELDS if b in app for k in FIELDS[b]}}:
             bad(f'todo names {t}, which is not a field of this file')
 

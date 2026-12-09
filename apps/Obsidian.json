@@ -37,13 +37,15 @@
       "obsidian"
     ]
   },
-  "ruleSets": [],
-  "domains": [],
-  "ipCidrs": [],
-  "removedDomains": [],
-  "removedIpCidrs": [],
+  "network": {
+    "ruleSets": [],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
   "todo": [
     "linux.processNames",
-    "ruleSets"
+    "network.ruleSets"
   ]
 }

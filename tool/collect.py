@@ -362,17 +362,12 @@ def main():
         order = ['icon'] + [f'{b}.{k}' for b in TEMPLATE for k in TEMPLATE[b]]
         todo = [t for t in todo if t == 'icon' or t in empty or t.split('.')[0] in app]
         app['todo'] = sorted(set(todo + empty), key=lambda t: order.index(t) if t in order else len(order))
-        # rule sets are the only network data, so they sit at the top level rather than in a block of their own
+        # the network block's domain and IP edits are kept by hand: carry them over from the file
         if 'network' in app:
-            app = {**{k: v for k, v in app.items() if k not in ('network', 'todo')},
-                   'ruleSets': app['network']['ruleSets'], 'todo': app['todo']}
-        app['todo'] = ['ruleSets' if t == 'network.ruleSets' else t for t in app['todo']]
-        # the domain and IP edits are kept by hand: carry them over, right after ruleSets
-        if 'ruleSets' in app:
-            old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
-            edits = ['domains', 'ipCidrs', 'removedDomains', 'removedIpCidrs']
-            app = {**{k: v for k, v in app.items() if k != 'todo'}, **{e: old.get(e, []) for e in edits},
-                   'todo': app['todo']}
+            old = json.load(open(path, encoding='utf-8')).get('network', {}) if os.path.exists(path) else {}
+            app['network'] = {'ruleSets': app['network']['ruleSets'],
+                              **{e: old.get(e, []) for e in ['domains', 'ipCidrs', 'removedDomains', 'removedIpCidrs']}}
+            app = {**{k: v for k, v in app.items() if k != 'todo'}, 'todo': app['todo']}
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(app, f, ensure_ascii=False, indent=2)
             f.write('\n')
