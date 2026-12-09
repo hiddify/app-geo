@@ -1,0 +1,32 @@
+name: rule-sets
+# Compiles every app's rule sets (.srs) into one plain JSON of its sites and IP addresses (dist/rule-sets.json), so
+# an app can show and use them without reading the .srs format, and publishes it to the dist branch.
+on:
+  push:
+    paths: ['apps/**', 'tool/rulesets/**', '.github/workflows/rule-sets.yml']
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: tool/rulesets/go.mod
+          cache-dependency-path: tool/rulesets/go.sum
+      - run: go run . -apps ../../apps -out ../../dist
+        working-directory: tool/rulesets
+      - name: Publish dist to the dist branch
+        run: |
+          cd dist
+          git init -q -b dist
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -A
+          git commit -q -m "rule sets ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dist
+      - run: cat dist/report.md >> "$GITHUB_STEP_SUMMARY"

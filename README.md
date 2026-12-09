@@ -14,3 +14,11 @@ python -I -X utf8 tool/validate.py
 ```
 
 Fields still missing or unconfirmed are named in each file's `todo`.
+
+## Rule sets
+
+`tool/rulesets` compiles every app's `ruleSets` (`.srs`) into one plain JSON of its sites and IP addresses,
+`dist/rule-sets.json`, so an app can show and use them without reading the `.srs` format. The `rule-sets`
+workflow runs it on every change and daily, and publishes `dist/` to the `dist` branch:
+
+    cd tool/rulesets && go run . -apps ../../apps -out ../../dist
