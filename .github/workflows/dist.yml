@@ -1,9 +1,10 @@
-name: rule-sets
-# Compiles every app's rule sets (.srs) into one plain JSON of its sites and IP addresses (dist/rule-sets.json), so
-# an app can show and use them without reading the .srs format, and publishes it to the dist branch.
+name: dist
+# Compiles what the app downloads and publishes it to the dist branch:
+# - dist/<platform>.json: the app list for each platform (tool/app_list/FORMAT.md);
+# - dist/rule-sets.json: every app's rule sets (.srs) as plain sites and IP addresses, for iOS.
 on:
   push:
-    paths: ['apps/**', 'tool/rulesets/**', '.github/workflows/rule-sets.yml']
+    paths: ['apps/**', 'tool/rulesets/**', 'tool/app_list/**', '.github/workflows/dist.yml']
   schedule:
     - cron: '0 3 * * *'
   workflow_dispatch:
@@ -20,6 +21,8 @@ jobs:
           cache-dependency-path: tool/rulesets/go.sum
       - run: go run . -apps ../../apps -out ../../dist
         working-directory: tool/rulesets
+      - name: Compile the app list for each platform
+        run: SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- apps) python3 -X utf8 tool/app_list/bundle.py apps dist
       - name: Publish dist to the dist branch
         run: |
           cd dist
@@ -27,6 +30,6 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add -A
-          git commit -q -m "rule sets ${GITHUB_SHA::7}"
+          git commit -q -m "dist ${GITHUB_SHA::7}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dist
       - run: cat dist/report.md >> "$GITHUB_STEP_SUMMARY"
