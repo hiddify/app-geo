@@ -4,10 +4,10 @@ hiddify/app-geo keeps one source file per app, which is easy to maintain. Its bu
 file per platform, and that is the only thing the app reads:
 
 ```
-https://raw.githubusercontent.com/hiddify/app-geo/main/dist/windows.json
-https://raw.githubusercontent.com/hiddify/app-geo/main/dist/macos.json
-https://raw.githubusercontent.com/hiddify/app-geo/main/dist/linux.json
-https://raw.githubusercontent.com/hiddify/app-geo/main/dist/android.json
+https://raw.githubusercontent.com/hiddify/app-geo/dist/windows.json
+https://raw.githubusercontent.com/hiddify/app-geo/dist/macos.json
+https://raw.githubusercontent.com/hiddify/app-geo/dist/linux.json
+https://raw.githubusercontent.com/hiddify/app-geo/dist/android.json
 ```
 
 The app also bundles the same files (`assets/app_list/<platform>.json`), used until a newer one is downloaded.
