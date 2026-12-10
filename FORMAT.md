@@ -66,18 +66,11 @@ stores are still read when collecting, but only to find icons and names.
 
 ## The todo contract
 
-Everyone who edits these files, person or model, keeps to it:
-
-- **`todo` names every field that isn't settled:** an empty field (no data found yet), and a filled field whose values
-  aren't confirmed (a guess, a program name another app may share, a value seen on one install only). `validate.py`
-  refuses an empty field that `todo` doesn't name.
-- **The app treats every value as accurate.** It never reads `todo`, and the build leaves it out of what the app
-  downloads. A value that isn't right yet still routes, so a doubtful value goes in only with its field in `todo`.
-- **Confirming a field means taking it out of `todo`,** in the same change that confirms its values (say how, in the
-  commit or the issue: seen on which install, which version).
-- **Filling an empty field keeps it in `todo` until it is confirmed** the same way.
-- Users complete the list: their shared apps and edits arrive as issues; an accepted one goes into the file, with its
-  field in `todo` until someone confirms it.
+1. `todo` lists every field that is not settled: empty, or filled with unconfirmed values.
+2. The app treats every value as accurate and never reads `todo`. An unconfirmed value is allowed only with its field
+   listed in `todo`.
+3. A field leaves `todo` only in the change that confirms it; the change states the evidence (install, version).
+4. Contributions arrive as issues. An accepted value is added with its field listed in `todo`.
 
 ## Rules
 
