@@ -1,10 +1,11 @@
-// Compiles each app's rule sets (.srs) into one plain JSON file of its sites and IP addresses, so an app can list
-// them (iOS App-based routing) without reading the .srs format itself.
+// Compiles each app's rule sets (.srs) into plain sites and IP addresses, so the app can list them (iOS App-based
+// routing) without reading the .srs format itself. tool/app_list/bundle.py puts them in ios.json.
 //
-//	cd tool/rulesets && go run . -apps ../../apps -out ../../dist
+//	cd tool/rulesets && go run . -apps ../../apps -out ../../build
 //
-// dist/rule-sets.json:  one file for every app: [{"id", "domains", "domainSuffixes", "domainKeywords", "domainRegexes", "ipCidrs", "sources"}]
-// dist/report.md:     per app, the counts, the file size, and every rule set that failed to download or read.
+// build/rule-sets.json: [{"id", "domains", "domainSuffixes", "domainKeywords", "domainRegexes", "ipCidrs"}], id = the
+// app's source file name.
+// build/report.md: per app, the counts, and every rule set that failed to download or read.
 package main
 
 import (
@@ -30,7 +31,6 @@ type appRules struct {
 	DomainKeywords []string `json:"domainKeywords"`
 	DomainRegexes  []string `json:"domainRegexes"`
 	IPCidrs        []string `json:"ipCidrs"`
-	Sources        []string `json:"sources"`
 }
 
 // appSource is an app file's network block: its rule sets, and the domains and IP ranges added to or removed from them.
@@ -187,12 +187,12 @@ func main() {
 	sort.Strings(ids)
 
 	var report strings.Builder
-	report.WriteString("# Compiled rule sets\n\n| App | Sites | IPs | Size | Problems |\n|---|---:|---:|---:|---|\n")
+	report.WriteString("## Rule sets (iOS)\n\n| App | Sites | IPs | Problems |\n|---|---:|---:|---|\n")
 	failed := 0
 	all := []*appRules{}
 	for _, id := range ids {
 		src := sources[id]
-		app := &appRules{ID: id, Sources: src.RuleSets}
+		app := &appRules{ID: id}
 		var problems []string
 		for _, url := range src.RuleSets {
 			if err := add(app, url); err != nil {
@@ -210,21 +210,22 @@ func main() {
 		app.Domains, app.DomainSuffixes = unique(app.Domains), unique(app.DomainSuffixes)
 		app.DomainKeywords, app.DomainRegexes, app.IPCidrs = unique(app.DomainKeywords), unique(app.DomainRegexes), unique(app.IPCidrs)
 		all = append(all, app)
-		out, _ := json.Marshal(app)
 		sites := len(app.Domains) + len(app.DomainSuffixes) + len(app.DomainKeywords) + len(app.DomainRegexes)
+		if sites+len(app.IPCidrs) == 0 {
+			problems = append(problems, "no sites or IP addresses")
+		}
 		if len(problems) > 0 {
 			failed++
 		}
-		fmt.Fprintf(&report, "| %s | %d | %d | %.1f KB | %s |\n", id, sites, len(app.IPCidrs), float64(len(out))/1024,
+		fmt.Fprintf(&report, "| %s | %d | %d | %s |\n", id, sites, len(app.IPCidrs),
 			strings.ReplaceAll(strings.Join(problems, "<br>"), "|", "\\|"))
 	}
-	// one file for every app: the app downloads and caches it as it does Hiddify's app list
-	// indented, so a person can read it and its diffs; gzip keeps the download about the same
-	whole, _ := json.MarshalIndent(all, "", "  ")
-	if err := os.WriteFile(filepath.Join(*outDir, "rule-sets.json"), append(whole, '\n'), 0o644); err != nil {
+	// an intermediate file: bundle.py writes what the app reads
+	whole, _ := json.Marshal(all)
+	if err := os.WriteFile(filepath.Join(*outDir, "rule-sets.json"), whole, 0o644); err != nil {
 		panic(err)
 	}
-	fmt.Fprintf(&report, "\n%d apps, %d with problems; rule-sets.json %.1f KB.\n", len(ids), failed, float64(len(whole))/1024)
+	fmt.Fprintf(&report, "\n%d apps, %d with problems.\n", len(ids), failed)
 	if err := os.WriteFile(filepath.Join(*outDir, "report.md"), []byte(report.String()), 0o644); err != nil {
 		panic(err)
 	}

@@ -23,8 +23,9 @@ Fields still missing or unconfirmed are named in each file's `todo`.
 ### Rule sets
 
 `tool/rulesets` compiles every app's `network.ruleSets` (`.srs`), plus its own `network.domains` and
-`network.ipCidrs` and minus its `network.removedDomains` and `network.removedIpCidrs`, into one plain JSON of its sites and IP addresses,
-`dist/rule-sets.json`, so an app can show and use them without reading the `.srs` format. The `dist`
-workflow runs both on every change and daily, and publishes `dist/` to the `dist` branch:
+`network.ipCidrs` and minus its `network.removedDomains` and `network.removedIpCidrs`, into plain sites and IP
+addresses; `bundle.py` then writes them as `dist/ios.json`, so the app needs no `.srs` reader. The `dist` workflow
+runs both on every change and daily, and publishes `dist/` to the `dist` branch:
 
-    cd tool/rulesets && go run . -apps ../../apps -out ../../dist
+    cd tool/rulesets && go run . -apps ../../apps -out ../../build
+    python -I -X utf8 tool/app_list/bundle.py apps dist build/rule-sets.json

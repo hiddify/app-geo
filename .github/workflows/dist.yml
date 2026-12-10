@@ -1,7 +1,7 @@
 name: dist
 # Compiles what the app downloads and publishes it to the dist branch:
-# - dist/<platform>.json: the app list for each platform (tool/app_list/FORMAT.md);
-# - dist/rule-sets.json: every app's rule sets (.srs) as plain sites and IP addresses, for iOS.
+# dist/<platform>.json for windows, macos, linux and ios, tags.json and report.md (tool/app_list/FORMAT.md).
+# iOS lists each app's rule sets (.srs) as plain sites and IP addresses, compiled first by tool/rulesets.
 on:
   push:
     paths: ['apps/**', 'tool/rulesets/**', 'tool/app_list/**', '.github/workflows/dist.yml']
@@ -19,10 +19,10 @@ jobs:
         with:
           go-version-file: tool/rulesets/go.mod
           cache-dependency-path: tool/rulesets/go.sum
-      - run: go run . -apps ../../apps -out ../../dist
+      - run: go run . -apps ../../apps -out ../../build
         working-directory: tool/rulesets
       - name: Compile the app list for each platform
-        run: SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- apps) python3 -X utf8 tool/app_list/bundle.py apps dist
+        run: SOURCE_DATE_EPOCH=$(git log -1 --format=%ct -- apps) python3 -X utf8 tool/app_list/bundle.py apps dist build/rule-sets.json
       - name: Publish dist to the dist branch
         run: |
           cd dist
