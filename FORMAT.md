@@ -61,7 +61,22 @@ list: one app can have several ids (a suite, a beta build, a direct-download bui
 | `network.ruleSets` | Links to ready sing-box rule sets (`.srs`) of the app's domains and IP ranges. Domains come from SagerNet/sing-geosite (else MetaCubeX/meta-rules-dat), IP ranges from MetaCubeX/meta-rules-dat (else Chocolate4U/Iran-sing-box-rules). A file holds domain rules, IP rules or both, and the core tells them apart, so one list holds them all. An app with no ready rule set has `network.ruleSets` in its `todo`. |
 | `network.domains`, `network.ipCidrs` | Domains (each with its subdomains) and IP ranges the app uses that its rule sets lack: an edit a user sent and that was accepted. Empty when there is none, and never in `todo`. |
 | `network.removedDomains`, `network.removedIpCidrs` | Entries of the rule sets that don't belong to the app, taken out when the rule sets are compiled, so the `.srs` files stay untouched. Exactly as the rule set lists them. Empty when none. |
-| `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `network.ruleSets`, `linux.processNames`. The app ignores it. |
+| `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `network.ruleSets`, `linux.processNames`. See **The todo contract**. |
+
+## The todo contract
+
+Everyone who edits these files, person or model, keeps to it:
+
+- **`todo` names every field that isn't settled:** an empty field (no data found yet), and a filled field whose values
+  aren't confirmed (a guess, a program name another app may share, a value seen on one install only). `validate.py`
+  refuses an empty field that `todo` doesn't name.
+- **The app treats every value as accurate.** It never reads `todo`, and the build leaves it out of what the app
+  downloads. A value that isn't right yet still routes, so a doubtful value goes in only with its field in `todo`.
+- **Confirming a field means taking it out of `todo`,** in the same change that confirms its values (say how, in the
+  commit or the issue: seen on which install, which version).
+- **Filling an empty field keeps it in `todo` until it is confirmed** the same way.
+- Users complete the list: their shared apps and edits arrive as issues; an accepted one goes into the file, with its
+  field in `todo` until someone confirms it.
 
 ## Rules
 
