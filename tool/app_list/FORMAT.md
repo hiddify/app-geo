@@ -7,6 +7,7 @@ file per platform, and that is the only thing the app reads:
 https://raw.githubusercontent.com/hiddify/app-geo/dist/windows.json
 https://raw.githubusercontent.com/hiddify/app-geo/dist/macos.json
 https://raw.githubusercontent.com/hiddify/app-geo/dist/linux.json
+https://raw.githubusercontent.com/hiddify/app-geo/dist/tags.json   (the tag list: ids, descriptions)
 ```
 
 The app also bundles the same files (`assets/app_list/<platform>.json`), used until a newer one is downloaded.

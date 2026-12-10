@@ -219,7 +219,8 @@ func main() {
 			strings.ReplaceAll(strings.Join(problems, "<br>"), "|", "\\|"))
 	}
 	// one file for every app: the app downloads and caches it as it does Hiddify's app list
-	whole, _ := json.Marshal(all)
+	// indented, so a person can read it and its diffs; gzip keeps the download about the same
+	whole, _ := json.MarshalIndent(all, "", "  ")
 	if err := os.WriteFile(filepath.Join(*outDir, "rule-sets.json"), append(whole, '\n'), 0o644); err != nil {
 		panic(err)
 	}

@@ -2,12 +2,13 @@
 
     python -I -X utf8 tool/app_list/bundle.py apps dist
 
-Writes <out>/windows.json, macos.json and linux.json. It is the reference for app-geo's own build,
-and refreshes the copies bundled with the app.
+Writes <out>/windows.json, macos.json and linux.json, and tags.json (the tag list). It is the reference
+for app-geo's own build, and refreshes the copies bundled with the app.
 """
 import datetime
 import json
 import os
+import shutil
 import sys
 
 FIELDS = {
@@ -47,8 +48,11 @@ def main(src: str, out: str) -> None:
         target = os.path.join(out, platform + '.json')
         with open(target, 'w', encoding='utf-8', newline='\n') as f:
             json.dump({'format': 1, 'platform': platform, 'version': version, 'apps': apps}, f,
-                      ensure_ascii=False, separators=(',', ':'))
+                      ensure_ascii=False, indent=2)  # readable in a diff; gzip keeps the download the same
+            f.write('\n')
         print(f'{platform}: {len(apps)} apps -> {target}')
+    # the tag list the apps' tags come from, beside the lists, for whoever reads them
+    shutil.copyfile(os.path.join(src, '_tags.json'), os.path.join(out, 'tags.json'))
 
 
 if __name__ == '__main__':

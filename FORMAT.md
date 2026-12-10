@@ -71,6 +71,8 @@ stores are still read when collecting, but only to find icons and names.
    listed in `todo`.
 3. A field leaves `todo` only in the change that confirms it; the change states the evidence (install, version).
 4. Contributions arrive as issues. An accepted value is added with its field listed in `todo`.
+5. Tags come only from `apps/_tags.json` (published as `tags.json` on the `dist` branch). A new tag is added there
+   first, with its description.
 
 ## Rules
 
