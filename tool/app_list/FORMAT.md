@@ -7,7 +7,6 @@ file per platform, and that is the only thing the app reads:
 https://raw.githubusercontent.com/hiddify/app-geo/dist/windows.json
 https://raw.githubusercontent.com/hiddify/app-geo/dist/macos.json
 https://raw.githubusercontent.com/hiddify/app-geo/dist/linux.json
-https://raw.githubusercontent.com/hiddify/app-geo/dist/android.json
 ```
 
 The app also bundles the same files (`assets/app_list/<platform>.json`), used until a newer one is downloaded.
@@ -35,7 +34,7 @@ The app also bundles the same files (`assets/app_list/<platform>.json`), used un
 | Field | Meaning |
 |---|---|
 | `format` | The layout of this file. The app reads only formats it knows (1); a new layout gets a new number, so older apps keep the copy they have. |
-| `platform` | `windows`, `macos`, `linux` or `android`; the app refuses a file for another platform. |
+| `platform` | `windows`, `macos` or `linux`; the app refuses a file for another platform. |
 | `version` | Higher is newer (the newest source file's change time as `YYYYMMDDHHMM`). The app keeps the newer of its bundled and downloaded copies. |
 | `apps` | Only the apps that are on this platform, sorted by `id`. |
 | `id` | The app's source file name in app-geo without `.json`. It never changes, even when `name` does: users' picks refer to it. Unique in the file. |
@@ -50,7 +49,6 @@ Per platform, each app also has (lists, possibly empty, never left out):
 | `windows` | `processNames`: program file names, helpers included. |
 | `macos` | `processNames`; `bundleIds`, which tell whether the app is installed. |
 | `linux` | `processNames`; `flatpakIds`; `snapNames`. |
-| `android` | `packageNames`. |
 
 Nothing else goes in: no `todo`, no sources, no other platforms' blocks.
 

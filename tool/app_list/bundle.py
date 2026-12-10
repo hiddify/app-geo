@@ -2,7 +2,7 @@
 
     python -I -X utf8 tool/app_list/bundle.py apps dist
 
-Writes <out>/windows.json, macos.json, linux.json and android.json. It is the reference for app-geo's own build,
+Writes <out>/windows.json, macos.json and linux.json. It is the reference for app-geo's own build,
 and refreshes the copies bundled with the app.
 """
 import datetime
@@ -14,7 +14,6 @@ FIELDS = {
     'windows': ['processNames'],
     'macos': ['processNames', 'bundleIds'],
     'linux': ['processNames', 'flatpakIds', 'snapNames'],
-    'android': ['packageNames'],
 }
 
 

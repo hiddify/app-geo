@@ -362,6 +362,9 @@ def main():
         order = ['icon'] + [f'{b}.{k}' for b in TEMPLATE for k in TEMPLATE[b]]
         todo = [t for t in todo if t == 'icon' or t in empty or t.split('.')[0] in app]
         app['todo'] = sorted(set(todo + empty), key=lambda t: order.index(t) if t in order else len(order))
+        # Android has its own list (Android-GFW-Apps, with auto selection): its store data only helps find icons
+        app.pop('android', None)
+        app['todo'] = [t for t in app['todo'] if not t.startswith('android.')]
         # the network block's domain and IP edits are kept by hand: carry them over from the file
         if 'network' in app:
             old = json.load(open(path, encoding='utf-8')).get('network', {}) if os.path.exists(path) else {}

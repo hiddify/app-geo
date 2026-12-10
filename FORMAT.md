@@ -9,9 +9,6 @@ One JSON file per app: `apps/<name>.json`. The exact rules are in `apps/_schema.
   "name": "Telegram",
   "tags": ["messenger"],
   "icon": "<base64 SVG or PNG>",
-  "android": {
-    "packageNames": ["org.telegram.messenger", "org.telegram.messenger.web"]
-  },
   "windows": {
     "processNames": ["Telegram.exe", "TelegramWidgetHelper.exe"]
   },
@@ -40,7 +37,7 @@ One JSON file per app: `apps/<name>.json`. The exact rules are in `apps/_schema.
 
 ## Fields
 
-**One fixed template.** A file has a block only for the platforms the app is on (`android`, `windows`, `macos`,
+**One fixed template.** A file has a block only for the platforms the app is on (`windows`, `macos`,
 `linux`), and `network` unless the app has no fixed domains (see Rules). Inside a block every field is always
 there. A field with no data is an empty list, never left out, and its name is in `todo`. `name`, `tags`, `icon` and
 `todo` are always there (`icon` an empty string when none is found yet). Every value except `name` and `icon` is a
@@ -51,7 +48,6 @@ list: one app can have several ids (a suite, a beta build, a direct-download bui
 | `name` | The app's name. It is also the id and the file name. |
 | `tags` | Tags from `_tags.json`: at least one category, plus a region tag (e.g. `region:ir`) only when the app is used mostly in that region. No region tag means worldwide. |
 | `icon` | The app's real icon, base64, as a PNG up to 128 px: from its store (Google Play, Cafe Bazaar, Myket), Flathub, the Microsoft Store, Apple's App Store or its own site. A Simple Icons SVG (the brand's one-color mark) only when none of those has the app. |
-| `android.packageNames` | Package names on Android. |
 | `windows.processNames` | Program file names on Windows, helpers included (e.g. `chrome.exe`). |
 | `macos.bundleIds` | Bundle ids, used to tell whether the app is installed. A suite lists each of its apps. |
 | `macos.processNames` | Program names on macOS, helpers included (e.g. `Google Chrome Helper (Renderer)`). |
@@ -62,6 +58,11 @@ list: one app can have several ids (a suite, a beta build, a direct-download bui
 | `network.domains`, `network.ipCidrs` | Domains (each with its subdomains) and IP ranges the app uses that its rule sets lack: an edit a user sent and that was accepted. Empty when there is none, and never in `todo`. |
 | `network.removedDomains`, `network.removedIpCidrs` | Entries of the rule sets that don't belong to the app, taken out when the rule sets are compiled, so the `.srs` files stay untouched. Exactly as the rule set lists them. Empty when none. |
 | `todo` | Names of the fields still missing or unconfirmed, e.g. `icon`, `network.ruleSets`, `linux.processNames`. See **The todo contract**. |
+
+## Android
+
+Android isn't here: it has its own list (hiddify/Android-GFW-Apps), with auto selection by region. The Android
+stores are still read when collecting, but only to find icons and names.
 
 ## The todo contract
 

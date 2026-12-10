@@ -13,7 +13,6 @@ import sys
 
 DIR = os.path.join(os.path.dirname(__file__), '..', 'apps')
 FIELDS = {
-    'android': {'packageNames': r'[A-Za-z]\w*(\.[A-Za-z_]\w*)+'},
     'windows': {'processNames': r'(?i).+\.exe'},
     'macos': {'bundleIds': r'[\w-]+(\.[\w-]+)+', 'processNames': r'.+'},
     'linux': {'flatpakIds': r'[\w-]+(\.[\w-]+){2,}', 'snapNames': r'[a-z0-9-]+', 'processNames': r'.+'},
@@ -143,7 +142,7 @@ def main():
             continue
         check(path, app, tags, errors)
         # an id names one app; process names may be shared, and those are listed in the apps' todo
-        for block, key in [('android', 'packageNames'), ('macos', 'bundleIds'), ('linux', 'flatpakIds'),
+        for block, key in [('macos', 'bundleIds'), ('linux', 'flatpakIds'),
                            ('linux', 'snapNames')]:
             for v in (app.get(block) or {}).get(key, []) if isinstance(app.get(block), dict) else []:
                 owners.setdefault((block, key, v.lower()), []).append(app.get('name'))
