@@ -1,0 +1,44 @@
+name: dist
+# Compiles what the app downloads and publishes it to the dist branch:
+# dist/<platform>.json for windows, macos, linux and ios, tags.json and report.md (tool/app_list/FORMAT.md).
+# iOS lists each app's rule sets (.srs) as plain sites and IP addresses, compiled first by tool/rulesets.
+on:
+  push:
+    branches: [main]
+    paths: ['apps/**', 'tool/rulesets/**', 'tool/app_list/**', 'tool/validate.py', '.github/workflows/dist.yml']
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+# one publish at a time: a daily run and a push run would race on the force-push
+concurrency:
+  group: dist
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every app file (a broken one is not published)
+        run: python3 -I -X utf8 tool/validate.py
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: tool/rulesets/go.mod
+          cache-dependency-path: tool/rulesets/go.sum
+      - run: go run . -apps ../../apps -out ../../build
+        working-directory: tool/rulesets
+      # the version is the time of main's last commit: it rises with every merge (an older branch's apps/ commits
+      # keep their own older dates) and with every change to the build itself, and stays put for the daily run
+      - name: Compile the app list for each platform
+        run: SOURCE_DATE_EPOCH=$(git log -1 --format=%ct) python3 -X utf8 tool/app_list/bundle.py apps dist build/rule-sets.json
+      - name: Publish dist to the dist branch
+        run: |
+          cd dist
+          git init -q -b dist
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -A
+          git commit -q -m "dist ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dist
+      - run: cat dist/report.md >> "$GITHUB_STEP_SUMMARY"

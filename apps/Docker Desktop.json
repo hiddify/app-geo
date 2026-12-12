@@ -1,0 +1,49 @@
+{
+  "name": "Docker Desktop",
+  "tags": [
+    "developer"
+  ],
+  "icon": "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",
+  "windows": {
+    "processNames": [
+      "Docker Desktop.exe",
+      "com.docker.backend.exe",
+      "com.docker.build.exe",
+      "docker.exe",
+      "dockerd.exe",
+      "docker-scout.exe"
+    ]
+  },
+  "macos": {
+    "bundleIds": [
+      "com.docker.docker"
+    ],
+    "processNames": [
+      "Docker Desktop",
+      "com.docker.backend"
+    ]
+  },
+  "linux": {
+    "flatpakIds": [],
+    "snapNames": [],
+    "processNames": [
+      "Docker Desktop",
+      "com.docker.backend"
+    ]
+  },
+  "network": {
+    "ruleSets": [
+      "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-docker.srs"
+    ],
+    "domains": [],
+    "ipCidrs": [],
+    "removedDomains": [],
+    "removedIpCidrs": []
+  },
+  "todo": [
+    "macos.processNames",
+    "linux.flatpakIds",
+    "linux.snapNames",
+    "linux.processNames"
+  ]
+}

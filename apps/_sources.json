@@ -1,0 +1,2204 @@
+{
+  "724": {
+    "android": {
+      "bazaar": [
+        "ir.sep.sesoot"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.sep.sesoot"
+  },
+  "Aban Tether": {
+    "android": {
+      "bazaar": [
+        "ir.aban.th"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.aban.th"
+  },
+  "AliExpress": {
+    "android": {
+      "play": [
+        "com.alibaba.aliexpresshd"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.alibaba.aliexpresshd"
+  },
+  "Alibaba.ir": {
+    "android": {
+      "bazaar": [
+        "ir.alibaba"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.alibaba"
+  },
+  "Amazon": {
+    "android": {
+      "play": [
+        "com.amazon.mShop.android.shopping"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite amazon"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.amazon.mShop.android.shopping"
+  },
+  "Android Studio": {
+    "windows": {
+      "scoop": "extras/android-studio"
+    },
+    "macos": {
+      "homebrew": "android-studio"
+    },
+    "linux": {
+      "flathub": "com.google.AndroidStudio",
+      "snap": "android-studio"
+    },
+    "manual": [
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub com.google.AndroidStudio"
+  },
+  "Anten": {
+    "android": {
+      "bazaar": [
+        "com.farakav.anten"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.farakav.anten"
+  },
+  "AnyDesk": {
+    "android": {
+      "play": [
+        "com.anydesk.anydeskandroid"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/anydesk"
+    },
+    "macos": {
+      "homebrew": "anydesk"
+    },
+    "linux": {
+      "flathub": "com.anydesk.Anydesk"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.anydesk.anydeskandroid"
+  },
+  "Aparat": {
+    "android": {
+      "bazaar": [
+        "com.aparat"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite aparat"
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.aparat"
+  },
+  "Asan Pardakht": {
+    "android": {
+      "bazaar": [
+        "com.sibche.aspardproject.app"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.sibche.aspardproject.app"
+  },
+  "Bajet": {
+    "android": {
+      "bazaar": [
+        "ir.stts.bjt"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.stts.bjt"
+  },
+  "Balad": {
+    "android": {
+      "bazaar": [
+        "ir.balad"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.balad"
+  },
+  "Bale": {
+    "android": {
+      "myket": [
+        "ir.nasim"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "myket ir.nasim"
+  },
+  "Bam": {
+    "android": {
+      "bazaar": [
+        "ir.bmi.bam.nativeweb"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.bmi.bam.nativeweb"
+  },
+  "Bankino": {
+    "android": {
+      "bazaar": [
+        "digital.neobank"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar digital.neobank"
+  },
+  "Basalam": {
+    "android": {
+      "bazaar": [
+        "ir.basalam.app"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.basalam.app"
+  },
+  "Binance": {
+    "android": {
+      "play": [
+        "com.binance.dev"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/binance"
+    },
+    "macos": {
+      "homebrew": "binance"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite binance"
+    },
+    "manual": [
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.binance.dev"
+  },
+  "Blu": {
+    "android": {
+      "bazaar": [
+        "com.samanpr.blu"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.samanpr.blu"
+  },
+  "Brave": {
+    "android": {
+      "play": [
+        "com.brave.browser"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/brave"
+    },
+    "macos": {
+      "homebrew": "brave-browser"
+    },
+    "linux": {
+      "flathub": "com.brave.Browser",
+      "snap": "brave"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.brave.browser"
+  },
+  "Cafe Bazaar": {
+    "android": {
+      "bazaar": [
+        "com.farsitel.bazaar"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.farsitel.bazaar"
+  },
+  "ChatGPT": {
+    "android": {
+      "play": [
+        "com.openai.chatgpt"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/chatgpt"
+    },
+    "macos": {
+      "homebrew": "chatgpt"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite openai",
+      "geoip": "Chocolate4U/Iran-sing-box-rules openai"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.openai.chatgpt"
+  },
+  "Chromium": {
+    "macos": {
+      "homebrew": "chromium"
+    },
+    "linux": {
+      "flathub": "org.chromium.Chromium",
+      "snap": "chromium",
+      "arch": "chromium"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub org.chromium.Chromium"
+  },
+  "Claude": {
+    "android": {
+      "play": [
+        "com.anthropic.claude"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/claude"
+    },
+    "macos": {
+      "homebrew": "claude"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite anthropic"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.anthropic.claude"
+  },
+  "Codex": {
+    "windows": {
+      "scoop": "main/codex"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite openai",
+      "geoip": "Chocolate4U/Iran-sing-box-rules openai"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "site https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+  },
+  "Cursor": {
+    "windows": {
+      "scoop": "extras/cursor"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite cursor"
+    },
+    "manual": [
+      "linux.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "site https://cursor.com/apple-touch-icon.png"
+  },
+  "DeepSeek": {
+    "android": {
+      "play": [
+        "com.deepseek.chat"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite deepseek"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.deepseek.chat"
+  },
+  "Dey Jet": {
+    "android": {
+      "bazaar": [
+        "com.tosan.dara.day"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.tosan.dara.day"
+  },
+  "Digikala": {
+    "android": {
+      "bazaar": [
+        "com.digikala"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.digikala"
+  },
+  "Digipay": {
+    "android": {
+      "play": [
+        "com.mydigipay.app.android"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.mydigipay.app.android"
+  },
+  "Discord": {
+    "android": {
+      "play": [
+        "com.discord"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/discord"
+    },
+    "macos": {
+      "homebrew": "discord"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite discord"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.discord"
+  },
+  "Disney+": {
+    "android": {
+      "play": [
+        "com.disney.disneyplus"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite disney"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.disney.disneyplus"
+  },
+  "Divar": {
+    "android": {
+      "bazaar": [
+        "ir.divar"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite divar"
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.divar"
+  },
+  "Docker Desktop": {
+    "macos": {
+      "homebrew": "docker-desktop"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite docker"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "msstore XP8CBJ40XLBWKX"
+  },
+  "Dropbox": {
+    "android": {
+      "play": [
+        "com.dropbox.android"
+      ]
+    },
+    "macos": {
+      "homebrew": "dropbox"
+    },
+    "linux": {
+      "flathub": "com.dropbox.Client"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite dropbox"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.dropbox.android"
+  },
+  "Eitaa": {
+    "android": {
+      "bazaar": [
+        "ir.eitaa.messenger"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.eitaa.messenger"
+  },
+  "Epic Games Launcher": {
+    "macos": {
+      "homebrew": "epic-games"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite epicgames"
+    },
+    "manual": [
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "msstore XP99VR1BPSBQJ2"
+  },
+  "Eva": {
+    "android": {
+      "bazaar": [
+        "com.sadadpsp.eva"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.sadadpsp.eva"
+  },
+  "Ewano": {
+    "android": {
+      "play": [
+        "com.ebcom.ewano"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.ebcom.ewano"
+  },
+  "Facebook": {
+    "android": {
+      "play": [
+        "com.facebook.katana",
+        "com.facebook.lite"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite facebook",
+      "geoip": "MetaCubeX/meta-rules-dat facebook"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.facebook.katana"
+  },
+  "Fam": {
+    "android": {
+      "bazaar": [
+        "com.fam.fam"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.fam.fam"
+  },
+  "Filimo": {
+    "android": {
+      "bazaar": [
+        "com.aparat.filimo"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite filimo"
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.aparat.filimo"
+  },
+  "FilmNet": {
+    "android": {
+      "bazaar": [
+        "ir.filmnet.android"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.filmnet.android"
+  },
+  "Firefox": {
+    "android": {
+      "play": [
+        "org.mozilla.firefox"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/firefox"
+    },
+    "macos": {
+      "homebrew": "firefox"
+    },
+    "linux": {
+      "flathub": "org.mozilla.firefox",
+      "snap": "firefox",
+      "arch": "firefox"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.mozilla.firefox"
+  },
+  "Flytoday": {
+    "android": {
+      "bazaar": [
+        "ir.flytoday"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.flytoday"
+  },
+  "Free Download Manager": {
+    "android": {
+      "play": [
+        "org.freedownloadmanager.fdm"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/freedownloadmanager"
+    },
+    "macos": {
+      "homebrew": "free-download-manager"
+    },
+    "manual": [
+      "linux.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.freedownloadmanager.fdm"
+  },
+  "Gap": {
+    "android": {
+      "bazaar": [
+        "com.gapafzar.messenger"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.gapafzar.messenger"
+  },
+  "Gemini": {
+    "android": {
+      "play": [
+        "com.google.android.apps.bard"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite google-gemini"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.google.android.apps.bard"
+  },
+  "Git": {
+    "windows": {
+      "scoop": "main/git"
+    },
+    "linux": {
+      "arch": "git"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "site https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png"
+  },
+  "GitHub": {
+    "android": {
+      "play": [
+        "com.github.android"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/github"
+    },
+    "macos": {
+      "homebrew": "github"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite github",
+      "geoip": "Chocolate4U/Iran-sing-box-rules github"
+    },
+    "manual": [
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.github.android"
+  },
+  "Gmail": {
+    "android": {
+      "play": [
+        "com.google.android.gm"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.google.android.gm"
+  },
+  "Google Chrome": {
+    "android": {
+      "play": [
+        "com.android.chrome"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/googlechrome"
+    },
+    "macos": {
+      "homebrew": "google-chrome"
+    },
+    "linux": {
+      "flathub": "com.google.Chrome"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.android.chrome"
+  },
+  "Google Drive": {
+    "android": {
+      "play": [
+        "com.google.android.apps.docs"
+      ]
+    },
+    "macos": {
+      "homebrew": "google-drive"
+    },
+    "manual": [
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.google.android.apps.docs"
+  },
+  "Google Maps": {
+    "android": {
+      "play": [
+        "com.google.android.apps.maps"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.google.android.apps.maps"
+  },
+  "Google Meet": {
+    "android": {
+      "play": [
+        "com.google.android.apps.tachyon"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.google.android.apps.tachyon"
+  },
+  "Google Play": {
+    "android": {
+      "unchecked": [
+        "com.android.vending"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite google-play"
+    },
+    "manual": [
+      "android.packageNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "site https://www.gstatic.com/android/market_images/web/favicon_v3.ico"
+  },
+  "Grok": {
+    "android": {
+      "play": [
+        "ai.x.grok"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite xai"
+    },
+    "checked": "2026-12-04",
+    "icon": "play ai.x.grok"
+  },
+  "Hafhashtad": {
+    "android": {
+      "play": [
+        "ir.hafhashtad.android780"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play ir.hafhashtad.android780"
+  },
+  "Hamrah Kart": {
+    "android": {
+      "bazaar": [
+        "com.adpdigital.mbs.ayande"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.adpdigital.mbs.ayande"
+  },
+  "Heroic": {
+    "linux": {
+      "flathub": "com.heroicgameslauncher.hgl"
+    },
+    "manual": [
+      "macos.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub com.heroicgameslauncher.hgl"
+  },
+  "Hi Bank": {
+    "android": {
+      "bazaar": [
+        "ir.karafarinbank.digital.mb"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.karafarinbank.digital.mb"
+  },
+  "Instagram": {
+    "android": {
+      "play": [
+        "com.instagram.android",
+        "com.instagram.lite"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite instagram",
+      "geoip": "MetaCubeX/meta-rules-dat facebook"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.instagram.android"
+  },
+  "Internet Download Manager": {
+    "manual": [
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "site https://www.internetdownloadmanager.com/favicon.ico"
+  },
+  "JDownloader": {
+    "macos": {
+      "homebrew": "jdownloader"
+    },
+    "linux": {
+      "flathub": "org.jdownloader.JDownloader"
+    },
+    "manual": [
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub org.jdownloader.JDownloader"
+  },
+  "Jabama": {
+    "android": {
+      "play": [
+        "com.jabamaguest"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.jabamaguest"
+  },
+  "LM Studio": {
+    "windows": {
+      "scoop": "extras/lmstudio"
+    },
+    "macos": {
+      "homebrew": "lm-studio"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "appstore 6816946080"
+  },
+  "Lantern": {
+    "android": {
+      "play": [
+        "org.getlantern.lantern"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/lantern-client"
+    },
+    "macos": {
+      "homebrew": "lantern"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite lantern"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.getlantern.lantern"
+  },
+  "LinkedIn": {
+    "android": {
+      "play": [
+        "com.linkedin.android"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite linkedin"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.linkedin.android"
+  },
+  "Mehr Iran Mobile Bank": {
+    "android": {
+      "bazaar": [
+        "com.ada.mbank.mehr"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.ada.mbank.mehr"
+  },
+  "Messenger": {
+    "android": {
+      "play": [
+        "com.facebook.orca"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite messenger",
+      "geoip": "MetaCubeX/meta-rules-dat facebook"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.facebook.orca"
+  },
+  "Microsoft Edge": {
+    "android": {
+      "play": [
+        "com.microsoft.emmx"
+      ]
+    },
+    "macos": {
+      "homebrew": "microsoft-edge"
+    },
+    "linux": {
+      "flathub": "com.microsoft.Edge"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.microsoft.emmx"
+  },
+  "Microsoft Office": {
+    "android": {
+      "play": [
+        "com.microsoft.office.officehubrow",
+        "com.microsoft.office.word",
+        "com.microsoft.office.excel",
+        "com.microsoft.office.powerpoint"
+      ]
+    },
+    "macos": {
+      "homebrew": "microsoft-office"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.microsoft.office.officehubrow"
+  },
+  "Microsoft Teams": {
+    "android": {
+      "play": [
+        "com.microsoft.teams"
+      ]
+    },
+    "macos": {
+      "homebrew": "microsoft-teams"
+    },
+    "linux": {
+      "flathub": "com.github.IsmaelMartinez.teams_for_linux"
+    },
+    "manual": [
+      "linux.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.microsoft.teams"
+  },
+  "Minecraft": {
+    "android": {
+      "play": [
+        "com.mojang.minecraftpe"
+      ]
+    },
+    "macos": {
+      "homebrew": "minecraft"
+    },
+    "linux": {
+      "flathub": "com.mojang.Minecraft"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite mojang"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.mojang.minecraftpe"
+  },
+  "Mobillet": {
+    "android": {
+      "bazaar": [
+        "ir.mobillet.app"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.mobillet.app"
+  },
+  "Mobinnet": {
+    "android": {
+      "myket": [
+        "ir.mobinnet.my"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "myket ir.mobinnet.my"
+  },
+  "MrBilit": {
+    "android": {
+      "bazaar": [
+        "com.mrbilit.app"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.mrbilit.app"
+  },
+  "My Gov": {
+    "android": {
+      "bazaar": [
+        "ir.gov.mygov"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.gov.mygov"
+  },
+  "My Irancell": {
+    "android": {
+      "play": [
+        "com.myirancell"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.myirancell"
+  },
+  "My MCI": {
+    "android": {
+      "play": [
+        "ir.mci.ecareapp"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play ir.mci.ecareapp"
+  },
+  "My Rightel": {
+    "android": {
+      "bazaar": [
+        "ir.rightel.myrightel"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.rightel.myrightel"
+  },
+  "MyShatel": {
+    "android": {
+      "play": [
+        "com.Shatel.myshatel"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.Shatel.myshatel"
+  },
+  "MyShatel Mobile": {
+    "android": {
+      "play": [
+        "com.shmapp"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.shmapp"
+  },
+  "Myket": {
+    "android": {
+      "myket": [
+        "ir.mservices.market"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "myket ir.mservices.market"
+  },
+  "Namava": {
+    "android": {
+      "play": [
+        "com.shatelland.namava.mobile"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.shatelland.namava.mobile"
+  },
+  "Navaar": {
+    "android": {
+      "play": [
+        "ir.navaar.android"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play ir.navaar.android"
+  },
+  "Neshan": {
+    "android": {
+      "play": [
+        "org.rajman.neshan.traffic.tehran.navigator"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play org.rajman.neshan.traffic.tehran.navigator"
+  },
+  "Netflix": {
+    "android": {
+      "play": [
+        "com.netflix.mediaclient"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite netflix",
+      "geoip": "MetaCubeX/meta-rules-dat netflix"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.netflix.mediaclient"
+  },
+  "Nobitex": {
+    "android": {
+      "bazaar": [
+        "market.nobitex"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar market.nobitex"
+  },
+  "Notion": {
+    "android": {
+      "play": [
+        "notion.id"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/notion"
+    },
+    "macos": {
+      "homebrew": "notion"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite notion"
+    },
+    "manual": [
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play notion.id"
+  },
+  "Obsidian": {
+    "android": {
+      "play": [
+        "md.obsidian"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/obsidian"
+    },
+    "macos": {
+      "homebrew": "obsidian"
+    },
+    "linux": {
+      "flathub": "md.obsidian.Obsidian",
+      "snap": "obsidian"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play md.obsidian"
+  },
+  "Okala": {
+    "android": {
+      "bazaar": [
+        "com.okala"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.okala"
+  },
+  "Ollama": {
+    "windows": {
+      "scoop": "main/ollama"
+    },
+    "macos": {
+      "homebrew": "ollama-app"
+    },
+    "linux": {
+      "arch": "ollama"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "site https://ollama.com/public/apple-touch-icon.png"
+  },
+  "OneDrive": {
+    "android": {
+      "play": [
+        "com.microsoft.skydrive"
+      ]
+    },
+    "macos": {
+      "homebrew": "onedrive"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite onedrive"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.microsoft.skydrive"
+  },
+  "Opera": {
+    "android": {
+      "play": [
+        "com.opera.browser"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/opera"
+    },
+    "macos": {
+      "homebrew": "opera"
+    },
+    "linux": {
+      "snap": "opera"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.opera.browser"
+  },
+  "Outlook": {
+    "android": {
+      "play": [
+        "com.microsoft.office.outlook"
+      ]
+    },
+    "macos": {
+      "homebrew": "microsoft-outlook"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.microsoft.office.outlook"
+  },
+  "PayPal": {
+    "android": {
+      "play": [
+        "com.paypal.android.p2pmobile"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite paypal"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.paypal.android.p2pmobile"
+  },
+  "Pinterest": {
+    "android": {
+      "play": [
+        "com.pinterest"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite pinterest"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.pinterest"
+  },
+  "Pishkhan24": {
+    "android": {
+      "play": [
+        "ir.ayantech.pishkhan24"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play ir.ayantech.pishkhan24"
+  },
+  "Postman": {
+    "windows": {
+      "scoop": "extras/postman"
+    },
+    "macos": {
+      "homebrew": "postman"
+    },
+    "linux": {
+      "flathub": "com.getpostman.Postman",
+      "snap": "postman"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub com.getpostman.Postman"
+  },
+  "Proton VPN": {
+    "android": {
+      "play": [
+        "ch.protonvpn.android"
+      ]
+    },
+    "macos": {
+      "homebrew": "protonvpn"
+    },
+    "linux": {
+      "flathub": "com.protonvpn.www"
+    },
+    "manual": [
+      "macos.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play ch.protonvpn.android"
+  },
+  "Ramzinex": {
+    "android": {
+      "bazaar": [
+        "com.ramzinex.ramzinex"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.ramzinex.ramzinex"
+  },
+  "Reddit": {
+    "android": {
+      "play": [
+        "com.reddit.frontpage"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite reddit"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.reddit.frontpage"
+  },
+  "Resalat Mobile Bank": {
+    "android": {
+      "bazaar": [
+        "mob.banking.android.resalat"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar mob.banking.android.resalat"
+  },
+  "Roblox": {
+    "android": {
+      "play": [
+        "com.roblox.client"
+      ]
+    },
+    "macos": {
+      "homebrew": "roblox"
+    },
+    "linux": {
+      "flathub": "org.vinegarhq.Sober"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite roblox"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.roblox.client"
+  },
+  "Rubika": {
+    "android": {
+      "bazaar": [
+        "app.rbmain.a"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar app.rbmain.a"
+  },
+  "RustDesk": {
+    "android": {
+      "bazaar": [
+        "com.carriez.flutter_hbb"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/rustdesk"
+    },
+    "macos": {
+      "homebrew": "rustdesk"
+    },
+    "linux": {
+      "flathub": "com.rustdesk.RustDesk"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "bazaar com.carriez.flutter_hbb"
+  },
+  "SHEIN": {
+    "android": {
+      "play": [
+        "com.zzkko"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.zzkko"
+  },
+  "Saderat Mobile Bank": {
+    "android": {
+      "bazaar": [
+        "com.isc.bsinew"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.isc.bsinew"
+  },
+  "Sekeh": {
+    "android": {
+      "play": [
+        "com.bpm.sekeh"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.bpm.sekeh"
+  },
+  "Sepehr": {
+    "android": {
+      "bazaar": [
+        "ir.IRIB.jk.MediaIRIB"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.IRIB.jk.MediaIRIB"
+  },
+  "Sepino": {
+    "android": {
+      "bazaar": [
+        "app.sepino"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar app.sepino"
+  },
+  "Shad": {
+    "android": {
+      "bazaar": [
+        "ir.medu.shad"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.medu.shad"
+  },
+  "Sheypoor": {
+    "android": {
+      "bazaar": [
+        "com.sheypoor.mobile"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.sheypoor.mobile"
+  },
+  "Signal": {
+    "android": {
+      "play": [
+        "org.thoughtcrime.securesms"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/signal"
+    },
+    "macos": {
+      "homebrew": "signal"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite signal"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.thoughtcrime.securesms"
+  },
+  "Slack": {
+    "android": {
+      "play": [
+        "com.Slack"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/slack"
+    },
+    "macos": {
+      "homebrew": "slack"
+    },
+    "linux": {
+      "flathub": "com.slack.Slack",
+      "snap": "slack"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite slack"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.Slack"
+  },
+  "Snapchat": {
+    "android": {
+      "play": [
+        "com.snapchat.android"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite snap"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.snapchat.android"
+  },
+  "Snapp": {
+    "android": {
+      "bazaar": [
+        "cab.snapp.passenger"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite snapp"
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar cab.snapp.passenger"
+  },
+  "Snapp Market": {
+    "android": {
+      "bazaar": [
+        "com.snappmarket"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.snappmarket"
+  },
+  "Snappfood": {
+    "android": {
+      "bazaar": [
+        "com.zoodfood.android"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite snapp"
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.zoodfood.android"
+  },
+  "Snapptrip": {
+    "android": {
+      "bazaar": [
+        "com.pintapin.pintapin"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite snapp"
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.pintapin.pintapin"
+  },
+  "Snaptube": {
+    "android": {
+      "unchecked": [
+        "com.snaptube.premium"
+      ]
+    },
+    "manual": [
+      "android.packageNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "appstore 6822655678"
+  },
+  "Soroush Plus": {
+    "android": {
+      "bazaar": [
+        "mobi.mmdt.ottplus"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar mobi.mmdt.ottplus"
+  },
+  "SoundCloud": {
+    "android": {
+      "play": [
+        "com.soundcloud.android"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite soundcloud"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.soundcloud.android"
+  },
+  "Spotify": {
+    "android": {
+      "play": [
+        "com.spotify.music"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/spotify"
+    },
+    "macos": {
+      "homebrew": "spotify"
+    },
+    "linux": {
+      "flathub": "com.spotify.Client",
+      "snap": "spotify"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite spotify"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.spotify.music"
+  },
+  "Steam": {
+    "android": {
+      "play": [
+        "com.valvesoftware.android.steam.community"
+      ]
+    },
+    "macos": {
+      "homebrew": "steam"
+    },
+    "linux": {
+      "flathub": "com.valvesoftware.Steam",
+      "snap": "steam"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite steam"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.valvesoftware.android.steam.community"
+  },
+  "Stremio": {
+    "android": {
+      "play": [
+        "com.stremio.one"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/stremio"
+    },
+    "macos": {
+      "homebrew": "stremio"
+    },
+    "linux": {
+      "flathub": "com.stremio.Stremio"
+    },
+    "manual": [
+      "linux.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.stremio.one"
+  },
+  "Taaghche": {
+    "android": {
+      "bazaar": [
+        "ir.mservices.mybook"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.mservices.mybook"
+  },
+  "Tabdeal": {
+    "android": {
+      "play": [
+        "com.tabdeal"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.tabdeal"
+  },
+  "Tailscale": {
+    "android": {
+      "play": [
+        "com.tailscale.ipn"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/tailscale"
+    },
+    "macos": {
+      "homebrew": "tailscale-app"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite tailscale"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.tailscale.ipn"
+  },
+  "Tamashakhoneh": {
+    "android": {
+      "bazaar": [
+        "ir.asiatech.tmk"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.asiatech.tmk"
+  },
+  "Tapsi": {
+    "android": {
+      "bazaar": [
+        "taxi.tap30.passenger"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar taxi.tap30.passenger"
+  },
+  "TeamViewer": {
+    "android": {
+      "play": [
+        "com.teamviewer.teamviewer.market.mobile"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/teamviewer"
+    },
+    "macos": {
+      "homebrew": "teamviewer"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite teamviewer"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.teamviewer.teamviewer.market.mobile"
+  },
+  "Tejarat Mobile Bank": {
+    "android": {
+      "bazaar": [
+        "ir.tejaratbank.tata.mobile.android.tejarat"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.tejaratbank.tata.mobile.android.tejarat"
+  },
+  "Telegram": {
+    "android": {
+      "play": [
+        "org.telegram.messenger"
+      ],
+      "unchecked": [
+        "org.telegram.messenger.web"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/telegram"
+    },
+    "macos": {
+      "homebrew": "telegram"
+    },
+    "linux": {
+      "flathub": "org.telegram.desktop",
+      "snap": "telegram-desktop"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite telegram",
+      "geoip": "MetaCubeX/meta-rules-dat telegram"
+    },
+    "manual": [
+      "android.packageNames",
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.telegram.messenger"
+  },
+  "Telewebion": {
+    "android": {
+      "bazaar": [
+        "net.telewebion"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar net.telewebion"
+  },
+  "Temu": {
+    "android": {
+      "play": [
+        "com.einnovation.temu"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.einnovation.temu"
+  },
+  "Threads": {
+    "android": {
+      "play": [
+        "com.instagram.barcelona"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite threads",
+      "geoip": "MetaCubeX/meta-rules-dat facebook"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.instagram.barcelona"
+  },
+  "Thunderbird": {
+    "android": {
+      "play": [
+        "net.thunderbird.android"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/thunderbird"
+    },
+    "macos": {
+      "homebrew": "thunderbird"
+    },
+    "linux": {
+      "snap": "thunderbird",
+      "arch": "thunderbird"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play net.thunderbird.android"
+  },
+  "TikTok": {
+    "android": {
+      "play": [
+        "com.zhiliaoapp.musically"
+      ],
+      "myket": [
+        "com.ss.android.ugc.trill"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite tiktok"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.zhiliaoapp.musically"
+  },
+  "Tobank": {
+    "android": {
+      "bazaar": [
+        "com.gardeshpay.app"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar com.gardeshpay.app"
+  },
+  "Top": {
+    "android": {
+      "play": [
+        "ir.tgbs.peccharge"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play ir.tgbs.peccharge"
+  },
+  "Tor Browser": {
+    "android": {
+      "play": [
+        "org.torproject.torbrowser"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/tor-browser"
+    },
+    "macos": {
+      "homebrew": "tor-browser"
+    },
+    "linux": {
+      "flathub": "org.torproject.torbrowser-launcher"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite tor",
+      "geoip": "MetaCubeX/meta-rules-dat tor"
+    },
+    "manual": [
+      "macos.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.torproject.torbrowser"
+  },
+  "Torob": {
+    "android": {
+      "bazaar": [
+        "ir.torob"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.torob"
+  },
+  "Trust Wallet": {
+    "android": {
+      "play": [
+        "com.wallet.crypto.trustapp"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite trustwallet"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.wallet.crypto.trustapp"
+  },
+  "Uber": {
+    "android": {
+      "play": [
+        "com.ubercab"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite uber"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.ubercab"
+  },
+  "VLC": {
+    "android": {
+      "play": [
+        "org.videolan.vlc"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/vlc"
+    },
+    "macos": {
+      "homebrew": "vlc"
+    },
+    "linux": {
+      "flathub": "org.videolan.VLC",
+      "snap": "vlc"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play org.videolan.vlc"
+  },
+  "Viber": {
+    "android": {
+      "play": [
+        "com.viber.voip"
+      ]
+    },
+    "macos": {
+      "homebrew": "viber"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite viber"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.viber.voip"
+  },
+  "Visual Studio Code": {
+    "windows": {
+      "scoop": "extras/vscode"
+    },
+    "macos": {
+      "homebrew": "visual-studio-code"
+    },
+    "linux": {
+      "flathub": "com.visualstudio.code",
+      "snap": "code"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub com.visualstudio.code"
+  },
+  "Vivaldi": {
+    "android": {
+      "play": [
+        "com.vivaldi.browser"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/vivaldi"
+    },
+    "macos": {
+      "homebrew": "vivaldi"
+    },
+    "linux": {
+      "flathub": "com.vivaldi.Vivaldi",
+      "snap": "vivaldi"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.vivaldi.browser"
+  },
+  "Wallex": {
+    "android": {
+      "bazaar": [
+        "ir.wallex.app"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar ir.wallex.app"
+  },
+  "Wepod": {
+    "android": {
+      "play": [
+        "com.dotin.wepod"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.dotin.wepod"
+  },
+  "WhatsApp": {
+    "android": {
+      "play": [
+        "com.whatsapp"
+      ]
+    },
+    "macos": {
+      "homebrew": "whatsapp"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite whatsapp",
+      "geoip": "MetaCubeX/meta-rules-dat facebook"
+    },
+    "manual": [
+      "macos.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.whatsapp"
+  },
+  "Windscribe": {
+    "android": {
+      "play": [
+        "com.windscribe.vpn"
+      ]
+    },
+    "macos": {
+      "homebrew": "windscribe"
+    },
+    "manual": [
+      "macos.bundleIds",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play com.windscribe.vpn"
+  },
+  "X": {
+    "android": {
+      "play": [
+        "com.twitter.android"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite x",
+      "geoip": "MetaCubeX/meta-rules-dat twitter"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.twitter.android"
+  },
+  "YouTube": {
+    "android": {
+      "play": [
+        "com.google.android.youtube"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite youtube"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.google.android.youtube"
+  },
+  "Zoom": {
+    "android": {
+      "play": [
+        "us.zoom.videomeetings"
+      ]
+    },
+    "windows": {
+      "scoop": "extras/zoom"
+    },
+    "macos": {
+      "homebrew": "zoom"
+    },
+    "linux": {
+      "flathub": "us.zoom.Zoom"
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite zoom"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "play us.zoom.videomeetings"
+  },
+  "eBay": {
+    "android": {
+      "play": [
+        "com.ebay.mobile"
+      ]
+    },
+    "network": {
+      "geosite": "SagerNet/sing-geosite ebay"
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.ebay.mobile"
+  },
+  "iCup": {
+    "android": {
+      "play": [
+        "ir.partsoftware.cup"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play ir.partsoftware.cup"
+  },
+  "iGap": {
+    "android": {
+      "bazaar": [
+        "net.iGap"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "bazaar net.iGap"
+  },
+  "imo": {
+    "android": {
+      "play": [
+        "com.imo.android.imoim"
+      ]
+    },
+    "checked": "2026-12-04",
+    "icon": "play com.imo.android.imoim"
+  },
+  "qBittorrent": {
+    "windows": {
+      "scoop": "extras/qbittorrent"
+    },
+    "macos": {
+      "homebrew": "qbittorrent"
+    },
+    "linux": {
+      "flathub": "org.qbittorrent.qBittorrent",
+      "arch": "qbittorrent"
+    },
+    "manual": [
+      "linux.processNames",
+      "macos.processNames",
+      "windows.processNames"
+    ],
+    "checked": "2026-12-04",
+    "icon": "flathub org.qbittorrent.qBittorrent"
+  }
+}

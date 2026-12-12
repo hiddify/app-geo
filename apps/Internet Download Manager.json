@@ -1,0 +1,13 @@
+{
+  "name": "Internet Download Manager",
+  "tags": [
+    "download"
+  ],
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAr0lEQVR42s3VwQ6EIAwE0LHph7dfjgezuzGAskKn9mS0Zh4NKGAoKChIKvlelRyIVHfIkAPgjSckiNx2BENkuDMI8gN4DkQev7kIItNLmIScAc6HyPJt/SdEwg74IKQGOBcSN4FBCA/QgbQBToIA0G7DFk7YrgHBwZ/SrOBrgMUHMyYwtIs0K7gPME7wyglMHVjNCm4DjBf8ZAIh30bNCq4BlvA36EyAEtwCUINfUztJuUIzat28dgAAAABJRU5ErkJggg==",
+  "windows": {
+    "processNames": [
+      "IDMan.exe"
+    ]
+  },
+  "todo": []
+}

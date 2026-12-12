@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "App preset",
+  "description": "One app that routing rules can pick. See FORMAT.md.",
+  "type": "object",
+  "required": ["name", "tags", "icon", "todo"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "type": "string", "minLength": 1, "description": "The app's name; also its id and file name." },
+    "tags": { "$ref": "#/$defs/names", "minItems": 1, "description": "Tags from _tags.json." },
+    "icon": { "type": "string", "contentEncoding": "base64", "description": "The app's real icon as a PNG up to 128 px, or a Simple Icons SVG only when no store or site has the app; empty when none is found yet (then icon is in todo)." },
+    "windows": {
+      "type": "object", "additionalProperties": false, "required": ["processNames"],
+      "properties": {
+        "processNames": { "$ref": "#/$defs/names", "items": { "pattern": "(?i)\\.exe$" } }
+      }
+    },
+    "macos": {
+      "type": "object", "additionalProperties": false, "required": ["bundleIds", "processNames"],
+      "properties": {
+        "bundleIds": { "$ref": "#/$defs/names", "items": { "pattern": "^[\\w-]+(\\.[\\w-]+)+$" } },
+        "processNames": { "$ref": "#/$defs/names" }
+      }
+    },
+    "linux": {
+      "type": "object", "additionalProperties": false, "required": ["flatpakIds", "snapNames", "processNames"],
+      "properties": {
+        "flatpakIds": { "$ref": "#/$defs/names", "items": { "pattern": "^[\\w-]+(\\.[\\w-]+){2,}$" } },
+        "snapNames": { "$ref": "#/$defs/names", "items": { "pattern": "^[a-z0-9-]+$" } },
+        "processNames": { "$ref": "#/$defs/names" }
+      }
+    },
+    "network": {
+      "type": "object", "additionalProperties": false,
+      "required": ["ruleSets", "domains", "ipCidrs", "removedDomains", "removedIpCidrs"],
+      "properties": {
+        "ruleSets": { "$ref": "#/$defs/names", "items": { "pattern": "^https://raw\\.githubusercontent\\.com/\\S+\\.srs$" }, "description": "Links to ready sing-box rule sets (.srs) of the app's domains and IP ranges." },
+        "domains": { "$ref": "#/$defs/names", "items": { "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$" }, "description": "Domains (each with its subdomains) the rule sets lack." },
+        "ipCidrs": { "$ref": "#/$defs/names", "items": { "pattern": "^[0-9a-fA-F:.]+/\\d{1,3}$" }, "description": "IP ranges the rule sets lack." },
+        "removedDomains": { "$ref": "#/$defs/names", "items": { "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$" }, "description": "Rule-set entries that don't belong to the app." },
+        "removedIpCidrs": { "$ref": "#/$defs/names", "items": { "pattern": "^[0-9a-fA-F:.]+/\\d{1,3}$" }, "description": "Rule-set IP ranges that don't belong to the app." }
+      }
+    },
+    "todo": { "$ref": "#/$defs/names", "description": "Names of the fields still missing or unconfirmed, e.g. icon, network.ruleSets, linux.processNames. Ignored by the app." }
+  },
+  "$defs": {
+    "names": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } }
+  }
+}
