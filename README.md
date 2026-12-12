@@ -1,6 +1,6 @@
 # app-geo
 
-Presets of common apps for Hiddify's per-app routing: for each app, its ids on Android, Windows, macOS and Linux,
+Presets of common apps for Hiddify's per-app routing: for each app, its ids on Windows, macOS and Linux,
 and links to ready sing-box rule sets (`.srs`) of its domains and IP ranges (used on iOS too).
 
 - `apps/<name>.json` — one file per app, all in one fixed template. The format is in [FORMAT.md](FORMAT.md).
