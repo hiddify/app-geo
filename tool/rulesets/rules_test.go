@@ -2,6 +2,7 @@ package main
 
 import (
 	"reflect"
+	"strings"
 	"testing"
 )
 
@@ -67,5 +68,24 @@ func TestAddRulesSkipsRulesWithOtherConditions(t *testing.T) {
 func TestAddRulesFailsOnBadJSON(t *testing.T) {
 	if _, err := addRules(&appRules{}, []byte(`{"rules":[{"domain":5}]}`)); err == nil {
 		t.Fatal("want an error")
+	}
+}
+
+// The report names where in the set a left-out or broken rule is, also inside a logical rule.
+func TestAddRulesNamesTheRule(t *testing.T) {
+	set := `{"version":3,"rules":[
+		{"domain":"ok.example"},
+		{"type":"logical","mode":"or","rules":[{"domain":"a.example"},{"domain":"b.example","invert":true}]}
+	]}`
+	skipped, err := addRules(&appRules{}, []byte(set))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !reflect.DeepEqual(skipped, []string{"rules[1].rules[1]: inverted rule left out"}) {
+		t.Fatalf("skipped %q", skipped)
+	}
+	_, err = addRules(&appRules{}, []byte(`{"rules":[{"domain":"a.example"},{"type":"logical","mode":"or","rules":[{"domain":5}]}]}`))
+	if err == nil || !strings.HasPrefix(err.Error(), "rules[1].rules[0]: ") {
+		t.Fatalf("got %v, want an error naming rules[1].rules[0]", err)
 	}
 }

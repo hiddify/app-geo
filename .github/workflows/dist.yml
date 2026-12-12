@@ -2,6 +2,7 @@ name: dist
 # Compiles what the app downloads and publishes it to the dist branch:
 # dist/<platform>.json for windows, macos, linux and ios, tags.json and report.md (tool/app_list/FORMAT.md).
 # iOS lists each app's rule sets (.srs) as plain sites and IP addresses, compiled first by tool/rulesets.
+# Needs Settings > Actions > General > Workflow permissions: "Read and write permissions", to push the dist branch.
 on:
   push:
     branches: [main]
@@ -9,14 +10,17 @@ on:
   schedule:
     - cron: '0 3 * * *'
   workflow_dispatch:
-# one publish at a time: a daily run and a push run would race on the force-push
+# one publish at a time: a daily run and a push run would race on the force-push. Per ref, so a manual run on
+# another branch (skipped below) can't take the pending place of, and so cancel, a waiting run on main.
 concurrency:
-  group: dist
+  group: dist-${{ github.ref }}
   cancel-in-progress: false
 permissions:
   contents: write
 jobs:
   compile:
+    # dist is published from main only, also for a manual run on another branch
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,4 +45,7 @@ jobs:
           git add -A
           git commit -q -m "dist ${GITHUB_SHA::7}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dist
-      - run: cat dist/report.md >> "$GITHUB_STEP_SUMMARY"
+      # also when the build failed: then the rule sets' report (build/report.md) names the rule set that broke it
+      - name: Show the report
+        if: always()
+        run: '{ cat dist/report.md || cat build/report.md; } >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true'

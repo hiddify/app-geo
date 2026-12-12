@@ -5,7 +5,8 @@
 //
 // build/rule-sets.json: [{"id", "domains", "domainSuffixes", "domainKeywords", "domainRegexes", "ipCidrs"}], id = the
 // app's source file name.
-// build/report.md: per app, the counts, and every rule set that failed to download or read.
+// build/report.md: per app, the counts, every rule set that failed to download or read (the build then fails), and
+// the rules left out (see addRules).
 package main
 
 import (

@@ -38,7 +38,8 @@ type plainRule struct {
 }
 
 // addRules merges a rule set, in sing-box's JSON form ({"version", "rules"}), into the app. A rule that is not a
-// plain match (inverted, or a logical "and") can't become a list of sites: it is left out and named in skipped.
+// plain list of sites (inverted, a logical "and", other conditions) is left out and named in skipped, with its
+// place in the set (rules[2].rules[0]).
 func addRules(app *appRules, setJSON []byte) (skipped []string, err error) {
 	var set struct {
 		Rules []json.RawMessage `json:"rules"`
@@ -46,15 +47,15 @@ func addRules(app *appRules, setJSON []byte) (skipped []string, err error) {
 	if err := json.Unmarshal(setJSON, &set); err != nil {
 		return nil, err
 	}
-	var walk func(raw json.RawMessage) error
-	walk = func(raw json.RawMessage) error {
+	var walk func(raw json.RawMessage, path string) error
+	walk = func(raw json.RawMessage, path string) error {
 		var r plainRule
 		if err := json.Unmarshal(raw, &r); err != nil {
-			return err
+			return fmt.Errorf("%s: %w", path, err)
 		}
 		var keys map[string]json.RawMessage
 		if err := json.Unmarshal(raw, &keys); err != nil {
-			return err
+			return fmt.Errorf("%s: %w", path, err)
 		}
 		if r.Type != "logical" {
 			// any other condition (port, network, process_name...) narrows the match: its sites alone would
@@ -67,26 +68,26 @@ func addRules(app *appRules, setJSON []byte) (skipped []string, err error) {
 			}
 			if len(other) > 0 {
 				sort.Strings(other)
-				skipped = append(skipped, fmt.Sprintf("rule with other conditions (%s) left out", strings.Join(other, ", ")))
+				skipped = append(skipped, fmt.Sprintf("%s: rule with other conditions (%s) left out", path, strings.Join(other, ", ")))
 				return nil
 			}
 			// an AdGuard rule, for one, has no JSON form: its sites would be lost without a word
 			if len(r.Domain)+len(r.DomainSuffix)+len(r.DomainKeyword)+len(r.DomainRegex)+len(r.IPCidr) == 0 {
-				skipped = append(skipped, "rule with no sites or IP addresses left out")
+				skipped = append(skipped, path+": rule with no sites or IP addresses left out")
 				return nil
 			}
 		}
 		if r.Invert {
-			skipped = append(skipped, "inverted rule left out")
+			skipped = append(skipped, path+": inverted rule left out")
 			return nil
 		}
 		if r.Type == "logical" {
 			if r.Mode != "or" {
-				skipped = append(skipped, fmt.Sprintf("logical %q rule left out", r.Mode))
+				skipped = append(skipped, fmt.Sprintf("%s: logical %q rule left out", path, r.Mode))
 				return nil
 			}
-			for _, nested := range r.Rules {
-				if err := walk(nested); err != nil {
+			for i, nested := range r.Rules {
+				if err := walk(nested, fmt.Sprintf("%s.rules[%d]", path, i)); err != nil {
 					return err
 				}
 			}
@@ -99,8 +100,8 @@ func addRules(app *appRules, setJSON []byte) (skipped []string, err error) {
 		app.IPCidrs = append(app.IPCidrs, r.IPCidr...)
 		return nil
 	}
-	for _, rule := range set.Rules {
-		if err := walk(rule); err != nil {
+	for i, rule := range set.Rules {
+		if err := walk(rule, fmt.Sprintf("rules[%d]", i)); err != nil {
 			return skipped, err
 		}
 	}
