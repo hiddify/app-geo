@@ -71,7 +71,10 @@ def main(src: str, out: str, rules_path: str | None) -> None:
                 app['ios'] = rules[stem]
     # a build checks files out fresh, so their times say nothing: it passes the last commit's time instead
     newest = float(os.environ.get('SOURCE_DATE_EPOCH', newest))
-    version = int(datetime.datetime.fromtimestamp(newest, datetime.timezone.utc).strftime('%Y%m%d%H%M'))
+    stamp = lambda t: int(datetime.datetime.fromtimestamp(t, datetime.timezone.utc).strftime('%Y%m%d%H%M'))
+    version = stamp(newest)
+    # ios.json changes when the upstream rule sets do, with no commit here: its version is the build's time
+    built = stamp(datetime.datetime.now(datetime.timezone.utc).timestamp())
     os.makedirs(out, exist_ok=True)
     report = ['# Hiddify\'s app list', '', '| Platform | Apps | Left out: no data |', '|---|---:|---|']
     for platform, fields in FIELDS.items():
@@ -90,7 +93,7 @@ def main(src: str, out: str, rules_path: str | None) -> None:
             if app.get('icon'):
                 entry['icon'] = app['icon']
             apps.append({**entry, **data})
-        write(os.path.join(out, platform + '.json'), {'format': 1, 'platform': platform, 'version': version,
+        write(os.path.join(out, platform + '.json'), {'format': 1, 'platform': platform, 'version': built if platform == 'ios' else version,
                                                       'apps': apps})
         report.append(f'| {platform} | {len(apps)} | {", ".join(empty)} |')
         print(f'{platform}: {len(apps)} apps, {len(empty)} left out -> {out}/{platform}.json')
