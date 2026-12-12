@@ -5,7 +5,8 @@
 //
 // build/rule-sets.json: [{"id", "domains", "domainSuffixes", "domainKeywords", "domainRegexes", "ipCidrs"}], id = the
 // app's source file name.
-// build/report.md: per app, the counts, and every rule set that failed to download or read.
+// build/report.md: per app, the counts, every rule set that failed to download or read (the build then fails), and
+// the rules left out (inverted and logical "and" rules).
 package main
 
 import (
@@ -85,51 +86,22 @@ func fetch(url string) ([]byte, error) {
 	return io.ReadAll(resp.Body)
 }
 
-// add merges one rule set's headless rules (and the rules nested in logical ones) into the app.
-func add(app *appRules, url string) error {
+// add downloads one rule set and adds its sites and IP ranges to the app; skipped names the rules it left out.
+func add(app *appRules, url string) ([]string, error) {
 	data, err := fetch(url)
 	if err != nil {
-		return err
+		return nil, err
 	}
 	set, err := srs.Read(bytes.NewReader(data), true)
 	if err != nil {
-		return fmt.Errorf("read: %w", err)
-	}
-	var walk func(any)
-	walk = func(rule any) {
-		raw, _ := json.Marshal(rule)
-		var r struct {
-			Domain        []string          `json:"domain"`
-			DomainSuffix  []string          `json:"domain_suffix"`
-			DomainKeyword []string          `json:"domain_keyword"`
-			DomainRegex   []string          `json:"domain_regex"`
-			IPCidr        []string          `json:"ip_cidr"`
-			Rules         []json.RawMessage `json:"rules"`
-		}
-		_ = json.Unmarshal(raw, &r)
-		app.Domains = append(app.Domains, r.Domain...)
-		app.DomainSuffixes = append(app.DomainSuffixes, r.DomainSuffix...)
-		app.DomainKeywords = append(app.DomainKeywords, r.DomainKeyword...)
-		app.DomainRegexes = append(app.DomainRegexes, r.DomainRegex...)
-		app.IPCidrs = append(app.IPCidrs, r.IPCidr...)
-		for _, nested := range r.Rules {
-			var n any
-			_ = json.Unmarshal(nested, &n)
-			walk(n)
-		}
+		return nil, fmt.Errorf("read: %w", err)
 	}
 	// the set's own JSON form ({"version", "rules"}) stays the same across sing-box versions
-	all, _ := json.Marshal(set)
-	var plain struct {
-		Rules []json.RawMessage `json:"rules"`
+	setJSON, err := json.Marshal(set)
+	if err != nil {
+		return nil, fmt.Errorf("read: %w", err)
 	}
-	_ = json.Unmarshal(all, &plain)
-	for _, rule := range plain.Rules {
-		var r any
-		_ = json.Unmarshal(rule, &r)
-		walk(r)
-	}
-	return nil
+	return collect(app, setJSON)
 }
 
 func unique(list []string) []string {
@@ -188,15 +160,20 @@ func main() {
 
 	var report strings.Builder
 	report.WriteString("## Rule sets (iOS)\n\n| App | Sites | IPs | Problems |\n|---|---:|---:|---|\n")
-	failed := 0
+	failed, broken := 0, 0
 	all := []*appRules{}
 	for _, id := range ids {
 		src := sources[id]
 		app := &appRules{ID: id}
 		var problems []string
 		for _, url := range src.RuleSets {
-			if err := add(app, url); err != nil {
+			skipped, err := add(app, url)
+			if err != nil {
+				broken++
 				problems = append(problems, fmt.Sprintf("%s: %v", url, err))
+			}
+			for _, s := range skipped {
+				problems = append(problems, url+": "+s)
 			}
 		}
 		// the app file's edits: its own domains (each with its subdomains) and IP ranges in, wrong entries out
@@ -230,4 +207,10 @@ func main() {
 		panic(err)
 	}
 	fmt.Printf("%d apps, %d with problems\n", len(ids), failed)
+	// a rule set that can't be downloaded or read would leave its app's sites out: stop, so nothing partial is
+	// published and the dist branch keeps the last complete build
+	if broken > 0 {
+		fmt.Fprintf(os.Stderr, "%d rule sets could not be downloaded or read; see report.md\n", broken)
+		os.Exit(1)
+	}
 }
